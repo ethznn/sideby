@@ -29,7 +29,7 @@
       "Follow the guide for Accessibility and Screen Switching access. Choose Allow previews if you want screen thumbnails."
     ],
     [
-      "Save current screens.",
+      "Save current setup.",
       "Hold ⌥⇧Space and click the center button. Save the current screens and supported window layouts as a new connection. Rename it later with the pencil button."
     ],
     [
@@ -40,7 +40,7 @@
   "matrix_label": "CHOOSE BY THE SCREENS",
   "matrix_title": "There's the task you meant.",
   "matrix_text": "Hold ⌥⇧Space to open the gallery on the display under your pointer. Click an image to switch the connection; Bring forward changes only the preview order. Rename stays open for editing; Settings opens the shared settings window.",
-  "matrix_alt": "Sideby gallery with large display previews and the centered Save current screens and Settings controls",
+  "matrix_alt": "Sideby gallery with numbered setup names above two columns of display previews",
   "matrix_note": "Sideby’s current gallery with fictional connections and synthetic screens. No personal desktop was captured.",
   "small_features": [
     [
