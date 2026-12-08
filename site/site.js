@@ -1,6 +1,6 @@
 'use strict';
 
-function selectHomepageLanguage() {
+function setupLanguagePicker() {
   const links = [...document.querySelectorAll('.languages a[lang]')];
   const english = links.find(link => link.lang === 'en');
   const korean = links.find(link => link.lang === 'ko');
@@ -10,10 +10,23 @@ function selectHomepageLanguage() {
   function remember(language) {
     try { localStorage.setItem(key, language); } catch { /* Storage is optional. */ }
   }
-  for (const link of links) link.addEventListener('click', () => remember(link.lang));
+  const picker = english.closest('details');
+  picker.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && picker.open) {
+      picker.open = false;
+      picker.querySelector('summary').focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (picker.open && !picker.contains(event.target)) picker.open = false;
+  });
+  for (const link of links) link.addEventListener('click', () => {
+    remember(link.lang);
+    link.hash = location.hash;
+  });
 
   const current = new URL(location.href);
-  if (document.documentElement.lang !== 'en') return; // Respect shared Korean links.
+  if (!document.querySelector('.hero') || document.documentElement.lang !== 'en') return;
   if (current.searchParams.get('lang') === 'en') {
     remember('en');
     return;
@@ -32,7 +45,7 @@ function selectHomepageLanguage() {
     location.replace(target.href);
   }
 }
-selectHomepageLanguage();
+setupLanguagePicker();
 
 // Only the hero may start automatically. Every film stops outside the viewport
 // or in a background tab; short examples start only when the visitor presses play.

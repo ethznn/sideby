@@ -70,7 +70,8 @@ for language, relative in [('en', 'index.html'), ('ko', 'ko/index.html')]:
     assert all(claim not in text.lower() for claim in ['free &amp; open source', 'free, open-source', '무료 오픈소스', 'mit license'])
     assert 'aggregateRating' not in app and 'review' not in app, 'Only publish actual reviews'
     assert len(page.find('a', href='#how')) >= 3
-    assert len(page.find('details')) == 14, 'Six product FAQs, six purchase FAQs and two editor disclosures'
+    assert len(page.find('details', **{'class': 'languages'})) == 1
+    assert len([item for item in page.find('details') if item.get('class') != 'languages']) == 14, 'Six product FAQs, six purchase FAQs and two editor disclosures'
     assert page.find('section', id='purchase-questions')
     assert page.find('div', **{'class': 'hero-offer'})
     assert page.find('a', href='#film')
@@ -146,7 +147,11 @@ for language, prefix in [('en', ''), ('ko', 'ko/')]:
         assert page.find('meta', name='description')
         assert page.find('aside', **{'class': 'policy-notice'})
         assert page.find('a', href='mailto:prxyeo@gmail.com')
-        assert not page.find('form') and not page.find('script')
+        assert not page.find('form')
+        assert len(page.find('script')) == 1 and page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}')
+        assert page.find('details', **{'class': 'languages'})
+        for code, url in [('en', base + slug + '/'), ('ko', base + 'ko/' + slug + '/')]:
+            assert page.find('a', lang=code, href=url)
         assert '${' not in text and '/Users/' not in text
         for tag, attrs in page.tags:
             for attribute in ['href', 'src']:

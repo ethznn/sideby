@@ -37,6 +37,16 @@ def media(name, extension):
     shutil.copyfile(source, assets / source.name)
     return version
 
+def language_picker(language, label, english_url, korean_url):
+    options = [('en', 'English', english_url), ('ko', '한국어', korean_url)]
+    current = next(name for code, name, _ in options if code == language)
+    links = []
+    for code, name, url in options:
+        selected = ' aria-current="page"' if code == language else ''
+        links.append(f'<a href="{esc(url, quote=True)}" lang="{code}" hreflang="{code}"{selected}>{name}</a>')
+    return (f'<details class="languages"><summary aria-label="{esc(label)} · {current}">{current}</summary>'
+            f'<div class="language-options">{"".join(links)}</div></details>')
+
 for language in ['en', 'ko']:
     content = json.loads((ROOT / f'site/content/{language}.json').read_text())
     path = '' if language == 'en' else 'ko/'
@@ -50,8 +60,7 @@ for language in ['en', 'ko']:
                   support_url=parsed.path + path + 'support/',
                   og_locale='en_US' if language == 'en' else 'ko_KR',
                   og_alternate='ko_KR' if language == 'en' else 'en_US',
-                  en_current='aria-current="page"' if language == 'en' else '',
-                  ko_current='aria-current="page"' if language == 'ko' else '')
+                  language_picker=language_picker(language, content["language_label"], parsed.path + "?lang=en", parsed.path + "ko/"))
     for stem in screenshots:
         values[f'{stem}_image_version'] = media(f'{stem}-{language}', 'png')
     for stem in films:
@@ -116,9 +125,8 @@ for language in ['en', 'ko']:
             sections.append(f'<section{section_id}><h2>{esc(section["title"])}</h2>{body}</section>')
         values = dict(lang=language, title=esc(policy['title']), description=esc(policy['summary'], quote=True),
                       canonical=base + path, en_url=base + slug + '/', ko_url=base + 'ko/' + slug + '/',
-                      en_current='aria-current="page"' if language == 'en' else '',
-                      ko_current='aria-current="page"' if language == 'ko' else '',
-                      base_path=parsed.path, home_path=parsed.path + prefix, style_version=style_version,
+                      language_picker=language_picker(language, content["language_label"], base + slug + "/", base + "ko/" + slug + "/"),
+                      base_path=parsed.path, home_path=parsed.path + prefix, style_version=style_version, script_version=script_version,
                       skip=esc(content['skip']), language_label=esc(content['language_label']),
                       nav_pricing=esc(content['nav_pricing']), legal_nav=esc(content['legal_nav']),
                       policy_links=links, summary=esc(policy['summary']), sections=''.join(sections),
