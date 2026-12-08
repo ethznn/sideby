@@ -2,11 +2,11 @@
 
 The public product site is separate from the owner's portfolio:
 
-- English: <https://ethznn.github.io/sideby/>
-- Korean: <https://ethznn.github.io/sideby/ko/>
-- Sitemap: <https://ethznn.github.io/sideby/sitemap.xml>
+- English: <https://sidebymac.app/>
+- Korean: <https://sidebymac.app/ko/>
+- Sitemap: <https://sidebymac.app/sitemap.xml>
 
-This repository deploys only the `/sideby/` project site. The portfolio at
+This repository deploys the Sideby site at the root of its custom domain. The portfolio at
 `https://ethznn.github.io/` belongs to the separate `ethznn.github.io` repository.
 Do not change that repository or its Pages settings when publishing Sideby.
 
@@ -20,10 +20,10 @@ python3 scripts/build_site.py
 python3 scripts/check_site.py
 node --check site/site.js
 bash scripts/check_public_docs.sh
-python3 -m http.server 8765 --bind 127.0.0.1 --directory .build/website
+python3 -m http.server 8765 --bind 127.0.0.1 --directory .build/website/sideby
 ```
 
-Open `http://127.0.0.1:8765/sideby/` or `/sideby/ko/`. The local preview keeps the
+Open `http://127.0.0.1:8765/` or `/ko/`. The local preview keeps the
 production canonical URLs. Review both languages at narrow and wide widths,
 light and dark appearance, keyboard navigation, and with reduced motion.
 
@@ -71,11 +71,9 @@ The owner's Google Search Console verification tag is included in
 rechecked. It is a public verification token, not an API credential.
 
 1. In Google Search Console, add the **URL-prefix** property
-   `https://ethznn.github.io/sideby/` using the owner's Google account.
+   `https://sidebymac.app/` using the owner's Google account.
 2. Verify ownership with Google's HTML tag in `site/template.html`, then redeploy.
-   Do not replace the portfolio's verification or use a DNS Domain property for
-   the shared `github.io` domain.
-3. Submit `https://ethznn.github.io/sideby/sitemap.xml` in that property.
+3. Submit `https://sidebymac.app/sitemap.xml` in that property.
 4. Inspect the English and Korean URLs, run a live test, and request indexing.
 5. Check Page indexing and Search results for impressions, clicks, and queries.
    Search clicks and release-download counts are different from installed users.
@@ -83,13 +81,3 @@ rechecked. It is a public verification token, not an API credential.
 Search Console: <https://search.google.com/search-console/about>.
 Publishing a page or submitting a sitemap does not guarantee indexing or ranking.
 See <https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl>.
-
-`robots.txt` only applies at the host root, `https://ethznn.github.io/robots.txt`.
-A file at `/sideby/robots.txt` would not control crawling, so this project does not
-generate one. The root site's current `Allow: /` permits this project too. Submit
-the project sitemap directly; there is no need to modify the portfolio sitemap.
-
-If a custom domain is introduced later, change the builder's `--base-url`, update
-the matching checker argument, repository homepage and README links, and verify
-the new site property and redirects before switching. Keep one canonical URL
-per language.
