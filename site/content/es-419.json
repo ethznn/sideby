@@ -10,11 +10,11 @@
   "language_label": "Idioma",
   "eyebrow": "CAMBIA DE ESCRITORIO EN MAC",
   "hero_1": "Cambia de tarea.",
-  "hero_2": "Tus pantallas te siguen.",
-  "intro": "Para programar, ten a mano el editor y la documentación. Para planificar, el tablero y el chat. Guarda cada combinación una vez y elígela en la galería para volver a esa tarea en todos tus monitores.",
+  "hero_2": "En dos pantallas.",
+  "intro": "Guarda el editor y la documentación para programar, el tablero y el chat para planificar. Elige una tarea y cambia ambos monitores a la vez.",
   "requirements": "macOS 14+ · Apple silicon",
   "film_alt": "Sideby cambia dos monitores de programación a planificación y recupera una distribución guardada",
-  "film_note": "18 segundos. La galería real de Sideby se muestra en inglés, con pantallas ficticias. Las transiciones y los cambios de distribución están editados y no miden la velocidad del producto.",
+  "film_note": "Demo editada en inglés con espacios de ejemplo.",
   "benefit_label": "MENOS TIEMPO BUSCANDO",
   "benefit_title": "Vuelve a tu tarea en un solo paso.",
   "benefit_text": "Código y documentación. Planes y conversaciones. Agrupa las pantallas que usas juntas para no tener que buscarlas en cada monitor.",
@@ -170,7 +170,7 @@
   "hero_buy": "Comprar por US$12.99",
   "hero_offer": "US$12.99 por única vez · Hasta dos de tus Mac",
   "hero_trial": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
-  "watch_demo": "Ver la demo de 18 segundos",
+  "watch_demo": "Ver demo",
   "purchase_faq_title": "Antes de comprar.",
   "purchase_faq_label": "COMPRA Y LICENCIA",
   "purchase_faqs": [
@@ -204,5 +204,9 @@
   "license_help": "Recuperar una clave perdida",
   "transfer_help": "Cambiar de Mac",
   "trial_button": "Descargar la prueba de 7 días",
-  "buy_button": "Comprar Sideby"
+  "buy_button": "Comprar Sideby",
+  "demo_title": "Programación → Planificación",
+  "layout_title": "Recupera la distribución de tus ventanas",
+  "layout_before": "Antes de restaurar",
+  "layout_after": "Distribución restaurada"
 }

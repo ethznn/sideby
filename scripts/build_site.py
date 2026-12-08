@@ -30,7 +30,6 @@ checkout_url = 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?
 script_version = hashlib.sha256((ROOT / 'site/site.js').read_bytes()).hexdigest()[:12]
 style_version = hashlib.sha256((ROOT / 'site/style.css').read_bytes()).hexdigest()[:12]
 screenshots = ['gallery', 'editor', 'spaces', 'rename']
-films = ['marketing', 'screens-together', 'saved-layouts', 'find-return']
 
 @lru_cache(maxsize=None)
 def media(name, extension):
@@ -91,17 +90,11 @@ for language in languages:
                   language_picker=language_picker(language, content['language_label']))
     for stem in screenshots:
         values[f'{stem}_image_version'] = media(f'{stem}-{media_lang}', 'png')
-    for stem in films:
-        for extension in ['png', 'mp4']:
-            values[f'{stem}_{extension}_version'] = media(f'{stem}-{media_lang}', extension)
-    assert [item[0] for item in content['short_films']] == films[1:]
-    values['short_film_items'] = ''.join(
-        f'<article class="short-film"><div><h3>{esc(title)}</h3><p class="body-copy">{esc(description)}</p></div>'
-        f'<figure class="film"><video id="{stem}" controls muted loop playsinline preload="none" width="1920" height="1080" '
-        f'aria-label="{esc(title, quote=True)}" poster="{parsed.path}assets/sideby-{stem}-{media_lang}.png?v={values[stem + "_png_version"]}" '
-        f'src="{parsed.path}assets/sideby-{stem}-{media_lang}.mp4?v={values[stem + "_mp4_version"]}"></video>'
-        f'<figcaption><a href="{parsed.path}assets/sideby-{stem}-{media_lang}.mp4?v={values[stem + "_mp4_version"]}" download>{esc(content["video_download"])} ↓</a></figcaption></figure></article>'
-        for stem, title, description in content['short_films'])
+    values['marketing_png_version'] = media(f'marketing-{media_lang}', 'png')
+    for extension in ['png', 'mp4']:
+        values[f'switch_{extension}_version'] = media(f'switch-{media_lang}', extension)
+    for state in ['before', 'after']:
+        values[f'{state}_version'] = media(f'layout-{state}-{media_lang}', 'png')
     values['review_demo_link'] = ''
     if 'review_demo_label' in content:
         version = media(f'review-demo-{language}', 'mp4')

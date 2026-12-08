@@ -35,7 +35,8 @@ expected = {'404.html', '.nojekyll', 'sitemap.xml', 'assets/style.css', 'assets/
 expected.update(prefix + 'index.html' for prefix in prefixes.values())
 for language in ['en', 'ko']:
     expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces', 'rename'])
-    expected.update(f'assets/sideby-{stem}-{language}.{ext}' for stem in ['marketing', 'screens-together', 'saved-layouts', 'find-return'] for ext in ['png', 'mp4'])
+    expected.update(f'assets/sideby-{stem}-{language}.{ext}' for stem in ['switch'] for ext in ['png', 'mp4'])
+    expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['marketing', 'layout-before', 'layout-after'])
 policy_slugs = ['terms', 'refunds', 'privacy', 'support']
 expected.add('assets/sideby-review-demo-ko.mp4')
 expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs)
@@ -79,7 +80,7 @@ for language, prefix in prefixes.items():
     assert next(item for item in data['@graph'] if item['@type'] == 'WebPage')['inLanguage'] == language
     assert len(page.find('meta', property='og:locale:alternate')) == len(languages) - 1
     assert app['offers']['price'] == '12.99' and app['offers']['priceCurrency'] == 'USD'
-    assert len(page.find('a', href='https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1')) == 2 and app['offers']['url'] == 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
+    assert len(page.find('a', href='https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1')) == 1 and app['offers']['url'] == 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
     assert page.find('a', href='https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg') and app['downloadUrl'] == 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg'
     assert page.find('details', id='privacy')
     assert page.find('p', **{'class': 'availability'})
@@ -89,7 +90,7 @@ for language, prefix in prefixes.items():
     assert len(page.find('details', **{'class': 'languages'})) == 1
     assert len([item for item in page.find('details') if item.get('class') != 'languages']) == 14, 'Six product FAQs, six purchase FAQs and two editor disclosures'
     assert page.find('section', id='purchase-questions')
-    assert page.find('div', **{'class': 'hero-offer'})
+    assert page.find('div', **{'class': 'layout-pair'})
     assert page.find('a', href='#film')
     review_asset = 'assets/sideby-review-demo-ko.mp4'
     review_hash = hashlib.sha256((root / review_asset).read_bytes()).hexdigest()[:12]
@@ -98,14 +99,13 @@ for language, prefix in prefixes.items():
     assert page.find('section', id='edit')
     assert page.find('details', id='table-preview'), 'Offer the large Table screenshot with an explicit disclosure'
     assert page.find('a', href='#edit')
-    assert len(page.find('video')) == 4, 'Publish the main film and all three short films'
-    for video_id, stem in [('film', 'marketing'), ('screens-together', 'screens-together'), ('saved-layouts', 'saved-layouts'), ('find-return', 'find-return')]:
-        version = hashlib.sha256((root / f'assets/sideby-{stem}-{media_lang}.mp4').read_bytes()).hexdigest()[:12]
-        video = page.find('video', id=video_id, src=f'{parsed_base.path}assets/sideby-{stem}-{media_lang}.mp4?v={version}')[0]
-        assert all(attribute in video for attribute in ['controls', 'muted', 'playsinline', 'loop'])
-        assert video['preload'] == 'none' and 'autoplay' not in video, 'Respect reduced motion before loading or playing video'
-        assert video.get('aria-label') and video.get('poster') and video['width'] == '1920' and video['height'] == '1080'
-        assert video.get('data-autoplay') == ('true' if video_id == 'film' else None)
+    [video] = page.find('video')
+    version = hashlib.sha256((root / f'assets/sideby-switch-{media_lang}.mp4').read_bytes()).hexdigest()[:12]
+    assert video['src'] == f'{parsed_base.path}assets/sideby-switch-{media_lang}.mp4?v={version}'
+    assert video['id'] == 'film' and video.get('aria-label') and video['poster']
+    assert video['width'] == '1536' and video['height'] == '680'
+    assert all(attribute in video for attribute in ['controls', 'muted', 'playsinline'])
+    assert video['preload'] == 'none' and 'autoplay' not in video
     for stem in ['gallery', 'editor', 'spaces', 'rename']:
         version = hashlib.sha256((root / f'assets/sideby-{stem}-{media_lang}.png').read_bytes()).hexdigest()[:12]
         assert page.find('img', src=f'{parsed_base.path}assets/sideby-{stem}-{media_lang}.png?v={version}', width='2880', height='1800')

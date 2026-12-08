@@ -53,3 +53,20 @@ video:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
 @media(max-width:560px){.price-card{padding:25px}.policy{padding-block:48px}.policy-notice{padding:16px 18px}.policy-body p{font-size:15px}}
 
 html:lang(ja),html:lang(zh-Hant){--copy-break:normal;line-break:strict}
+
+.hero .intro{max-width:46ch;margin-bottom:20px}
+.hero .requirements{margin-block:12px 0}
+.hero-copy{align-items:center;margin-bottom:36px}
+.hero h1{font-size:clamp(42px,5.6vw,82px);text-wrap:balance;overflow-wrap:break-word}
+.switch-demo{margin:0}
+.demo-bar{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;background:#1c242e;border-radius:12px 12px 0 0;color:#edf1f5}
+.demo-bar strong{font-size:14px;font-weight:650}
+.demo-bar span{font:12px ui-monospace,monospace;color:#d0d8e2}
+.switch-demo video{display:block;width:100%;height:auto;background:#10151b;border-radius:0 0 12px 12px}
+.switch-demo figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.switch-demo figcaption a{text-decoration:underline}
+.layout-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.layout-pair figure{margin:0}
+.layout-pair img{width:100%;border-radius:8px}
+.layout-pair figcaption{font-size:14px}
+@media(max-width:560px){.layout-pair{grid-template-columns:1fr}.hero-copy{gap:18px;margin-bottom:24px}.demo-bar{padding:12px 14px}.hero{padding-top:30px}}

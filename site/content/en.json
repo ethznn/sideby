@@ -10,11 +10,11 @@
   "language_label": "Language",
   "eyebrow": "A DESKTOP SWITCHER FOR MAC",
   "hero_1": "Switch tasks.",
-  "hero_2": "Your screens follow.",
-  "intro": "Keep your editor and docs together for coding, and your board and chat together for planning. Save each setup once, then pick it from the gallery to bring your displays back to that task.",
+  "hero_2": "Both screens follow.",
+  "intro": "Save your editor and docs as one workspace, your board and chat as another. Choose one to bring both displays back together.",
   "requirements": "macOS 14+ · Apple silicon",
   "film_alt": "Sideby switches development and planning screens together across two displays and returns to a saved layout",
-  "film_note": "18 seconds · Actual Sideby gallery UI with fictional screens. Transitions and layout changes are edited examples, not switching-speed benchmarks.",
+  "film_note": "Edited demo with sample workspaces.",
   "benefit_label": "LESS LOOKING FOR THAT SCREEN",
   "benefit_title": "Back to your task. In one move.",
   "benefit_text": "Code and docs. Plans and conversations. Keep the screens you use together in one connection, instead of finding them again on each display.",
@@ -170,7 +170,7 @@
   "hero_buy": "Buy for US$12.99",
   "hero_offer": "US$12.99 once · Up to two of your Macs",
   "hero_trial": "Try all features for seven days from first launch. No card or automatic charge.",
-  "watch_demo": "Watch the 18-second demo",
+  "watch_demo": "Watch demo",
   "purchase_faq_title": "Before you buy.",
   "purchase_faq_label": "PURCHASE & LICENSE",
   "purchase_faqs": [
@@ -204,5 +204,9 @@
   "license_help": "Find a lost key",
   "transfer_help": "Replace a Mac",
   "trial_button": "Download the 7-day trial",
-  "buy_button": "Buy Sideby"
+  "buy_button": "Buy Sideby",
+  "demo_title": "Coding → Planning",
+  "layout_title": "Restore a window layout",
+  "layout_before": "Before restoring",
+  "layout_after": "Saved layout restored"
 }

@@ -10,11 +10,11 @@
   "language_label": "Idioma",
   "eyebrow": "ALTERNADOR DE MESAS PARA MAC",
   "hero_1": "Mude de tarefa.",
-  "hero_2": "As telas vão junto.",
-  "intro": "Para programar, deixe o editor e a documentação juntos. Para planejar, use o quadro e o chat. Salve cada combinação uma vez e escolha na galeria para voltar à tarefa em todos os monitores.",
+  "hero_2": "Nas duas telas.",
+  "intro": "Salve o editor e a documentação para programar, o quadro e o chat para planejar. Escolha uma tarefa e alterne os dois monitores de uma vez.",
   "requirements": "macOS 14+ · Apple silicon",
   "film_alt": "O Sideby alterna dois monitores entre programação e planejamento e volta à disposição salva",
-  "film_note": "18 segundos. A galeria real do Sideby aparece em inglês, com telas fictícias. As transições e mudanças de disposição são editadas e não medem a velocidade do app.",
+  "film_note": "Demonstração editada em inglês com espaços de exemplo.",
   "benefit_label": "MENOS TEMPO PROCURANDO",
   "benefit_title": "Volte à tarefa em um só passo.",
   "benefit_text": "Código e documentação. Planos e conversas. Agrupe as telas que usa juntas para não ter de procurá-las em cada monitor.",
@@ -170,7 +170,7 @@
   "hero_buy": "Comprar por US$12.99",
   "hero_offer": "US$12.99 uma única vez · Até dois Macs seus",
   "hero_trial": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
-  "watch_demo": "Ver a demonstração de 18 segundos",
+  "watch_demo": "Ver demonstração",
   "purchase_faq_title": "Antes de comprar.",
   "purchase_faq_label": "COMPRA E LICENÇA",
   "purchase_faqs": [
@@ -204,5 +204,9 @@
   "license_help": "Recuperar uma chave perdida",
   "transfer_help": "Trocar de Mac",
   "trial_button": "Baixar o teste de 7 dias",
-  "buy_button": "Comprar o Sideby"
+  "buy_button": "Comprar o Sideby",
+  "demo_title": "Programação → Planejamento",
+  "layout_title": "Recupere a disposição das janelas",
+  "layout_before": "Antes de restaurar",
+  "layout_after": "Disposição restaurada"
 }

@@ -10,11 +10,11 @@
   "language_label": "語言",
   "eyebrow": "Mac 桌面切換工具",
   "hero_1": "切換工作，",
-  "hero_2": "畫面一起換。",
-  "intro": "寫程式時並排開著編輯器和文件，做規劃時換成看板和聊天視窗。每組配置只要儲存一次，之後從圖庫點選，就能讓各台顯示器回到那項工作。",
+  "hero_2": "兩個畫面一起換。",
+  "intro": "把編輯器與文件存成開發組合，再把看板與聊天視窗存成規劃組合。選好工作，兩台顯示器就一起切換。",
   "requirements": "macOS 14+ · Apple silicon",
   "film_alt": "Sideby 在兩台顯示器上同步切換開發與規劃畫面，再還原儲存的配置",
-  "film_note": "18 秒。影片使用英文版 Sideby 的實際圖庫和虛構畫面。切換與配置變更經過剪輯，無法據此衡量切換速度。",
+  "film_note": "本示範使用英文版與虛構的工作空間，並經過剪輯。",
   "benefit_label": "少花時間找畫面",
   "benefit_title": "一步回到手邊的工作。",
   "benefit_text": "程式碼和文件、計畫和對話。把一起用的畫面存成一組，就不用再到每台顯示器上分別尋找。",
@@ -170,7 +170,7 @@
   "hero_buy": "以 US$12.99 購買",
   "hero_offer": "US$12.99 一次付費 · 最多兩台自用 Mac",
   "hero_trial": "首次開啟後可試用所有功能 7 天。無須信用卡，不會自動扣款。",
-  "watch_demo": "觀看 18 秒示範",
+  "watch_demo": "觀看示範",
   "purchase_faq_title": "購買前須知。",
   "purchase_faq_label": "購買與授權",
   "purchase_faqs": [
@@ -204,5 +204,9 @@
   "license_help": "找回遺失的金鑰",
   "transfer_help": "更換 Mac",
   "trial_button": "下載 7 天試用版",
-  "buy_button": "購買 Sideby"
+  "buy_button": "購買 Sideby",
+  "demo_title": "開發 → 規劃",
+  "layout_title": "還原視窗配置",
+  "layout_before": "還原前",
+  "layout_after": "已還原儲存的配置"
 }
