@@ -1,0 +1,208 @@
+{
+  "install_question": "¿Problemas al instalar?",
+  "feedback_label": "Reportar un problema o sugerir una idea",
+  "lang": "es-419",
+  "title": "Sideby — Elige tu espacio de trabajo en Mac por sus pantallas",
+  "description": "Pasa de programar a planificar en todos tus monitores a la vez. Guarda varias distribuciones de ventanas en un escritorio, elige tu espacio por la vista previa y edita las conexiones de Spaces desde la barra de menús.",
+  "skip": "Ir al contenido",
+  "nav_how": "Cómo funciona",
+  "nav_faq": "Preguntas",
+  "language_label": "Idioma",
+  "eyebrow": "CAMBIA DE ESCRITORIO EN MAC",
+  "hero_1": "Cambia de tarea.",
+  "hero_2": "Tus pantallas te siguen.",
+  "intro": "Para programar, ten a mano el editor y la documentación. Para planificar, el tablero y el chat. Guarda cada combinación una vez y elígela en la galería para volver a esa tarea en todos tus monitores.",
+  "requirements": "macOS 14+ · Apple silicon",
+  "film_alt": "Sideby cambia dos monitores de programación a planificación y recupera una distribución guardada",
+  "film_note": "18 segundos. La galería real de Sideby se muestra en inglés, con pantallas ficticias. Las transiciones y los cambios de distribución están editados y no miden la velocidad del producto.",
+  "benefit_label": "MENOS TIEMPO BUSCANDO",
+  "benefit_title": "Vuelve a tu tarea en un solo paso.",
+  "benefit_text": "Código y documentación. Planes y conversaciones. Agrupa las pantallas que usas juntas para no tener que buscarlas en cada monitor.",
+  "benefits": [
+    "Cambia los Spaces de varios monitores a la vez.",
+    "Guarda distintas distribuciones de ventanas en un escritorio.",
+    "Identifica tu siguiente tarea en vistas previas grandes."
+  ],
+  "how_title": "Guarda lo que tienes a la vista.",
+  "how_intro": "Acomoda las ventanas y guarda la distribución. Un escritorio puede tener varias.",
+  "steps": [
+    [
+      "Concede los permisos.",
+      "Sigue la guía para permitir Accesibilidad y el cambio de pantallas. Si quieres miniaturas, permite las vistas previas."
+    ],
+    [
+      "Guarda la configuración actual.",
+      "Mantén presionado ⌥⇧Space y haz clic en el botón central para guardar las pantallas actuales y la distribución de las ventanas compatibles. Puedes cambiarle el nombre con el lápiz."
+    ],
+    [
+      "Reconoce la vista y vuelve.",
+      "Haz clic en una imagen de la galería para cambiar los Spaces conectados y restaurar la distribución guardada."
+    ]
+  ],
+  "matrix_label": "ELIGE POR LAS PANTALLAS",
+  "matrix_title": "Ahí está la tarea que buscabas.",
+  "matrix_text": "Mantén presionado ⌥⇧Space para abrir la galería en el monitor del puntero. Haz clic en una imagen para cambiar de conexión. «Llevar adelante» solo cambia el orden de las vistas previas. Al renombrar, la galería sigue abierta. «Ajustes» abre la ventana de configuración.",
+  "matrix_alt": "Galería de Sideby con configuraciones numeradas sobre dos columnas de vistas previas",
+  "matrix_note": "Galería real con conexiones ficticias y pantallas simuladas. No se capturó ningún escritorio personal.",
+  "small_features": [
+    [
+      "También sirve con un solo monitor.",
+      "Guarda varias posiciones y tamaños de ventana en un escritorio. Con más monitores puedes cambiar sus Spaces a la vez."
+    ],
+    [
+      "Si falta una ventana, puedes seguir.",
+      "Se omiten las ventanas cerradas o reiniciadas. Sideby restaura las disponibles cuando es posible y muestra el resultado."
+    ],
+    [
+      "Vistas previas cuando las necesitas.",
+      "Se reutilizan imágenes recientes, sin grabación continua ni capturas periódicas. Visita un escritorio una vez para crear su vista previa."
+    ]
+  ],
+  "faq_title": "Preguntas frecuentes",
+  "faqs": [
+    [
+      "¿Qué recuerda Sideby?",
+      "Los Spaces conectados y las distribuciones que guardas expresamente, con posición, tamaño y ventana activa. Si permites las vistas previas, también guarda una miniatura en esta Mac. Volver a guardar el mismo escritorio crea otra configuración."
+    ],
+    [
+      "¿Vuelve a abrir apps o restaura todas las ventanas?",
+      "Tras cambiar de Space, restaura las ventanas guardadas que siguen disponibles en los escritorios normales de destino. No reabre apps, documentos ni pestañas, ni trae ventanas de otro Space. En pantalla completa solo cambia de Space. La restauración requiere desactivar el Organizador Visual y respeta los límites de tamaño de cada app."
+    ],
+    [
+      "¿Qué pasa si desconecto un monitor?",
+      "Se conservan las conexiones. Puedes verlas al mostrar los monitores desconectados y volver a usarlas cuando conectes el monitor."
+    ],
+    [
+      "¿Qué modelos de Mac son compatibles?",
+      "Requiere una Mac con chip de Apple y macOS 14 o posterior. Esta versión se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14."
+    ],
+    [
+      "¿Qué permisos necesita?",
+      "Accesibilidad permite la entrada global configurada y la restauración de ventanas. El permiso de cambio de pantallas permite pasar de un escritorio a otro. Algunas acciones también requieren automatización de System Events. La grabación de pantalla es opcional y se solicita al permitir vistas previas."
+    ],
+    [
+      "¿Dónde se guardan las vistas previas?",
+      "Las vistas previas normales permanecen en memoria. Las imágenes de configuraciones guardadas y los datos de ventanas se quedan en tu Mac. Desactivar las vistas previas no borra las imágenes guardadas. No se suben imágenes ni texto ingresado."
+    ]
+  ],
+  "end_title": "Vuelve a tu tarea con todas tus pantallas.",
+  "end_text": "Conecta las pantallas que usas y pasa a tu siguiente tarea.",
+  "docs": "Cómo funciona",
+  "privacy": "Política de privacidad",
+  "footer": "Cambia de tarea. Tus pantallas te siguen.",
+  "nav_editor": "Conexiones",
+  "editor_label": "Vistas y conexiones",
+  "editor_title": "Más espacio para ver y editar.",
+  "editor_text": "Haz clic en Sideby en la barra de menús para abrir Ajustes → Conexiones entre Spaces. Despliega la lista y arrastra las pantallas a una conexión. Presiona Esc o vuelve a hacer clic en el ícono para cerrar.",
+  "editor_note": "Los cambios se guardan de inmediato. Usa el control de cambio conjunto para pasar a las pantallas y Deshacer o ⌘Z para revertir ediciones. En conexiones existentes la lista comienza contraída.",
+  "editor_alt": "Editor de conexiones con vistas previas y controles para mostrar la lista y cambiar de Spaces a la vez",
+  "editor_overview": "¿Y si cambian los escritorios o monitores?",
+  "editor_overview_text": "Busca los nuevos escritorios en la lista superior y conéctalos. Si desaparece uno, vuelve a elegir en la celda correspondiente. Sideby no lo sustituye por otro en la misma posición. Las conexiones se conservan al desconectar el monitor.",
+  "image_enlarge": "Ver imagen completa",
+  "tutorial_title": "Una tarea distinta, otras pantallas.",
+  "tutorial_text": "Tres ejemplos de seis segundos con pantallas ficticias y transiciones editadas. Presiona reproducir para verlos.",
+  "editor_image_note": "Interfaz real con datos ficticios y vistas previas simuladas.",
+  "table_title": "Ver la lista de Spaces expandida",
+  "table_alt": "Vistas previas de Spaces agrupadas por monitor sobre la tabla de conexiones editable",
+  "table_note": "Arrastra dentro de la fila del mismo monitor para conectar. Editar o arrastrar celdas no cambia las pantallas reales.",
+  "video_download": "Descargar video",
+  "short_films": [
+    [
+      "screens-together",
+      "Un solo cambio, dos monitores.",
+      "De programar a planificar, ambos monitores pasan a la misma tarea."
+    ],
+    [
+      "saved-layouts",
+      "Todo vuelve a su lugar.",
+      "Vuelve al escritorio guardado y recupera la posición y el tamaño de las ventanas disponibles."
+    ],
+    [
+      "find-return",
+      "Cambia de tarea y vuelve a la tuya.",
+      "Reconoce tu espacio en las vistas previas y recupera todas las pantallas conectadas."
+    ]
+  ],
+  "rename_alt": "Cuadro para renombrar una conexión sobre la galería, con botones para cancelar y aplicar",
+  "rename_note": "Haz clic en el nombre de la conexión o en el lápiz para renombrarla.",
+  "support_label": "☕ Invítame un café",
+  "support_copy": "¿Te gusta Sideby? Puedes invitarme un café ☕",
+  "availability_title": "Sideby for Mac",
+  "availability_text": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14. Disponible en inglés, coreano, japonés, chino tradicional, español de Latinoamérica y portugués de Brasil.",
+  "explore": "Explorar Sideby",
+  "nav_pricing": "Precio",
+  "pricing_label": "UNA COMPRA PARA TUS ESPACIOS",
+  "pricing_title": "Compra una vez, con futuras actualizaciones incluidas.",
+  "pricing_intro": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
+  "price": "US$12.99",
+  "price_caption": "Pago único · sin suscripción",
+  "price_tax": "Verás los impuestos aplicables y el total antes de confirmar el pago.",
+  "pricing_terms": "Ver los términos de la licencia",
+  "contact_label": "Contactar a soporte",
+  "publisher": "A GROVE, de Corea del Sur, desarrolla Sideby y brinda soporte.",
+  "legal_nav": "Políticas y soporte",
+  "terms_label": "Términos de uso",
+  "refunds_label": "Política de reembolsos",
+  "support_page_label": "Soporte",
+  "donation_note": "Las donaciones opcionales no incluyen una licencia de Sideby.",
+  "pricing_facts": [
+    [
+      "Prueba de 7 días con todas las funciones",
+      "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos."
+    ],
+    [
+      "Una persona, hasta dos Mac",
+      "Usa la misma licencia en hasta dos Mac de tu propiedad o bajo tu control."
+    ],
+    [
+      "Descarga y licencia por correo",
+      "Dodo Payments procesa el pago y te envía la clave de licencia y el acceso al instalador por correo."
+    ],
+    [
+      "Todas las futuras actualizaciones incluidas",
+      "Todas las actualizaciones que publiquemos, incluso las de versión mayor, se incluyen sin costo adicional para una persona en hasta dos Mac."
+    ],
+    [
+      "Reembolso total en 7 días",
+      "Solicita el reembolso total dentro de los siete días posteriores a la compra."
+    ]
+  ],
+  "hero_buy": "Comprar por US$12.99",
+  "hero_offer": "US$12.99 por única vez · Hasta dos de tus Mac",
+  "hero_trial": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
+  "watch_demo": "Ver la demo de 18 segundos",
+  "purchase_faq_title": "Antes de comprar.",
+  "purchase_faq_label": "COMPRA Y LICENCIA",
+  "purchase_faqs": [
+    [
+      "¿Me cobrarán al terminar la prueba?",
+      "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos."
+    ],
+    [
+      "¿Qué recibiré después de comprar?",
+      "Dodo Payments procesa el pago y te envía la clave y el acceso al instalador. Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Pega la clave del correo en Ajustes → Licencia y selecciona Activar."
+    ],
+    [
+      "¿Y si cambio de Mac o pierdo la clave?",
+      "Conecta tu Mac anterior a internet y desactívala en Ajustes → Licencia. Ingresa la misma clave en la nueva Mac. Si no tienes acceso a la anterior, escribe a soporte con la referencia del pedido."
+    ],
+    [
+      "¿Tengo que pagar por una actualización mayor?",
+      "No. Todas las futuras actualizaciones que publiquemos, incluidas las versiones mayores, están cubiertas sin costo adicional. La licencia no tiene vencimiento programado. Esto no garantiza un calendario de actualizaciones, desarrollo indefinido ni compatibilidad con todas las versiones futuras de macOS."
+    ],
+    [
+      "¿Cómo solicito un reembolso?",
+      "Escribe a prxyeo@gmail.com dentro de los siete días de la compra con tu correo de compra y referencia del pedido. Puedes solicitar el reembolso total sin hacer pruebas previas. Los siete días de prueba comienzan al abrir la app por primera vez. Los siete días para pedir un reembolso comienzan al comprar."
+    ],
+    [
+      "¿Funciona sin conexión?",
+      "Necesitas internet para activar la licencia. Después de verificarla, puedes usar las funciones de pago sin conexión hasta 30 días. Vuelve a conectarte cuando la app te pida verificarla. Los espacios guardados permanecen en tu Mac."
+    ]
+  ],
+  "support_shortcuts_label": "Ayuda con instalación y licencia",
+  "install_help": "Instalar y activar",
+  "license_help": "Recuperar una clave perdida",
+  "transfer_help": "Cambiar de Mac",
+  "trial_button": "Descargar la prueba de 7 días",
+  "buy_button": "Comprar Sideby"
+}

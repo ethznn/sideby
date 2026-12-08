@@ -2,8 +2,12 @@
 
 The public product site is separate from the owner's portfolio:
 
-- English: <https://sidebymac.app/>
+- English sharing link: <https://sidebymac.app/?lang=en>
 - Korean: <https://sidebymac.app/ko/>
+- Japanese: <https://sidebymac.app/ja/>
+- Traditional Chinese: <https://sidebymac.app/zh-hant/>
+- Latin American Spanish: <https://sidebymac.app/es-419/>
+- Brazilian Portuguese: <https://sidebymac.app/pt-br/>
 - Sitemap: <https://sidebymac.app/sitemap.xml>
 
 This repository deploys the Sideby site at the root of its custom domain. The portfolio at
@@ -12,8 +16,10 @@ Do not change that repository or its Pages settings when publishing Sideby.
 
 ## Edit and preview
 
-Text lives in `site/content/en.json` and `site/content/ko.json`. Bilingual policy and support pages use `site/policies/{en,ko}.json` and `site/policy.html`. Both languages
-share `site/template.html`, `site/style.css`, and `site/site.js`.
+Each app language has a matching JSON file in `site/content/` and `site/policies/`.
+The six languages share the HTML templates, styles and script. The upper-right
+language menu links to the same page in each language. Korean pages use Korean
+demo media. All other pages use the English recordings and screenshots.
 
 ```sh
 python3 scripts/build_site.py
@@ -24,7 +30,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory .build/website/sideby
 ```
 
 Open `http://127.0.0.1:8765/` or `/ko/`. The local preview keeps the
-production canonical URLs. Review both languages at narrow and wide widths,
+production canonical URLs. Review the six languages at narrow and wide widths,
 light and dark appearance, keyboard navigation, and with reduced motion.
 
 The hero film may play automatically while visible, except when reduced motion is
@@ -55,7 +61,7 @@ The trial buttons link to the latest Sideby.dmg release asset. Purchase buttons 
 ## Search setup
 
 The pages contain searchable HTML, unique titles and descriptions, self-canonical
-URLs, reciprocal English/Korean `hreflang` links, Open Graph/Twitter preview
+URLs, reciprocal multilingual `hreflang` links, Open Graph/Twitter preview
 metadata, and `WebSite`, `WebPage`, and `SoftwareApplication` structured data.
 Application claims describe the current product: it connects existing macOS
 Spaces and restores saved positions and sizes for eligible windows on ordinary
@@ -74,7 +80,7 @@ rechecked. It is a public verification token, not an API credential.
    `https://sidebymac.app/` using the owner's Google account.
 2. Verify ownership with Google's HTML tag in `site/template.html`, then redeploy.
 3. Submit `https://sidebymac.app/sitemap.xml` in that property.
-4. Inspect the English and Korean URLs, run a live test, and request indexing.
+4. Inspect the localized URLs, run a live test, and request indexing.
 5. Check Page indexing and Search results for impressions, clicks, and queries.
    Search clicks and release-download counts are different from installed users.
 

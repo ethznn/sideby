@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the deployable site, including project-path links and bilingual SEO."""
+"""Verify the deployable site, including project-path links and multilingual SEO."""
 import argparse
 import hashlib
 import json
@@ -29,30 +29,43 @@ parser.add_argument('directory', nargs='?', type=Path, default=Path('.build/webs
 parser.add_argument('--base-url', default='https://sidebymac.app/')
 args = parser.parse_args(); root = args.directory.resolve()
 base = args.base_url.rstrip('/') + '/'; parsed_base = urlparse(base)
-expected = {'index.html', 'ko/index.html', '404.html', '.nojekyll', 'sitemap.xml', 'assets/style.css', 'assets/site.js'}
+languages = ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR']
+prefixes = {code: ('' if code == 'en' else code.lower() + '/') for code in languages}
+expected = {'404.html', '.nojekyll', 'sitemap.xml', 'assets/style.css', 'assets/site.js'}
+expected.update(prefix + 'index.html' for prefix in prefixes.values())
 for language in ['en', 'ko']:
     expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces', 'rename'])
     expected.update(f'assets/sideby-{stem}-{language}.{ext}' for stem in ['marketing', 'screens-together', 'saved-layouts', 'find-return'] for ext in ['png', 'mp4'])
 policy_slugs = ['terms', 'refunds', 'privacy', 'support']
 expected.add('assets/sideby-review-demo-ko.mp4')
-expected.update(prefix + slug + '/index.html' for prefix in ['', 'ko/'] for slug in policy_slugs)
+expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs)
 actual = {str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
 assert actual == expected, f'Unexpected deployment files: {actual ^ expected}'
 assert not any(p.is_symlink() for p in root.rglob('*')), 'Symlinks are not deployable'
 titles = []; descriptions = []
-for language, relative in [('en', 'index.html'), ('ko', 'ko/index.html')]:
+def check_language_links(page, language, suffix):
+    for code, prefix in prefixes.items():
+        path = prefix + suffix
+        assert page.find('link', rel='alternate', hreflang=code, href=base + path)
+        href = parsed_base.path + path + ('?lang=en' if not path else '')
+        [link] = page.find('a', lang=code, hreflang=code, href=href)
+        assert link.get('aria-current') == ('page' if code == language else None)
+    assert page.find('link', rel='alternate', hreflang='x-default', href=base + suffix)
+
+for language, prefix in prefixes.items():
+    relative = prefix + 'index.html'
+    media_lang = 'ko' if language == 'ko' else 'en'
     text = (root / relative).read_text(); page = Page(text)
-    canonical = base + ('' if language == 'en' else 'ko/')
+    canonical = base + prefix
     assert page.find('html', lang=language)
     assert len(page.find('h1')) == 1
     assert page.find('link', rel='canonical', href=canonical)
-    for code, url in [('en', base), ('ko', base + 'ko/'), ('x-default', base)]:
-        assert page.find('link', rel='alternate', hreflang=code, href=url)
+    check_language_links(page, language, '')
     description = page.find('meta', name='description')[0]['content']
     assert len(description) > 50; descriptions.append(description)
     assert page.find('meta', property='og:url', content=canonical)
-    film_hash = hashlib.sha256((root / f'assets/sideby-marketing-{language}.png').read_bytes()).hexdigest()[:12]
-    assert page.find('meta', property='og:image', content=base + f'assets/sideby-marketing-{language}.png?v={film_hash}')
+    film_hash = hashlib.sha256((root / f'assets/sideby-marketing-{media_lang}.png').read_bytes()).hexdigest()[:12]
+    assert page.find('meta', property='og:image', content=base + f'assets/sideby-marketing-{media_lang}.png?v={film_hash}')
     assert page.find('meta', name='twitter:card', content='summary_large_image')
     assert not page.find('meta', name='robots', content='noindex')
     assert 'noindex' not in text.lower()
@@ -61,7 +74,10 @@ for language, relative in [('en', 'index.html'), ('ko', 'ko/index.html')]:
     script_version = hashlib.sha256((root / 'assets/site.js').read_bytes()).hexdigest()[:12]
     assert page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}'), 'Version the script URL so returning visitors receive playback updates'
     data = json.loads(page.json_text); app = next(item for item in data['@graph'] if item['@type'] == 'SoftwareApplication')
-    assert app['name'] == 'Sideby'
+    assert app['name'] == 'Sideby' and app['inLanguage'] == languages
+    assert next(item for item in data['@graph'] if item['@type'] == 'WebSite')['inLanguage'] == languages
+    assert next(item for item in data['@graph'] if item['@type'] == 'WebPage')['inLanguage'] == language
+    assert len(page.find('meta', property='og:locale:alternate')) == len(languages) - 1
     assert app['offers']['price'] == '12.99' and app['offers']['priceCurrency'] == 'USD'
     assert len(page.find('a', href='https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1')) == 2 and app['offers']['url'] == 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
     assert page.find('a', href='https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg') and app['downloadUrl'] == 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg'
@@ -84,22 +100,26 @@ for language, relative in [('en', 'index.html'), ('ko', 'ko/index.html')]:
     assert page.find('a', href='#edit')
     assert len(page.find('video')) == 4, 'Publish the main film and all three short films'
     for video_id, stem in [('film', 'marketing'), ('screens-together', 'screens-together'), ('saved-layouts', 'saved-layouts'), ('find-return', 'find-return')]:
-        version = hashlib.sha256((root / f'assets/sideby-{stem}-{language}.mp4').read_bytes()).hexdigest()[:12]
-        video = page.find('video', id=video_id, src=f'{parsed_base.path}assets/sideby-{stem}-{language}.mp4?v={version}')[0]
+        version = hashlib.sha256((root / f'assets/sideby-{stem}-{media_lang}.mp4').read_bytes()).hexdigest()[:12]
+        video = page.find('video', id=video_id, src=f'{parsed_base.path}assets/sideby-{stem}-{media_lang}.mp4?v={version}')[0]
         assert all(attribute in video for attribute in ['controls', 'muted', 'playsinline', 'loop'])
         assert video['preload'] == 'none' and 'autoplay' not in video, 'Respect reduced motion before loading or playing video'
         assert video.get('aria-label') and video.get('poster') and video['width'] == '1920' and video['height'] == '1080'
         assert video.get('data-autoplay') == ('true' if video_id == 'film' else None)
     for stem in ['gallery', 'editor', 'spaces', 'rename']:
-        version = hashlib.sha256((root / f'assets/sideby-{stem}-{language}.png').read_bytes()).hexdigest()[:12]
-        assert page.find('img', src=f'{parsed_base.path}assets/sideby-{stem}-{language}.png?v={version}', width='2880', height='1800')
+        version = hashlib.sha256((root / f'assets/sideby-{stem}-{media_lang}.png').read_bytes()).hexdigest()[:12]
+        assert page.find('img', src=f'{parsed_base.path}assets/sideby-{stem}-{media_lang}.png?v={version}', width='2880', height='1800')
     assert page.find('a', href='https://buymeacoffee.com/ethznn')
     assert page.find('section', id='pricing')
     assert 'US$12.99' in text
     assert page.find('a', href='mailto:prxyeo@gmail.com')
     for slug in policy_slugs:
-        assert page.find('a', href=parsed_base.path + ('' if language == 'en' else 'ko/') + slug + '/')
-    gallery_caption = '가상 연결과 합성 화면' if language == 'ko' else 'fictional connections and synthetic screens'
+        assert page.find('a', href=parsed_base.path + prefix + slug + '/')
+    gallery_caption = {
+        'en': 'fictional connections and synthetic screens', 'ko': '가상 연결과 합성 화면',
+        'ja': '架空の接続と合成画面', 'zh-Hant': '虛構的組合與合成畫面',
+        'es-419': 'conexiones ficticias y pantallas simuladas', 'pt-BR': 'conexões fictícias e telas simuladas',
+    }[language]
     assert gallery_caption in text, 'Gallery caption must identify the sample content'
     style_version = hashlib.sha256((root / 'assets/style.css').read_bytes()).hexdigest()[:12]
     assert page.find('link', rel='stylesheet', href=f'{parsed_base.path}assets/style.css?v={style_version}')
@@ -134,24 +154,21 @@ for language, relative in [('en', 'index.html'), ('ko', 'ko/index.html')]:
     title = text.split('<title>')[1].split('</title>')[0]; titles.append(title)
     assert 'Mac' in title and 'Sideby' in title
     print(f'PASS {language}: canonical, language links, social metadata, JSON-LD, content, assets, project paths')
-assert len(set(titles)) == 2 and len(set(descriptions)) == 2
-# Every legal page must remain reachable in both languages, including on a custom project path.
-for language, prefix in [('en', ''), ('ko', 'ko/')]:
+assert len(set(titles)) == len(set(descriptions)) == len(languages)
+# Every legal page must remain reachable in every language, including on a custom project path.
+for language, prefix in prefixes.items():
     for slug in policy_slugs:
         relative = prefix + slug + '/index.html'
         text = (root / relative).read_text(); page = Page(text)
         assert page.find('html', lang=language) and len(page.find('h1')) == 1
         assert page.find('link', rel='canonical', href=base + prefix + slug + '/')
-        for code, url in [('en', base + slug + '/'), ('ko', base + 'ko/' + slug + '/'), ('x-default', base + slug + '/')]:
-            assert page.find('link', rel='alternate', hreflang=code, href=url)
+        check_language_links(page, language, slug + '/')
         assert page.find('meta', name='description')
         assert page.find('aside', **{'class': 'policy-notice'})
         assert page.find('a', href='mailto:prxyeo@gmail.com')
         assert not page.find('form')
         assert len(page.find('script')) == 1 and page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}')
         assert page.find('details', **{'class': 'languages'})
-        for code, url in [('en', base + slug + '/'), ('ko', base + 'ko/' + slug + '/')]:
-            assert page.find('a', lang=code, href=url)
         assert '${' not in text and '/Users/' not in text
         for tag, attrs in page.tags:
             for attribute in ['href', 'src']:
@@ -178,6 +195,6 @@ for language, prefix in [('en', ''), ('ko', 'ko/')]:
         assert not any('/releases' in a.get('href','') or urlparse(a.get('href','')).path.lower().endswith(('.dmg','.pkg','.zip')) for a in page.find('a'))
         print(f'PASS {language}/{slug}: readable policy, canonical, language switching, navigation and support')
 urls = [node.text for node in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-assert urls == [base, base + 'ko/'] + [base + prefix + slug + '/' for prefix in ['', 'ko/'] for slug in policy_slugs]
+assert urls == [base + prefix for prefix in prefixes.values()] + [base + prefix + slug + '/' for prefix in prefixes.values() for slug in policy_slugs]
 assert Page((root / '404.html').read_text()).find('meta', name='robots', content='noindex')
 print(f'PASS sitemap and deployment allowlist: {len(actual)} public files; no app bundles or local production files')

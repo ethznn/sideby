@@ -2,28 +2,32 @@
 
 function setupLanguagePicker() {
   const links = [...document.querySelectorAll('.languages a[lang]')];
-  const english = links.find(link => link.lang === 'en');
-  const korean = links.find(link => link.lang === 'ko');
-  if (!english || !korean) return;
+  const destinations = new Map(links.map(link => [link.lang, link]));
+  const picker = document.querySelector('details.languages');
+  if (!picker) return;
 
   const key = 'sideby.homepage.language';
   function remember(language) {
     try { localStorage.setItem(key, language); } catch { /* Storage is optional. */ }
   }
-  const picker = english.closest('details');
   picker.addEventListener('keydown', event => {
     if (event.key === 'Escape' && picker.open) {
       picker.open = false;
       picker.querySelector('summary').focus();
     }
   });
+  picker.addEventListener('focusout', event => {
+    if (event.relatedTarget && !picker.contains(event.relatedTarget)) picker.open = false;
+  });
   document.addEventListener('click', event => {
     if (picker.open && !picker.contains(event.target)) picker.open = false;
   });
-  for (const link of links) link.addEventListener('click', () => {
-    remember(link.lang);
-    link.hash = location.hash;
-  });
+  function syncLinks() {
+    for (const link of links) link.hash = location.hash;
+  }
+  syncLinks();
+  window.addEventListener('hashchange', syncLinks);
+  for (const link of links) link.addEventListener('click', () => remember(link.lang));
 
   const current = new URL(location.href);
   if (!document.querySelector('.hero') || document.documentElement.lang !== 'en') return;
@@ -33,13 +37,19 @@ function setupLanguagePicker() {
   }
   let preference;
   try { preference = localStorage.getItem(key); } catch { /* Use browser preferences. */ }
-  if (!['ko', 'en'].includes(preference)) {
-    preference = (navigator.languages || [navigator.language])
-      .map(language => language.toLowerCase().split('-')[0])
-      .find(language => language === 'ko' || language === 'en');
+  if (!destinations.has(preference)) {
+    preference = undefined;
+    for (const tag of navigator.languages || [navigator.language]) {
+      let locale;
+      try { locale = new Intl.Locale(tag); } catch { continue; }
+      const code = locale.language;
+      if (code === 'zh' && locale.maximize().script !== 'Hant') continue;
+      preference = links.find(link => link.lang.split('-')[0] === code)?.lang;
+      if (preference) break;
+    }
   }
-  if (preference === 'ko') {
-    const target = new URL(korean.href);
+  if (preference && preference !== 'en') {
+    const target = new URL(destinations.get(preference).href);
     target.search = current.search;
     target.hash = current.hash;
     location.replace(target.href);

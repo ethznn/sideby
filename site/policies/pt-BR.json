@@ -1,0 +1,298 @@
+{
+  "updated": "Última atualização em 19 de novembro de 2026",
+  "notice": "O Sideby custa US$12.99 em pagamento único para uma pessoa em até dois Macs. Você pode testar o app por sete dias antes de comprar.",
+  "pages": {
+    "terms": {
+      "title": "Termos de uso",
+      "summary": "O que a compra do Sideby inclui, como funciona o teste e onde encontrar ajuda.",
+      "sections": [
+        {
+          "title": "Quem oferece o Sideby",
+          "paragraphs": [
+            "A A GROVE, desenvolvedora independente da Coreia do Sul, desenvolve o Sideby e oferece suporte. Fale conosco pelo e-mail prxyeo@gmail.com. A Dodo Payments atua como vendedora registrada (Merchant of Record) no checkout e nos serviços de pagamento."
+          ],
+          "links": [
+            [
+              "Entrar em contato com a A GROVE",
+              "mailto:prxyeo@gmail.com"
+            ]
+          ]
+        },
+        {
+          "title": "Uma compra, até dois Macs",
+          "paragraphs": [
+            "O preço de lançamento é US$12.99 em pagamento único, sem assinatura. Os impostos aplicáveis e o valor final aparecem antes da confirmação do pagamento.",
+            "Uma licença permite que uma pessoa use o Sideby em até dois Macs que possua ou controle. Não compartilhe nem revenda a chave. Para trocar de Mac ou resolver um limite de ativação, fale com o suporte."
+          ],
+          "links": []
+        },
+        {
+          "title": "Sete dias para testar",
+          "paragraphs": [
+            "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática. Depois do teste, ative uma licença para continuar alternando ou salvando configurações."
+          ],
+          "links": []
+        },
+        {
+          "title": "Sua licença e as futuras atualizações",
+          "paragraphs": [
+            "A licença não tem vencimento programado. Todas as atualizações que lançarmos, inclusive as de versão principal, estão incluídas sem custo extra. Por exemplo, comprar a versão 1 inclui a versão 2 e posteriores, caso sejam lançadas. Continua valendo o limite de uma pessoa em até dois Macs.",
+            "Este compromisso cobre o acesso a futuras atualizações sem uma nova compra. Não garante um cronograma específico, desenvolvimento indefinido nem compatibilidade com todas as versões futuras do macOS. Mudanças na oferta para novos compradores não eliminam o direito a atualizações de quem comprou sob estes termos."
+          ],
+          "links": []
+        },
+        {
+          "title": "Entrega e ativação",
+          "paragraphs": [
+            "A Dodo Payments processa o pagamento e envia a chave e o acesso ao instalador por e-mail. Abra o DMG, arraste o Sideby para Aplicativos e abra o app. Cole a chave do e-mail em Ajustes → Licença e selecione Ativar.",
+            "Conecte-se à internet para ativar a licença. Após a verificação, você pode usar os recursos pagos offline por até 30 dias. Reconecte-se quando o app solicitar a verificação. Seus espaços salvos ficam no Mac."
+          ],
+          "links": []
+        },
+        {
+          "title": "Uso compatível",
+          "paragraphs": [
+            "O Sideby requer um Mac com Apple silicon e macOS 14 ou posterior, além das permissões indicadas na página do produto. A restauração depende das janelas compatíveis disponíveis e das restrições de cada app. Não reabre apps, documentos nem abas. Confira esses limites antes de comprar. Esta versão foi testada em um M1 Pro com macOS 27.2.1. Não foi executada no Sonoma 14."
+          ],
+          "links": []
+        },
+        {
+          "title": "Reembolsos e seus direitos",
+          "paragraphs": [
+            "Solicite o reembolso integral em até sete dias após a compra. Quando concluído, a licença paga associada é encerrada. Estes termos não limitam seus direitos irrenunciáveis como consumidor."
+          ],
+          "links": [
+            [
+              "Ler a política de reembolso",
+              "/sideby/pt-br/refunds/"
+            ]
+          ]
+        },
+        {
+          "title": "Versões anteriores e outras licenças",
+          "paragraphs": [
+            "Estes termos se aplicam à oferta paga do Sideby. Não revogam direitos já concedidos pela licença MIT de versões anteriores nem substituem licenças de terceiros aplicáveis."
+          ],
+          "links": []
+        },
+        {
+          "title": "Dúvidas e alterações",
+          "paragraphs": [
+            "Escreva para prxyeo@gmail.com sobre compras, compatibilidade ou estes termos. Quando houver alterações, atualizaremos a página com a data de revisão. Os direitos prometidos no checkout continuam valendo para aquela compra."
+          ],
+          "links": []
+        }
+      ]
+    },
+    "refunds": {
+      "title": "Política de reembolso",
+      "summary": "Você pode pedir o reembolso integral em até sete dias após comprar o Sideby.",
+      "sections": [
+        {
+          "title": "Reembolso integral em 7 dias",
+          "paragraphs": [
+            "Se o Sideby não atender às suas necessidades, peça o reembolso integral em até sete dias após a compra. Não é preciso tentar resolver o problema conosco antes. Isso vale para licenças pagas, não para contribuições opcionais feitas por outro serviço.",
+            "O teste gratuito começa quando você abre o app pela primeira vez. O prazo para pedir reembolso é separado e começa na compra."
+          ],
+          "links": []
+        },
+        {
+          "title": "Como solicitar",
+          "paragraphs": [
+            "Escreva para prxyeo@gmail.com pelo e-mail de compra ou inclua esse endereço e o número do pedido. Use “Sideby refund” como assunto. Não envie números de cartão, dados bancários nem documentos de identidade."
+          ],
+          "links": [
+            [
+              "Solicitar reembolso",
+              "mailto:prxyeo@gmail.com?subject=Sideby%20refund"
+            ]
+          ]
+        },
+        {
+          "title": "Como o valor é devolvido",
+          "paragraphs": [
+            "A Dodo Payments devolve o valor ao meio de pagamento original. Solicitamos o valor integral, sem descontar nossos custos de processamento. A Dodo envia uma confirmação após processá-lo. O banco ou provedor determina quando o valor aparece no extrato."
+          ],
+          "links": []
+        },
+        {
+          "title": "O que acontece com a licença",
+          "paragraphs": [
+            "Após o reembolso, a licença paga associada é desativada. Pare de usar essa licença. O reembolso não apaga remotamente um instalador já baixado."
+          ],
+          "links": []
+        },
+        {
+          "title": "Outras situações",
+          "paragraphs": [
+            "Mesmo após sete dias, entre em contato em caso de cobrança duplicada, falha na entrega ou direito previsto na legislação de consumo aplicável. Esta política não limita direitos irrenunciáveis. Coordenaremos com a Dodo Payments as exceções exigidas."
+          ],
+          "links": []
+        },
+        {
+          "title": "Não há assinatura para cancelar",
+          "paragraphs": [
+            "O Sideby é uma compra única. Não há assinatura recorrente nem cobrança automática do teste para cancelar. As futuras atualizações não têm taxa de upgrade separada."
+          ],
+          "links": []
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de privacidade",
+      "summary": "Como o site, o app, o suporte e o processo de compra do Sideby tratam informações.",
+      "sections": [
+        {
+          "title": "Com quem falar",
+          "paragraphs": [
+            "A A GROVE desenvolve o Sideby e presta suporte. Escreva para prxyeo@gmail.com se tiver dúvidas de privacidade ou quiser acessar, corrigir ou excluir informações que nos forneceu. Podemos pedir dados necessários para confirmar que a solicitação é sua."
+          ],
+          "links": []
+        },
+        {
+          "title": "O site",
+          "paragraphs": [
+            "Este site estático não inclui scripts próprios de análise, rastreadores de anúncios, cadastro de contas nem formulário de pagamento. O GitHub Pages hospeda o site e registra endereços IP para fins de segurança. Os links externos levam a serviços com práticas próprias de privacidade.",
+            "Ao escolher o idioma do site, o navegador lembra a preferência neste dispositivo."
+          ],
+          "links": [
+            [
+              "Declaração de privacidade do GitHub",
+              "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            ]
+          ]
+        },
+        {
+          "title": "Seus espaços ficam no Mac",
+          "paragraphs": [
+            "O Sideby usa as permissões concedidas no macOS para conectar Spaces e restaurar janelas compatíveis. As prévias comuns ficam na memória. As imagens das configurações salvas e os dados das janelas ficam no Mac. O Sideby não envia prévias nem texto digitado.",
+            "A gravação de tela para prévias é opcional. Desativá-las interrompe seu uso, mas não apaga imagens de configurações já salvas. Você pode excluir configurações no app e gerenciar permissões nos Ajustes do Sistema do macOS."
+          ],
+          "links": []
+        },
+        {
+          "title": "Compras e verificação de licença",
+          "paragraphs": [
+            "A Dodo Payments processa o pagamento como vendedora registrada. Ela trata dados como e-mail de compra, faturamento, registros de pagamento e direito à licença. Usamos os dados do pedido disponíveis para prestar suporte, consultar compras e coordenar reembolsos. Não recebemos nem armazenamos o número completo do cartão.",
+            "Ao inserir a chave em Ajustes → Licença, o Sideby envia à Dodo a chave e um nome de ativação gerado aleatoriamente. Para verificar ou liberar a ativação, envia a chave e o identificador atribuído pela Dodo. Os registros de licença e teste ficam nas Chaves do macOS deste Mac. Essas solicitações não incluem prévias, conteúdo das janelas nem texto digitado."
+          ],
+          "links": [
+            [
+              "Política de privacidade da Dodo Payments",
+              "https://dodopayments.com/legal/privacy-policy"
+            ]
+          ]
+        },
+        {
+          "title": "E-mail de suporte",
+          "paragraphs": [
+            "Se você nos escrever, receberemos seu endereço de e-mail, a mensagem e os anexos que decidir enviar. Usamos esses dados para responder e resolver o problema. Evite enviar capturas sensíveis, senhas, chaves completas ou dados de cartão, salvo quando exigido por um procedimento de suporte específico e adequado. Nosso provedor de e-mail processa as mensagens para entrega e armazenamento."
+          ],
+          "links": []
+        },
+        {
+          "title": "Retenção e compartilhamento",
+          "paragraphs": [
+            "Mantemos registros de suporte e compra apenas pelo tempo necessário para atender à solicitação, administrar a licença, resolver disputas e cumprir obrigações legais de registro. Excluímos ou anonimizamos os registros quando não são mais necessários. Os dados locais dos seus espaços ficam sob seu controle no Mac.",
+            "Não vendemos suas informações pessoais. Os serviços de hospedagem, pagamento e e-mail necessários ao site e ao suporte tratam informações, que podem ser processadas fora do seu país conforme os acordos desses provedores. Podemos divulgá-las quando exigido por lei. A Dodo mantém registros de pagamento de forma independente conforme a própria política."
+          ],
+          "links": []
+        },
+        {
+          "title": "Solicitações e alterações",
+          "paragraphs": [
+            "Escreva para exercer os direitos de privacidade aplicáveis ou tirar dúvidas sobre retenção. Por razões legais, nós ou a Dodo podemos precisar manter certos registros mesmo após um pedido de exclusão. Explicaremos qualquer limitação. Atualizaremos esta página se nossas práticas mudarem."
+          ],
+          "links": []
+        }
+      ]
+    },
+    "support": {
+      "title": "Suporte",
+      "summary": "Ajuda da A GROVE com o Sideby, compras, licenças e reembolsos.",
+      "sections": [
+        {
+          "title": "Falar com o desenvolvedor",
+          "paragraphs": [
+            "Escreva para prxyeo@gmail.com se precisar de ajuda. O suporte está disponível em inglês e coreano. Quem responde é a própria desenvolvedora, a A GROVE, da Coreia do Sul."
+          ],
+          "links": [
+            [
+              "Enviar e-mail ao suporte do Sideby",
+              "mailto:prxyeo@gmail.com?subject=Sideby%20support"
+            ]
+          ]
+        },
+        {
+          "title": "Disponibilidade atual",
+          "paragraphs": [
+            "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática."
+          ],
+          "links": []
+        },
+        {
+          "title": "Problemas com o app",
+          "paragraphs": [
+            "Informe a versão do Sideby e do macOS, o modelo do Mac, os monitores e os passos até o problema. Descreva o resultado esperado e o que ocorreu. Se enviar uma captura, remova antes informações pessoais ou confidenciais."
+          ],
+          "links": []
+        },
+        {
+          "id": "installation",
+          "title": "Instalar e ativar",
+          "paragraphs": [
+            "Requer um Mac com Apple silicon e macOS 14 ou posterior. Esta versão foi testada em um M1 Pro com macOS 27.2.1. Não foi executada no Sonoma 14.",
+            "Abra o DMG, arraste o Sideby para Aplicativos e abra o app. Após comprar, cole a chave do e-mail em Ajustes → Licença e selecione Ativar.",
+            "Quando solicitado, permita Acessibilidade e troca de telas. A gravação de tela permite usar as prévias opcionais."
+          ],
+          "links": []
+        },
+        {
+          "id": "license",
+          "title": "Recuperar uma chave de licença perdida",
+          "paragraphs": [
+            "A Dodo Payments envia a chave por e-mail. Procure a confirmação da compra na caixa de entrada e no spam. Se não encontrar, escreva pelo e-mail de compra e inclua o número do pedido, se disponível. Não envie a chave completa nem o número do cartão."
+          ],
+          "links": [
+            [
+              "Pedir ajuda com uma chave perdida",
+              "mailto:prxyeo@gmail.com?subject=Sideby%20license"
+            ]
+          ]
+        },
+        {
+          "id": "move-mac",
+          "title": "Trocar de Mac",
+          "paragraphs": [
+            "Conecte o Mac antigo à internet e desative-o em Ajustes → Licença. Insira a mesma chave no novo Mac. Se não tiver acesso ao antigo, envie o número do pedido ao suporte por e-mail."
+          ],
+          "links": [
+            [
+              "Pedir ajuda para trocar de Mac",
+              "mailto:prxyeo@gmail.com?subject=Sideby%20Mac%20transfer"
+            ]
+          ]
+        },
+        {
+          "title": "Reembolsos",
+          "paragraphs": [
+            "Solicite o reembolso integral por e-mail em até sete dias após a compra. Não é preciso tentar corrigir o problema antes."
+          ],
+          "links": [
+            [
+              "Política de reembolso",
+              "/sideby/pt-br/refunds/"
+            ]
+          ]
+        },
+        {
+          "title": "Responsabilidades pelo produto e pagamento",
+          "paragraphs": [
+            "A A GROVE responde por dúvidas sobre o app, compatibilidade e uso da licença. A Dodo Payments cuida do checkout e processa pagamentos como vendedora registrada. Se precisar da ajuda da Dodo, indicaremos o canal de suporte adequado."
+          ],
+          "links": []
+        }
+      ]
+    }
+  }
+}

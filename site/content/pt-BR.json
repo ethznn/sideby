@@ -1,0 +1,208 @@
+{
+  "install_question": "Problemas para instalar?",
+  "feedback_label": "Relatar um problema ou sugerir uma ideia",
+  "lang": "pt-BR",
+  "title": "Sideby — Encontre seu espaço de trabalho no Mac pelas telas",
+  "description": "Passe da programação ao planejamento em todos os monitores de uma vez. Salve várias disposições de janelas na mesma mesa, escolha pela prévia e edite as conexões entre Spaces pela barra de menus.",
+  "skip": "Pular para o conteúdo",
+  "nav_how": "Como funciona",
+  "nav_faq": "Dúvidas",
+  "language_label": "Idioma",
+  "eyebrow": "ALTERNADOR DE MESAS PARA MAC",
+  "hero_1": "Mude de tarefa.",
+  "hero_2": "As telas vão junto.",
+  "intro": "Para programar, deixe o editor e a documentação juntos. Para planejar, use o quadro e o chat. Salve cada combinação uma vez e escolha na galeria para voltar à tarefa em todos os monitores.",
+  "requirements": "macOS 14+ · Apple silicon",
+  "film_alt": "O Sideby alterna dois monitores entre programação e planejamento e volta à disposição salva",
+  "film_note": "18 segundos. A galeria real do Sideby aparece em inglês, com telas fictícias. As transições e mudanças de disposição são editadas e não medem a velocidade do app.",
+  "benefit_label": "MENOS TEMPO PROCURANDO",
+  "benefit_title": "Volte à tarefa em um só passo.",
+  "benefit_text": "Código e documentação. Planos e conversas. Agrupe as telas que usa juntas para não ter de procurá-las em cada monitor.",
+  "benefits": [
+    "Alterne os Spaces de vários monitores ao mesmo tempo.",
+    "Salve diferentes disposições de janelas na mesma mesa.",
+    "Identifique a próxima tarefa pelas prévias grandes."
+  ],
+  "how_title": "Salve a disposição atual.",
+  "how_intro": "Organize as janelas e salve a disposição. Uma mesa pode ter várias.",
+  "steps": [
+    [
+      "Conceda as permissões.",
+      "Siga o guia para permitir Acessibilidade e troca de telas. Se quiser miniaturas, permita as prévias."
+    ],
+    [
+      "Salve a configuração atual.",
+      "Segure ⌥⇧Space e clique no botão central para salvar as telas atuais e a disposição das janelas compatíveis em uma nova conexão. Use o lápis para renomeá-la depois."
+    ],
+    [
+      "Veja a prévia e volte.",
+      "Clique em uma imagem da galeria para alternar os Spaces conectados e restaurar a disposição salva."
+    ]
+  ],
+  "matrix_label": "ESCOLHA PELAS TELAS",
+  "matrix_title": "Achou a tarefa que procurava.",
+  "matrix_text": "Segure ⌥⇧Space para abrir a galeria no monitor do cursor. Clique em uma imagem para mudar de conexão. “Levar adiante” só altera a ordem das prévias. Ao renomear, a galeria continua aberta. Ajustes abre a janela de configuração.",
+  "matrix_alt": "Galeria do Sideby com configurações numeradas acima de duas colunas de prévias",
+  "matrix_note": "Galeria real com conexões fictícias e telas simuladas. Nenhuma mesa pessoal foi capturada.",
+  "small_features": [
+    [
+      "Funciona com um só monitor.",
+      "Salve várias posições e tamanhos de janela em uma mesa. Com mais monitores, você pode alternar os Spaces juntos."
+    ],
+    [
+      "Se faltar uma janela, pode continuar.",
+      "Janelas fechadas ou reiniciadas são ignoradas. O Sideby restaura as disponíveis quando possível e mostra o resultado."
+    ],
+    [
+      "Prévias quando você precisa.",
+      "Imagens recentes são reutilizadas, sem gravação contínua nem capturas periódicas. Visite uma mesa uma vez para criar sua prévia."
+    ]
+  ],
+  "faq_title": "Dúvidas frequentes",
+  "faqs": [
+    [
+      "O que o Sideby memoriza?",
+      "Os Spaces conectados e as disposições que você salva, com posição, tamanho e janela em foco. Se permitir prévias, uma miniatura daquele momento também fica no Mac. Salvar a mesma mesa de novo cria outra configuração."
+    ],
+    [
+      "Ele reabre apps ou restaura todas as janelas?",
+      "Após alternar os Spaces, restaura as janelas salvas ainda disponíveis nas mesas comuns de destino. Não reabre apps, documentos nem abas, nem traz janelas de outro Space. Em tela cheia, apenas alterna o Space. Para restaurar disposições, desative o Organizador Visual. Valem os limites de tamanho de cada app."
+    ],
+    [
+      "O que acontece se eu desconectar um monitor?",
+      "As conexões são mantidas. Exiba os monitores desconectados para consultá-las e reconecte o monitor para voltar a usá-las."
+    ],
+    [
+      "Quais modelos de Mac são compatíveis?",
+      "Requer um Mac com Apple silicon e macOS 14 ou posterior. Esta versão foi testada em um M1 Pro com macOS 27.2.1. Não foi executada no Sonoma 14."
+    ],
+    [
+      "Quais permissões são necessárias?",
+      "Acessibilidade permite os comandos globais configurados e a restauração das janelas. A permissão de troca de telas permite alternar mesas. Algumas ações também exigem automação do System Events. A gravação de tela é opcional e só é solicitada ao permitir prévias."
+    ],
+    [
+      "Onde ficam as prévias das telas?",
+      "As prévias comuns ficam na memória. Imagens das configurações salvas e dados das janelas ficam no Mac. Desativar as prévias não apaga as imagens salvas. Imagens e texto digitado não são enviados."
+    ]
+  ],
+  "end_title": "Volte à tarefa com todas as telas.",
+  "end_text": "Conecte as telas que está usando e passe para a próxima tarefa.",
+  "docs": "Como funciona",
+  "privacy": "Política de privacidade",
+  "footer": "Mude de tarefa. As telas vão junto.",
+  "nav_editor": "Conexões",
+  "editor_label": "Prévias e conexões",
+  "editor_title": "Mais espaço para ver e editar.",
+  "editor_text": "Clique no Sideby na barra de menus para abrir Ajustes → Conexões entre Spaces. Expanda a lista e arraste telas para as conexões. Pressione Esc ou clique novamente no ícone para fechar.",
+  "editor_note": "As alterações são salvas na hora. Use o controle de troca conjunta para alternar as telas e Desfazer ou ⌘Z para reverter edições. Nas conexões existentes, a lista começa recolhida.",
+  "editor_alt": "Editor de conexões com prévias e controles para mostrar a lista e alternar os Spaces juntos",
+  "editor_overview": "E se as mesas ou os monitores mudarem?",
+  "editor_overview_text": "Encontre as novas mesas na lista superior e conecte-as. Se uma desaparecer, escolha outra na célula correspondente. O Sideby não a substitui por outra na mesma posição. Monitores desconectados mantêm suas conexões.",
+  "image_enlarge": "Ver imagem em tamanho real",
+  "tutorial_title": "Para cada tarefa, um conjunto de telas.",
+  "tutorial_text": "Três exemplos de seis segundos com telas fictícias e transições editadas. Dê o play para assistir.",
+  "editor_image_note": "Interface real com dados fictícios e prévias simuladas.",
+  "table_title": "Ver a lista de Spaces expandida",
+  "table_alt": "Prévias de Spaces agrupadas por monitor acima da tabela editável de conexões",
+  "table_note": "Arraste dentro da linha do mesmo monitor para conectar. Editar ou arrastar células não alterna as telas reais.",
+  "video_download": "Baixar vídeo",
+  "short_films": [
+    [
+      "screens-together",
+      "Uma troca, dois monitores.",
+      "Da programação ao planejamento, os dois monitores acompanham a tarefa."
+    ],
+    [
+      "saved-layouts",
+      "Cada janela no seu lugar.",
+      "Volte à mesa salva e recupere a posição e o tamanho das janelas disponíveis."
+    ],
+    [
+      "find-return",
+      "Mude de tarefa e volte à sua.",
+      "Reconheça seu espaço pelas prévias e traga as telas conectadas junto."
+    ]
+  ],
+  "rename_alt": "Janela para renomear uma conexão sobre a galeria, com botões para cancelar e aplicar",
+  "rename_note": "Clique no nome da conexão ou no lápis para renomeá-la.",
+  "support_label": "☕ Me pague um café",
+  "support_copy": "Gostou do Sideby? Você pode me pagar um café ☕",
+  "availability_title": "Sideby for Mac",
+  "availability_text": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado em um M1 Pro com macOS 27.2.1. Não foi executado no Sonoma 14. Disponível em inglês, coreano, japonês, chinês tradicional, espanhol da América Latina e português do Brasil.",
+  "explore": "Conheça o Sideby",
+  "nav_pricing": "Preço",
+  "pricing_label": "UMA COMPRA PARA SEUS ESPAÇOS",
+  "pricing_title": "Compre uma vez, com futuras atualizações incluídas.",
+  "pricing_intro": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
+  "price": "US$12.99",
+  "price_caption": "Pagamento único · sem assinatura",
+  "price_tax": "Os impostos aplicáveis e o total aparecem antes de você confirmar o pagamento.",
+  "pricing_terms": "Ver os termos da licença",
+  "contact_label": "Falar com o suporte",
+  "publisher": "O Sideby é desenvolvido e mantido pela A GROVE, na Coreia do Sul.",
+  "legal_nav": "Políticas e suporte",
+  "terms_label": "Termos de uso",
+  "refunds_label": "Política de reembolso",
+  "support_page_label": "Suporte",
+  "donation_note": "Contribuições opcionais não incluem uma licença do Sideby.",
+  "pricing_facts": [
+    [
+      "Teste de 7 dias com todos os recursos",
+      "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática."
+    ],
+    [
+      "Uma pessoa, até dois Macs",
+      "Use a mesma licença em até dois Macs seus."
+    ],
+    [
+      "Download e licença por e-mail",
+      "A Dodo Payments processa o pagamento e envia por e-mail a chave de licença e o acesso ao instalador."
+    ],
+    [
+      "Todas as futuras atualizações incluídas",
+      "Todas as atualizações que lançarmos, inclusive as de versão principal, estão incluídas sem custo extra para uma pessoa em até dois Macs."
+    ],
+    [
+      "Reembolso integral em 7 dias",
+      "Solicite o reembolso integral em até sete dias após a compra."
+    ]
+  ],
+  "hero_buy": "Comprar por US$12.99",
+  "hero_offer": "US$12.99 uma única vez · Até dois Macs seus",
+  "hero_trial": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
+  "watch_demo": "Ver a demonstração de 18 segundos",
+  "purchase_faq_title": "Antes de comprar.",
+  "purchase_faq_label": "COMPRA E LICENÇA",
+  "purchase_faqs": [
+    [
+      "Vou pagar quando o teste terminar?",
+      "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática."
+    ],
+    [
+      "O que recebo após a compra?",
+      "A Dodo Payments processa o pagamento e envia a chave e o acesso ao instalador por e-mail. Abra o DMG, arraste o Sideby para Aplicativos e abra o app. Cole a chave do e-mail em Ajustes → Licença e selecione Ativar."
+    ],
+    [
+      "E se eu trocar de Mac ou perder a chave?",
+      "Conecte o Mac antigo à internet e desative-o em Ajustes → Licença. Insira a mesma chave no novo Mac. Se não tiver acesso ao antigo, envie o número do pedido ao suporte por e-mail."
+    ],
+    [
+      "Preciso pagar por uma atualização de versão principal?",
+      "Não. Todas as atualizações que lançarmos, inclusive versões principais, estão incluídas sem custo extra. A licença não tem vencimento programado. Isso não garante um cronograma de atualizações, desenvolvimento indefinido nem compatibilidade com todas as versões futuras do macOS."
+    ],
+    [
+      "Como peço reembolso?",
+      "Escreva para prxyeo@gmail.com em até sete dias após a compra com o e-mail de compra e o número do pedido para solicitar o reembolso integral. Não é preciso tentar corrigir o problema antes. O teste de sete dias começa ao abrir o app pela primeira vez. O prazo de sete dias para reembolso começa na compra."
+    ],
+    [
+      "Posso usar sem internet?",
+      "Conecte-se à internet para ativar a licença. Após a verificação, você pode usar os recursos pagos offline por até 30 dias. Reconecte-se quando o app solicitar a verificação. Seus espaços salvos ficam no Mac."
+    ]
+  ],
+  "support_shortcuts_label": "Ajuda com instalação e licença",
+  "install_help": "Instalar e ativar",
+  "license_help": "Recuperar uma chave perdida",
+  "transfer_help": "Trocar de Mac",
+  "trial_button": "Baixar o teste de 7 dias",
+  "buy_button": "Comprar o Sideby"
+}
