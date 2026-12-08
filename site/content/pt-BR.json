@@ -1,5 +1,4 @@
 {
-  "install_question": "Problemas para instalar?",
   "feedback_label": "Relatar um problema ou sugerir uma ideia",
   "lang": "pt-BR",
   "title": "Sideby — Encontre seu espaço de trabalho no Mac pelas telas",
@@ -13,7 +12,6 @@
   "hero_2": "Nas duas telas.",
   "intro": "Salve o editor e a documentação para programar, o quadro e o chat para planejar. Escolha uma tarefa e alterne os dois monitores de uma vez.",
   "requirements": "macOS 14+ · Apple silicon",
-  "film_alt": "O Sideby alterna dois monitores entre programação e planejamento e volta à disposição salva",
   "film_note": "Demonstração editada em inglês com espaços de exemplo.",
   "benefit_label": "MENOS TEMPO PROCURANDO",
   "benefit_title": "Volte à tarefa em um só passo.",
@@ -99,30 +97,11 @@
   "editor_overview": "E se as mesas ou os monitores mudarem?",
   "editor_overview_text": "Encontre as novas mesas na lista superior e conecte-as. Se uma desaparecer, escolha outra na célula correspondente. O Sideby não a substitui por outra na mesma posição. Monitores desconectados mantêm suas conexões.",
   "image_enlarge": "Ver imagem em tamanho real",
-  "tutorial_title": "Para cada tarefa, um conjunto de telas.",
-  "tutorial_text": "Três exemplos de seis segundos com telas fictícias e transições editadas. Dê o play para assistir.",
   "editor_image_note": "Interface real com dados fictícios e prévias simuladas.",
   "table_title": "Ver a lista de Spaces expandida",
   "table_alt": "Prévias de Spaces agrupadas por monitor acima da tabela editável de conexões",
   "table_note": "Arraste dentro da linha do mesmo monitor para conectar. Editar ou arrastar células não alterna as telas reais.",
   "video_download": "Baixar vídeo",
-  "short_films": [
-    [
-      "screens-together",
-      "Uma troca, dois monitores.",
-      "Da programação ao planejamento, os dois monitores acompanham a tarefa."
-    ],
-    [
-      "saved-layouts",
-      "Cada janela no seu lugar.",
-      "Volte à mesa salva e recupere a posição e o tamanho das janelas disponíveis."
-    ],
-    [
-      "find-return",
-      "Mude de tarefa e volte à sua.",
-      "Reconheça seu espaço pelas prévias e traga as telas conectadas junto."
-    ]
-  ],
   "rename_alt": "Janela para renomear uma conexão sobre a galeria, com botões para cancelar e aplicar",
   "rename_note": "Clique no nome da conexão ou no lápis para renomeá-la.",
   "support_label": "☕ Me pague um café",
@@ -167,9 +146,6 @@
       "Solicite o reembolso integral em até sete dias após a compra."
     ]
   ],
-  "hero_buy": "Comprar por US$12.99",
-  "hero_offer": "US$12.99 uma única vez · Até dois Macs seus",
-  "hero_trial": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
   "watch_demo": "Ver demonstração",
   "purchase_faq_title": "Antes de comprar.",
   "purchase_faq_label": "COMPRA E LICENÇA",

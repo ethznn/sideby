@@ -90,7 +90,6 @@ for language in languages:
                   language_picker=language_picker(language, content['language_label']))
     for stem in screenshots:
         values[f'{stem}_image_version'] = media(f'{stem}-{media_lang}', 'png')
-    values['marketing_png_version'] = media(f'marketing-{media_lang}', 'png')
     for extension in ['png', 'mp4']:
         values[f'switch_{extension}_version'] = media(f'switch-{media_lang}', extension)
     for state in ['before', 'after']:

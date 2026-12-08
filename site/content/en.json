@@ -1,5 +1,4 @@
 {
-  "install_question": "Trouble installing?",
   "feedback_label": "Report a problem or suggest an idea",
   "lang": "en",
   "title": "Sideby — Pick your Mac workspace by its screens",
@@ -13,7 +12,6 @@
   "hero_2": "Both screens follow.",
   "intro": "Save your editor and docs as one workspace, your board and chat as another. Choose one to bring both displays back together.",
   "requirements": "macOS 14+ · Apple silicon",
-  "film_alt": "Sideby switches development and planning screens together across two displays and returns to a saved layout",
   "film_note": "Edited demo with sample workspaces.",
   "benefit_label": "LESS LOOKING FOR THAT SCREEN",
   "benefit_title": "Back to your task. In one move.",
@@ -99,30 +97,11 @@
   "editor_overview": "What if desktops or displays change?",
   "editor_overview_text": "Find new desktops in the upper list and connect them. If a desktop disappears, choose again in the affected cell. Sideby never replaces it with a different desktop at the same position. Disconnected displays keep their connections.",
   "image_enlarge": "View full-size image",
-  "tutorial_title": "A different task. A different set of screens.",
-  "tutorial_text": "Three six-second examples with fictional screens and edited transitions. Press play to explore.",
   "editor_image_note": "Current product UI with fictional data and synthetic screen previews.",
   "table_title": "See the expanded Space list",
   "table_alt": "Expanded Space previews grouped by display above the editable connection table",
   "table_note": "Drag within the same display's row to connect. Editing or dragging cells does not switch actual screens.",
   "video_download": "Download video",
-  "short_films": [
-    [
-      "screens-together",
-      "One move, both displays.",
-      "From development to planning, both displays arrive at the same task."
-    ],
-    [
-      "saved-layouts",
-      "Back where you left them.",
-      "Arrive at the saved desktop, then restore the positions and sizes of available saved windows."
-    ],
-    [
-      "find-return",
-      "Another task. Then back to yours.",
-      "Recognize the workspace in its previews and bring your connected screens along."
-    ]
-  ],
   "rename_alt": "Rename connection dialog above the gallery, with Cancel and Apply buttons",
   "rename_note": "Click a connection name or its pencil to rename it.",
   "support_label": "☕ Buy me a coffee",
@@ -167,9 +146,6 @@
       "Request a full refund within seven days of purchase."
     ]
   ],
-  "hero_buy": "Buy for US$12.99",
-  "hero_offer": "US$12.99 once · Up to two of your Macs",
-  "hero_trial": "Try all features for seven days from first launch. No card or automatic charge.",
   "watch_demo": "Watch demo",
   "purchase_faq_title": "Before you buy.",
   "purchase_faq_label": "PURCHASE & LICENSE",

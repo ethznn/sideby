@@ -1,5 +1,4 @@
 {
-  "install_question": "安裝時遇到問題？",
   "feedback_label": "回報問題或提供建議",
   "lang": "zh-Hant",
   "title": "Sideby — 看畫面選擇你的 Mac 工作空間",
@@ -13,7 +12,6 @@
   "hero_2": "兩個畫面一起換。",
   "intro": "把編輯器與文件存成開發組合，再把看板與聊天視窗存成規劃組合。選好工作，兩台顯示器就一起切換。",
   "requirements": "macOS 14+ · Apple silicon",
-  "film_alt": "Sideby 在兩台顯示器上同步切換開發與規劃畫面，再還原儲存的配置",
   "film_note": "本示範使用英文版與虛構的工作空間，並經過剪輯。",
   "benefit_label": "少花時間找畫面",
   "benefit_title": "一步回到手邊的工作。",
@@ -99,30 +97,11 @@
   "editor_overview": "桌面或顯示器改變時怎麼辦？",
   "editor_overview_text": "可在上方列表找到並連結新桌面。若某個桌面消失，請在對應儲存格重新選擇。Sideby 不會以排序位置相同的其他桌面取代它。拔除顯示器後仍會保留其組合。",
   "image_enlarge": "檢視原尺寸圖片",
-  "tutorial_title": "不同的工作，搭配不同畫面。",
-  "tutorial_text": "三段各 6 秒的示範使用虛構畫面和剪輯過的轉場。點選播放即可觀看。",
   "editor_image_note": "實際介面搭配虛構資料與合成預覽。",
   "table_title": "查看展開的空間列表",
   "table_alt": "可編輯的連結表格上方，依顯示器分組列出展開的空間預覽",
   "table_note": "在同一台顯示器的列內拖曳即可連結。編輯或拖曳儲存格不會切換實際畫面。",
   "video_download": "下載影片",
-  "short_films": [
-    [
-      "screens-together",
-      "一個動作，兩台同步。",
-      "從開發轉到規劃時，兩台顯示器一起切換到同一項工作。"
-    ],
-    [
-      "saved-layouts",
-      "視窗回到原位。",
-      "切換到已儲存的桌面，還原仍可用視窗的位置與大小。"
-    ],
-    [
-      "find-return",
-      "切換工作，再回到原處。",
-      "從預覽認出工作空間，把連結的畫面一起帶回來。"
-    ]
-  ],
   "rename_alt": "圖庫上方的組合重新命名視窗，含取消和套用按鈕",
   "rename_note": "點選組合名稱或鉛筆圖示即可重新命名。",
   "support_label": "☕ 請我喝杯咖啡",
@@ -167,9 +146,6 @@
       "購買後 7 天內可申請全額退款。"
     ]
   ],
-  "hero_buy": "以 US$12.99 購買",
-  "hero_offer": "US$12.99 一次付費 · 最多兩台自用 Mac",
-  "hero_trial": "首次開啟後可試用所有功能 7 天。無須信用卡，不會自動扣款。",
   "watch_demo": "觀看示範",
   "purchase_faq_title": "購買前須知。",
   "purchase_faq_label": "購買與授權",

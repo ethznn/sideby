@@ -33,10 +33,10 @@ Open `http://127.0.0.1:8765/` or `/ko/`. The local preview keeps the
 production canonical URLs. Review the six languages at narrow and wide widths,
 light and dark appearance, keyboard navigation, and with reduced motion.
 
-The hero film may play automatically while visible, except when reduced motion is
-preferred. All three short films start only on request. Native controls support
-pause, seeking and fullscreen. Videos pause outside the viewport or in a hidden
-tab; manually paused videos stay paused. Download links work without JavaScript.
+The 9.6-second demo shows saving a workspace, switching both displays and
+returning to the saved layout. It starts on request and pauses when it leaves
+the viewport or the tab is hidden. Native playback controls and the video
+download link work without JavaScript. Two still images show layout restoration.
 No analytics, external fonts, or third-party JavaScript are included.
 
 Scripts, styles, screenshots, posters and videos use content-hashed URLs. The

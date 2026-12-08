@@ -36,7 +36,7 @@ expected.update(prefix + 'index.html' for prefix in prefixes.values())
 for language in ['en', 'ko']:
     expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces', 'rename'])
     expected.update(f'assets/sideby-{stem}-{language}.{ext}' for stem in ['switch'] for ext in ['png', 'mp4'])
-    expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['marketing', 'layout-before', 'layout-after'])
+    expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['layout-before', 'layout-after'])
 policy_slugs = ['terms', 'refunds', 'privacy', 'support']
 expected.add('assets/sideby-review-demo-ko.mp4')
 expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs)
@@ -65,8 +65,8 @@ for language, prefix in prefixes.items():
     description = page.find('meta', name='description')[0]['content']
     assert len(description) > 50; descriptions.append(description)
     assert page.find('meta', property='og:url', content=canonical)
-    film_hash = hashlib.sha256((root / f'assets/sideby-marketing-{media_lang}.png').read_bytes()).hexdigest()[:12]
-    assert page.find('meta', property='og:image', content=base + f'assets/sideby-marketing-{media_lang}.png?v={film_hash}')
+    film_hash = hashlib.sha256((root / f'assets/sideby-switch-{media_lang}.png').read_bytes()).hexdigest()[:12]
+    assert page.find('meta', property='og:image', content=base + f'assets/sideby-switch-{media_lang}.png?v={film_hash}')
     assert page.find('meta', name='twitter:card', content='summary_large_image')
     assert not page.find('meta', name='robots', content='noindex')
     assert 'noindex' not in text.lower()

@@ -1,5 +1,4 @@
 {
-  "install_question": "¿Problemas al instalar?",
   "feedback_label": "Reportar un problema o sugerir una idea",
   "lang": "es-419",
   "title": "Sideby — Elige tu espacio de trabajo en Mac por sus pantallas",
@@ -13,7 +12,6 @@
   "hero_2": "En dos pantallas.",
   "intro": "Guarda el editor y la documentación para programar, el tablero y el chat para planificar. Elige una tarea y cambia ambos monitores a la vez.",
   "requirements": "macOS 14+ · Apple silicon",
-  "film_alt": "Sideby cambia dos monitores de programación a planificación y recupera una distribución guardada",
   "film_note": "Demo editada en inglés con espacios de ejemplo.",
   "benefit_label": "MENOS TIEMPO BUSCANDO",
   "benefit_title": "Vuelve a tu tarea en un solo paso.",
@@ -99,30 +97,11 @@
   "editor_overview": "¿Y si cambian los escritorios o monitores?",
   "editor_overview_text": "Busca los nuevos escritorios en la lista superior y conéctalos. Si desaparece uno, vuelve a elegir en la celda correspondiente. Sideby no lo sustituye por otro en la misma posición. Las conexiones se conservan al desconectar el monitor.",
   "image_enlarge": "Ver imagen completa",
-  "tutorial_title": "Una tarea distinta, otras pantallas.",
-  "tutorial_text": "Tres ejemplos de seis segundos con pantallas ficticias y transiciones editadas. Presiona reproducir para verlos.",
   "editor_image_note": "Interfaz real con datos ficticios y vistas previas simuladas.",
   "table_title": "Ver la lista de Spaces expandida",
   "table_alt": "Vistas previas de Spaces agrupadas por monitor sobre la tabla de conexiones editable",
   "table_note": "Arrastra dentro de la fila del mismo monitor para conectar. Editar o arrastrar celdas no cambia las pantallas reales.",
   "video_download": "Descargar video",
-  "short_films": [
-    [
-      "screens-together",
-      "Un solo cambio, dos monitores.",
-      "De programar a planificar, ambos monitores pasan a la misma tarea."
-    ],
-    [
-      "saved-layouts",
-      "Todo vuelve a su lugar.",
-      "Vuelve al escritorio guardado y recupera la posición y el tamaño de las ventanas disponibles."
-    ],
-    [
-      "find-return",
-      "Cambia de tarea y vuelve a la tuya.",
-      "Reconoce tu espacio en las vistas previas y recupera todas las pantallas conectadas."
-    ]
-  ],
   "rename_alt": "Cuadro para renombrar una conexión sobre la galería, con botones para cancelar y aplicar",
   "rename_note": "Haz clic en el nombre de la conexión o en el lápiz para renombrarla.",
   "support_label": "☕ Invítame un café",
@@ -167,9 +146,6 @@
       "Solicita el reembolso total dentro de los siete días posteriores a la compra."
     ]
   ],
-  "hero_buy": "Comprar por US$12.99",
-  "hero_offer": "US$12.99 por única vez · Hasta dos de tus Mac",
-  "hero_trial": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
   "watch_demo": "Ver demo",
   "purchase_faq_title": "Antes de comprar.",
   "purchase_faq_label": "COMPRA Y LICENCIA",
