@@ -1,4 +1,6 @@
 {
+  "install_question": "Trouble installing?",
+  "feedback_label": "Report a problem or suggest an idea",
   "lang": "en",
   "title": "Sideby — Pick your Mac workspace by its screens",
   "description": "Switch from development to planning across your Mac displays together. Save different window layouts on the same desktop, choose workspaces in a large visual gallery, and edit Space connections directly from the menu bar.",

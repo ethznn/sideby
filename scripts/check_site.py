@@ -26,7 +26,7 @@ class Page(HTMLParser):
 
 parser = argparse.ArgumentParser()
 parser.add_argument('directory', nargs='?', type=Path, default=Path('.build/website/sideby'))
-parser.add_argument('--base-url', default='https://ethznn.github.io/sideby/')
+parser.add_argument('--base-url', default='https://sidebymac.app/')
 args = parser.parse_args(); root = args.directory.resolve()
 base = args.base_url.rstrip('/') + '/'; parsed_base = urlparse(base)
 expected = {'index.html', 'ko/index.html', '404.html', '.nojekyll', 'sitemap.xml', 'assets/style.css', 'assets/site.js'}

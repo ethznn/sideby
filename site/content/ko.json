@@ -1,4 +1,6 @@
 {
+  "install_question": "설치가 안 되나요?",
+  "feedback_label": "문제 신고 · 아이디어 보내기",
   "lang": "ko",
   "title": "Sideby — 화면으로 고르는 Mac 작업 공간",
   "description": "개발하던 화면에서 기획하던 화면으로. Sideby로 Mac의 여러 Space를 함께 전환하고, 같은 데스크탑의 서로 다른 창 배치를 저장하세요. 큰 화면 갤러리와 메뉴 막대 연결표로 작업 화면을 찾고 정리합니다.",

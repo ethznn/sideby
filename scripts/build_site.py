@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument('--output', type=Path, default=ROOT / '.build/website/sideby')
-parser.add_argument('--base-url', default='https://ethznn.github.io/sideby/')
+parser.add_argument('--base-url', default='https://sidebymac.app/')
 args = parser.parse_args()
 base = args.base_url.rstrip('/') + '/'
 parsed = urlparse(base)
