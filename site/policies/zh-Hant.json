@@ -251,9 +251,14 @@
           "id": "license",
           "title": "找回遺失的授權金鑰",
           "paragraphs": [
+            "在客戶入口網站輸入購買 Sideby 時使用的電子郵件地址。開啟信中的登入連結，即可查看授權金鑰。",
             "Dodo Payments 會寄送授權金鑰。請在收件匣與垃圾郵件中尋找購買確認信。若找不到，請用購買信箱聯絡我們，並在可取得時附上訂單編號。請勿寄送完整金鑰或卡號。"
           ],
           "links": [
+            [
+              "查詢我的授權金鑰",
+              "https://customer.dodopayments.com/login/bus_0NrrytEUcFLZy8EqYTXFC"
+            ],
             [
               "詢問遺失金鑰",
               "mailto:prxyeo@gmail.com?subject=Sideby%20license"

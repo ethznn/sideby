@@ -251,9 +251,14 @@
           "id": "license",
           "title": "Find a lost license key",
           "paragraphs": [
+            "Open the customer portal and enter the email you used to buy Sideby. Follow the sign-in link in your inbox to view your license key.",
             "Dodo Payments emails your license key. Check your inbox and spam folder for the purchase confirmation. If you cannot find it, contact us from your purchase email address and include the order reference if available. Do not send your full license key or card number."
           ],
           "links": [
+            [
+              "Find my license key",
+              "https://customer.dodopayments.com/login/bus_0NrrytEUcFLZy8EqYTXFC"
+            ],
             [
               "Ask about a missing key",
               "mailto:prxyeo@gmail.com?subject=Sideby%20license"

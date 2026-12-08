@@ -251,9 +251,14 @@
           "id": "license",
           "title": "Recuperar uma chave de licença perdida",
           "paragraphs": [
+            "Abra o portal do cliente e informe o e-mail usado para comprar o Sideby. Acesse o link enviado por e-mail para entrar e consultar sua chave de licença.",
             "A Dodo Payments envia a chave por e-mail. Procure a confirmação da compra na caixa de entrada e no spam. Se não encontrar, escreva pelo e-mail de compra e inclua o número do pedido, se disponível. Não envie a chave completa nem o número do cartão."
           ],
           "links": [
+            [
+              "Consultar minha chave de licença",
+              "https://customer.dodopayments.com/login/bus_0NrrytEUcFLZy8EqYTXFC"
+            ],
             [
               "Pedir ajuda com uma chave perdida",
               "mailto:prxyeo@gmail.com?subject=Sideby%20license"

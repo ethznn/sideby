@@ -251,9 +251,14 @@
           "id": "license",
           "title": "Recuperar una clave de licencia perdida",
           "paragraphs": [
+            "Abre el portal de clientes e ingresa el correo que usaste para comprar Sideby. Abre el enlace que recibirás por correo para iniciar sesión y consultar tu clave.",
             "Dodo Payments envía la clave por correo. Busca la confirmación de compra en tu bandeja de entrada y en correo no deseado. Si no la encuentras, escríbenos desde tu correo de compra con la referencia del pedido si la tienes. No envíes la clave completa ni el número de tarjeta."
           ],
           "links": [
+            [
+              "Consultar mi clave de licencia",
+              "https://customer.dodopayments.com/login/bus_0NrrytEUcFLZy8EqYTXFC"
+            ],
             [
               "Consultar por una clave perdida",
               "mailto:prxyeo@gmail.com?subject=Sideby%20license"

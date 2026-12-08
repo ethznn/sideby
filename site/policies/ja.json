@@ -251,9 +251,14 @@
           "id": "license",
           "title": "紛失したライセンスキーを探す",
           "paragraphs": [
+            "カスタマーポータルにSidebyの購入時に使ったメールアドレスを入力してください。届いたメールのログインリンクを開くと、ライセンスキーを確認できます。",
             "Dodo Paymentsがライセンスキーをメールで送信します。購入確認メールを受信トレイや迷惑メールで探してください。見つからない場合は購入時のアドレスから、分かれば注文番号も添えてご連絡ください。キー全体やカード番号は送らないでください。"
           ],
           "links": [
+            [
+              "ライセンスキーを確認する",
+              "https://customer.dodopayments.com/login/bus_0NrrytEUcFLZy8EqYTXFC"
+            ],
             [
               "キーの紛失について問い合わせる",
               "mailto:prxyeo@gmail.com?subject=Sideby%20license"
