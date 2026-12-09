@@ -7,20 +7,9 @@
   "nav_how": "Como funciona",
   "nav_faq": "Dúvidas",
   "language_label": "Idioma",
-  "eyebrow": "ALTERNADOR DE MESAS PARA MAC",
   "hero_1": "Mude de tarefa.",
-  "hero_2": "Nas duas telas.",
-  "intro": "Salve o editor e a documentação para programar, o quadro e o chat para planejar. Escolha uma tarefa e alterne os dois monitores de uma vez.",
+  "hero_2": "As telas vão junto.",
   "requirements": "macOS 14+ · Apple silicon",
-  "film_note": "Demonstração editada em inglês com espaços de exemplo.",
-  "benefit_label": "MENOS TEMPO PROCURANDO",
-  "benefit_title": "Volte à tarefa em um só passo.",
-  "benefit_text": "Código e documentação. Planos e conversas. Agrupe as telas que usa juntas para não ter de procurá-las em cada monitor.",
-  "benefits": [
-    "Alterne os Spaces de vários monitores ao mesmo tempo.",
-    "Salve diferentes disposições de janelas na mesma mesa.",
-    "Identifique a próxima tarefa pelas prévias grandes."
-  ],
   "how_title": "Salve a disposição atual.",
   "how_intro": "Organize as janelas e salve a disposição. Uma mesa pode ter várias.",
   "steps": [
@@ -37,25 +26,8 @@
       "Clique em uma imagem da galeria para alternar os Spaces conectados e restaurar a disposição salva."
     ]
   ],
-  "matrix_label": "ESCOLHA PELAS TELAS",
-  "matrix_title": "Achou a tarefa que procurava.",
-  "matrix_text": "Segure ⌥⇧Space para abrir a galeria no monitor do cursor. Clique em uma imagem para mudar de conexão. “Levar adiante” só altera a ordem das prévias. Ao renomear, a galeria continua aberta. Ajustes abre a janela de configuração.",
   "matrix_alt": "Galeria do Sideby com configurações numeradas acima de duas colunas de prévias",
   "matrix_note": "Galeria real com conexões fictícias e telas simuladas. Nenhuma mesa pessoal foi capturada.",
-  "small_features": [
-    [
-      "Funciona com um só monitor.",
-      "Salve várias posições e tamanhos de janela em uma mesa. Com mais monitores, você pode alternar os Spaces juntos."
-    ],
-    [
-      "Se faltar uma janela, pode continuar.",
-      "Janelas fechadas ou reiniciadas são ignoradas. O Sideby restaura as disponíveis quando possível e mostra o resultado."
-    ],
-    [
-      "Prévias quando você precisa.",
-      "Imagens recentes são reutilizadas, sem gravação contínua nem capturas periódicas. Visite uma mesa uma vez para criar sua prévia."
-    ]
-  ],
   "faq_title": "Dúvidas frequentes",
   "faqs": [
     [
@@ -84,12 +56,10 @@
     ]
   ],
   "end_title": "Volte à tarefa com todas as telas.",
-  "end_text": "Conecte as telas que está usando e passe para a próxima tarefa.",
   "docs": "Como funciona",
   "privacy": "Política de privacidade",
   "footer": "Mude de tarefa. As telas vão junto.",
   "nav_editor": "Conexões",
-  "editor_label": "Prévias e conexões",
   "editor_title": "Mais espaço para ver e editar.",
   "editor_text": "Clique no Sideby na barra de menus para abrir Ajustes → Conexões entre Spaces. Expanda a lista e arraste telas para as conexões. Pressione Esc ou clique novamente no ícone para fechar.",
   "editor_note": "As alterações são salvas na hora. Use o controle de troca conjunta para alternar as telas e Desfazer ou ⌘Z para reverter edições. Nas conexões existentes, a lista começa recolhida.",
@@ -102,16 +72,10 @@
   "table_alt": "Prévias de Spaces agrupadas por monitor acima da tabela editável de conexões",
   "table_note": "Arraste dentro da linha do mesmo monitor para conectar. Editar ou arrastar células não alterna as telas reais.",
   "video_download": "Baixar vídeo",
-  "rename_alt": "Janela para renomear uma conexão sobre a galeria, com botões para cancelar e aplicar",
-  "rename_note": "Clique no nome da conexão ou no lápis para renomeá-la.",
   "support_label": "☕ Me pague um café",
-  "support_copy": "Gostou do Sideby? Você pode me pagar um café ☕",
   "availability_title": "Sideby for Mac",
   "availability_text": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado em um M1 Pro com macOS 27.2.1. Não foi executado no Sonoma 14. Disponível em inglês, coreano, japonês, chinês tradicional, espanhol da América Latina e português do Brasil.",
-  "explore": "Conheça o Sideby",
   "nav_pricing": "Preço",
-  "pricing_label": "UMA COMPRA PARA SEUS ESPAÇOS",
-  "pricing_title": "Compre uma vez, com futuras atualizações incluídas.",
   "pricing_intro": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
   "price": "US$12.99",
   "price_caption": "Pagamento único · sem assinatura",
@@ -146,9 +110,7 @@
       "Solicite o reembolso integral em até sete dias após a compra."
     ]
   ],
-  "watch_demo": "Ver demonstração",
   "purchase_faq_title": "Antes de comprar.",
-  "purchase_faq_label": "COMPRA E LICENÇA",
   "purchase_faqs": [
     [
       "Vou pagar quando o teste terminar?",
@@ -179,10 +141,126 @@
   "install_help": "Instalar e ativar",
   "license_help": "Recuperar uma chave perdida",
   "transfer_help": "Trocar de Mac",
-  "trial_button": "Baixar o teste de 7 dias",
   "buy_button": "Comprar o Sideby",
   "demo_title": "Salve seu espaço, troque de tarefa e volte",
-  "layout_title": "Recupere a disposição das janelas",
-  "layout_before": "Antes de restaurar",
-  "layout_after": "Disposição restaurada"
+  "lede_strong": "Salve a disposição das janelas como um espaço de trabalho: posição, tamanho e qual delas fica na frente.",
+  "lede_rest": "Escolha um espaço de trabalho e as janelas abertas voltam ao lugar, em vários monitores ou em uma só tela grande.",
+  "hero_trial": "Baixar o teste grátis",
+  "hero_buy": "Compra única, US$12.99",
+  "hero_facts": [
+    "Sem assinatura",
+    "Teste de 7 dias, sem cartão"
+  ],
+  "header_cta": "Teste grátis",
+  "nav_demo": "Demo",
+  "nav_compare": "Comparação",
+  "stage_label": "Ilustração interativa do Sideby alternando entre espaços de trabalho",
+  "stage": {
+    "setup_label": "Monitores",
+    "multi": "Vários monitores",
+    "single": "Um monitor grande",
+    "workspaces_label": "Espaços de trabalho",
+    "names": [
+      "Código",
+      "Design",
+      "Planejamento"
+    ],
+    "hint": "Abrir a galeria",
+    "wide": "Ultrawide de 34 polegadas, uma mesa",
+    "save": "Salvar configuração atual",
+    "windows": {
+      "term": "Terminal",
+      "chat": "Chat — Feedback",
+      "notes": "Notas — Pauta",
+      "code": "Editor",
+      "docs": "Navegador — Docs",
+      "canvas": "Canvas — Site",
+      "preview": "Navegador — Prévia",
+      "sheet": "Planilha — Orçamento",
+      "cal": "Calendário",
+      "browser": "Navegador",
+      "chat_short": "Chat",
+      "canvas_short": "Canvas"
+    },
+    "live_multi": "{name}: todos os monitores mudaram juntos.",
+    "live_single": "{name}: as janelas abertas mudaram de posição, tamanho e ordem."
+  },
+  "stage_caption": "Ilustração com janelas de exemplo.",
+  "stage_caption_strong": "O Sideby move as janelas que você já tem abertas. Não abre apps.",
+  "film_title": [
+    "A galeria do Sideby,",
+    "em dez segundos."
+  ],
+  "film_lede": "Demonstração editada. A galeria é a interface real do Sideby, e as telas são de exemplo.",
+  "film_play": "Reproduzir",
+  "film_pause": "Pausar",
+  "ways_title": [
+    "Com quantos monitores você tiver.",
+    "Até com um só."
+  ],
+  "ways": [
+    [
+      "Em vários monitores",
+      "No Mac, cada monitor tem suas próprias mesas, e a troca acontece em uma tela de cada vez. Um espaço de trabalho memoriza em qual mesa cada monitor estava, não importa quantos você conecte, e alterna todos de uma vez."
+    ],
+    [
+      "Em um monitor grande",
+      "Tenha vários espaços de trabalho na mesma mesa: o canvas bem amplo para o design e, depois, os documentos lado a lado para o planejamento. As janelas mudam de posição, tamanho e ordem na mesa em que estão."
+    ]
+  ],
+  "details_title": [
+    "Os detalhes",
+    "que fazem a diferença."
+  ],
+  "details": [
+    [
+      "Um só atalho",
+      "Segure o atalho e imagens grandes de todos os espaços de trabalho se abrem no monitor em que está o cursor. Clique em uma para alternar."
+    ],
+    [
+      "A janela da frente continua na frente",
+      "As janelas voltam na mesma ordem, da frente para trás, com o cursor de texto na janela em que você estava digitando."
+    ],
+    [
+      "Janelas fechadas são ignoradas",
+      "Se você fechou ou reiniciou uma janela, o Sideby recoloca as demais no lugar e informa o que foi restaurado."
+    ],
+    [
+      "Fica no seu Mac",
+      "Os espaços de trabalho e as imagens deles ficam guardados neste Mac. Cada imagem é capturada quando você salva ou visita uma mesa. Não há gravação contínua da tela."
+    ]
+  ],
+  "shortcut_note": "Atalho padrão",
+  "compare_title": [
+    "macOS e Sideby,",
+    "lado a lado."
+  ],
+  "compare_head": [
+    "Recurso",
+    "Só com o macOS",
+    "Com o Sideby"
+  ],
+  "compare_rows": [
+    [
+      "Alternar todos os monitores de uma vez",
+      "Um monitor por vez*",
+      "Sim"
+    ],
+    [
+      "Salvar várias disposições de janelas na mesma mesa",
+      "Não",
+      "Sim"
+    ],
+    [
+      "Restaurar janelas: posição, tamanho e ordem",
+      "Não",
+      "Sim, para janelas abertas"
+    ],
+    [
+      "Escolher por uma imagem das suas telas",
+      "Mission Control, um monitor por vez",
+      "Uma só galeria para todos os monitores"
+    ]
+  ],
+  "compare_note": "* Padrão do macOS: cada monitor mantém suas próprias mesas."
 }

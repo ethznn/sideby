@@ -29,7 +29,22 @@ repo = 'https://github.com/ethznn/sideby'
 checkout_url = 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
 script_version = hashlib.sha256((ROOT / 'site/site.js').read_bytes()).hexdigest()[:12]
 style_version = hashlib.sha256((ROOT / 'site/style.css').read_bytes()).hexdigest()[:12]
-screenshots = ['gallery', 'editor', 'spaces', 'rename']
+screenshots = ['gallery', 'editor', 'spaces']
+# Languages written without spaces join the two halves of a heading directly.
+unspaced = {'ja', 'zh-Hant'}
+download_icon = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" '
+                 'stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>')
+way_icons = [
+    '<svg viewBox="0 0 150 70" fill="none" stroke="#141414" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="22" width="38" height="24" rx="3" fill="#f5f5f7"/><rect x="48" y="12" width="62" height="34" rx="3" fill="#f5f5f7"/><rect x="116" y="4" width="28" height="42" rx="3" stroke-dasharray="4 4"/><path d="M14 60h122M126 55l10 5-10 5M24 55l-10 5 10 5" stroke-linecap="round"/></svg>',
+    '<svg viewBox="0 0 150 70" fill="none" stroke="#141414" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="142" height="54" rx="3" fill="#f5f5f7"/><rect x="12" y="12" width="66" height="38" rx="2" fill="#fff"/><rect x="84" y="12" width="54" height="22" rx="2" fill="#fff"/><rect x="84" y="38" width="54" height="12" rx="2" fill="#fbf0bd"/><path d="M60 66h30M84 63l6 3-6 3" stroke-linecap="round"/></svg>',
+]
+detail_icons = [
+    '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
+    '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5"/>',
+    '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 15l2 2 4-4"/>',
+    '<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/>',
+]
+shortcut_keys = '<kbd>⌥</kbd><kbd>⇧</kbd><kbd>Space</kbd>'
 
 @lru_cache(maxsize=None)
 def media(name, extension):
@@ -69,7 +84,7 @@ def language_picker(language, label, suffix=''):
     globe = ('<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
              'stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/>'
              '<ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>')
-    return (f'<details class="languages"><summary aria-label="{esc(label)} · {esc(full_name)}">{globe}{esc(short_name)}</summary>'
+    return (f'<details class="languages"><summary aria-label="{esc(label)} · {esc(full_name)}">{globe}<span>{esc(short_name)}</span></summary>'
             f'<div class="language-options">{"".join(links)}</div></details>')
 
 for language in languages:
@@ -92,17 +107,40 @@ for language in languages:
         values[f'{stem}_image_version'] = media(f'{stem}-{media_lang}', 'png')
     for extension in ['png', 'mp4']:
         values[f'switch_{extension}_version'] = media(f'switch-{media_lang}', extension)
-    for state in ['before', 'after']:
-        values[f'{state}_version'] = media(f'layout-{state}-{media_lang}', 'png')
+    values['icon_version'] = media('icon', 'png')
+    values['download_icon'] = download_icon
     values['review_demo_link'] = ''
     if 'review_demo_label' in content:
         version = media(f'review-demo-{language}', 'mp4')
         href = f'{parsed.path}assets/sideby-review-demo-{language}.mp4?v={version}'
-        values['review_demo_link'] = f'<p><a class="text-link" href="{href}">{esc(content["review_demo_label"])} ↗</a></p>'
+        values['review_demo_link'] = f'<a href="{href}">{esc(content["review_demo_label"])} ↗</a>'
+    joiner = '' if language in unspaced else ' '
+    def heading(parts):
+        return joiner.join(f'<span>{esc(part)}</span>' for part in parts)
+    values['hero_title'] = heading([content['hero_1'], content['hero_2']])
+    for key in ['film_title', 'ways_title', 'details_title', 'compare_title']:
+        values[key] = heading(content[key])
+    values['hero_fact_items'] = ''.join(f'<li>{esc(text)}</li>' for text in content['hero_facts'] + [content['requirements']])
+    stage = content['stage']
+    for key in ['setup_label', 'multi', 'single', 'workspaces_label', 'hint', 'wide']:
+        values[f'stage_{key}'] = esc(stage[key], quote=True)
+    values['stage_json'] = json.dumps({key: stage[key] for key in ['names', 'save', 'windows', 'live_multi', 'live_single']},
+                                      ensure_ascii=False).replace('<', '\\u003c')
+    values['way_items'] = ''.join(f'<div>{icon}<h3>{esc(title)}</h3><p>{esc(text)}</p></div>'
+                                  for icon, (title, text) in zip(way_icons, content['ways'], strict=True))
+    detail_items = []
+    for index, (icon, (title, text)) in enumerate(zip(detail_icons, content['details'], strict=True)):
+        keys = f'<div class="keys">{shortcut_keys}<span class="keynote">{esc(content["shortcut_note"])}</span></div>' if index == 0 else ''
+        detail_items.append('<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+                            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{icon}</svg></span>'
+                            f'<div><h3>{esc(title)}</h3><p>{esc(text)}</p>{keys}</div></li>')
+    values['detail_items'] = ''.join(detail_items)
+    values['compare_feature'], values['compare_macos'], values['compare_sideby'] = (esc(text) for text in content['compare_head'])
+    values['compare_row_items'] = ''.join(
+        f'<tr><td>{esc(feature)}</td><td class="os" data-l="macOS">{esc(macos)}</td><td class="sb" data-l="Sideby">{esc(sideby)}</td></tr>'
+        for feature, macos, sideby in content['compare_rows'])
     values['pricing_fact_items'] = ''.join(f'<div><dt>{esc(title)}</dt><dd>{esc(text)}</dd></div>' for title, text in content['pricing_facts'])
-    values['benefit_items'] = ''.join(f'<li>{esc(text)}</li>' for text in content['benefits'])
-    values['step_items'] = ''.join(f'<li><div><h3>{esc(title)}</h3><p>{esc(text)}</p></div></li>' for title, text in content['steps'])
-    values['feature_items'] = ''.join(f'<section><h3>{esc(title)}</h3><p>{esc(text)}</p></section>' for title, text in content['small_features'])
+    values['step_items'] = ''.join(f'<li><h3>{esc(title)}</h3><p>{esc(text)}</p></li>' for title, text in content['steps'])
     faq_items = []
     for index, (title, text) in enumerate(content['faqs']):
         attributes = ' id="privacy"' if index == len(content['faqs']) - 1 else ''
@@ -148,7 +186,7 @@ for language in languages:
                       canonical=base + path, alternates=alternates(slug + '/'),
                       language_picker=language_picker(language, content["language_label"], slug + "/"),
                       base_path=parsed.path, home_path=parsed.path + prefix, style_version=style_version, script_version=script_version,
-                      skip=esc(content['skip']), language_label=esc(content['language_label']),
+                      icon_version=media('icon', 'png'), skip=esc(content['skip']), language_label=esc(content['language_label']),
                       nav_pricing=esc(content['nav_pricing']), legal_nav=esc(content['legal_nav']),
                       policy_links=links, summary=esc(policy['summary']), sections=''.join(sections),
                       notice=esc(policies['notice']), updated=esc(policies['updated']),

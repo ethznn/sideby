@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>$title — Sideby</title><meta name="description" content="$description">
+<meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="${base_path}assets/sideby-icon.png?v=$icon_version">
 <link rel="canonical" href="$canonical">
 $alternates
 <link rel="stylesheet" href="${base_path}assets/style.css?v=$style_version">
@@ -10,11 +12,16 @@ $alternates
 </head>
 <body>
 <a class="skip" href="#main">$skip</a>
-<header class="header wrap">
-  <a class="brand" href="$home_path" aria-label="Sideby">sideby<span class="brand-dot" aria-hidden="true"></span></a><a href="${home_path}#pricing">$nav_pricing</a>
-  $language_picker
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="$home_path" aria-label="Sideby"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="32" height="32" alt="">sideby</a>
+    <nav class="nav always" aria-label="$nav_pricing"><a href="${home_path}#pricing">$nav_pricing</a></nav>
+    $language_picker
+  </div>
 </header>
 <main class="policy wrap" id="main"><p class="eyebrow">A GROVE / SIDEBY</p><h1>$title</h1><p class="policy-summary">$summary</p><p class="policy-date">$updated</p><aside class="policy-notice">$notice</aside><div class="policy-body">$sections</div></main>
-<footer class="footer wrap"><div><a class="brand" href="$home_path">sideby<span class="brand-dot" aria-hidden="true"></span></a><p>$publisher</p><p><a href="mailto:support@sidebymac.app">support@sidebymac.app</a></p></div><nav aria-label="$legal_nav">$policy_links</nav></footer>
+<footer class="site-foot">
+  <div class="wrap"><div><a class="brand" href="$home_path"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="26" height="26" alt="">sideby</a><p>$publisher</p><p><a href="mailto:support@sidebymac.app">support@sidebymac.app</a></p></div><nav aria-label="$legal_nav">$policy_links</nav></div>
+</footer>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a0e23e50320149459455213c860bbe17"}'></script>
 </body></html>

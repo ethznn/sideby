@@ -31,16 +31,27 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory .build/website/sideby
 
 Open `http://127.0.0.1:8765/` or `/ko/`. The local preview keeps the
 production canonical URLs. Review the six languages at narrow and wide widths,
-light and dark appearance, keyboard navigation, and with reduced motion.
+keyboard navigation, and with reduced motion.
 
-The 9.6-second demo shows saving a workspace, switching both displays and
-returning to the saved layout. It starts on request and pauses when it leaves
-the viewport or the tab is hidden. Native playback controls and the video
-download link work without JavaScript. Two still images show layout restoration.
+The site is light only: a white page with light grey panels, black ink and blue
+actions. It does not follow the system's dark appearance. Copy must not suggest
+a fixed number of displays. Sideby works with any number, including one.
+
+The first screen has an interactive drawing of a desk. `site/site.js` builds it
+from the localized labels in each language's `stage` entry: Sideby's gallery
+opens, a workspace is picked, and every display slides to its desktop, or one
+big display rearranges the windows it already shows. It runs on its own until
+the visitor uses it, respects reduced motion, and stays hidden without JavaScript.
+
+The 9.6-second demo shows saving a workspace, switching every display and
+returning to the saved layout. It plays muted while it is on screen, unless the
+visitor prefers reduced motion or pauses it, and it pauses when it leaves the
+viewport or the tab is hidden. Without JavaScript the native playback controls
+remain, and the video download link works either way.
 Cloudflare Web Analytics (cookieless) is the only third-party script. No external fonts are included.
 
 Scripts, styles, screenshots, posters and videos use content-hashed URLs. The
-gallery screenshots show the centered save and settings controls. The Korean tutorial also links to a 20-second code review example. The Space connections section lets readers expand the Space list screenshot.
+gallery screenshots show the centered save and settings controls. The Korean demo also links to a 20-second code review example. The Space connections section lets readers expand the Space list screenshot.
 
 ## Deployment
 

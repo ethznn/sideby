@@ -7,20 +7,9 @@
   "nav_how": "How it works",
   "nav_faq": "Questions",
   "language_label": "Language",
-  "eyebrow": "A DESKTOP SWITCHER FOR MAC",
   "hero_1": "Switch tasks.",
-  "hero_2": "Both screens follow.",
-  "intro": "Save your editor and docs as one workspace, your board and chat as another. Choose one to bring both displays back together.",
+  "hero_2": "Your screens follow.",
   "requirements": "macOS 14+ · Apple silicon",
-  "film_note": "Edited demo with sample workspaces.",
-  "benefit_label": "LESS LOOKING FOR THAT SCREEN",
-  "benefit_title": "Back to your task. In one move.",
-  "benefit_text": "Code and docs. Plans and conversations. Keep the screens you use together in one connection, instead of finding them again on each display.",
-  "benefits": [
-    "Switch Spaces across your displays together.",
-    "Save different window layouts on the same desktop.",
-    "Recognize your next task in large screen previews."
-  ],
   "how_title": "Keep the setup you have now.",
   "how_intro": "Arrange your windows and save once. One desktop can hold several saved layouts.",
   "steps": [
@@ -37,25 +26,8 @@
       "Click an image in the gallery to switch connected Spaces together, then restore the saved desktop window layout."
     ]
   ],
-  "matrix_label": "CHOOSE BY THE SCREENS",
-  "matrix_title": "There's the task you meant.",
-  "matrix_text": "Hold ⌥⇧Space to open the gallery on the display under your pointer. Click an image to switch the connection; Bring forward changes only the preview order. Rename stays open for editing; Settings opens the shared settings window.",
   "matrix_alt": "Sideby gallery with numbered setup names above two columns of display previews",
   "matrix_note": "Sideby’s current gallery with fictional connections and synthetic screens. No personal desktop was captured.",
-  "small_features": [
-    [
-      "One display works, too.",
-      "Save different positions and sizes for windows on one desktop. Connect more displays to switch their Spaces together."
-    ],
-    [
-      "A missing window does not stop you.",
-      "Closed or restarted windows are skipped. Available windows are restored where possible, with results reported."
-    ],
-    [
-      "Previews when you need them.",
-      "Recent images are reused without continuous recording or timer-based capture. Visit an unseen desktop once to create its preview."
-    ]
-  ],
   "faq_title": "A few things to know.",
   "faqs": [
     [
@@ -84,12 +56,10 @@
     ]
   ],
   "end_title": "Back to your task. Screens and all.",
-  "end_text": "Connect the screens you have now, then move to what is next.",
   "docs": "How it works",
   "privacy": "Privacy policy",
   "footer": "Switch tasks. Your screens follow.",
   "nav_editor": "Connections",
-  "editor_label": "See and connect",
   "editor_title": "More room to see. Less effort to edit.",
   "editor_text": "Click Sideby in the menu bar to open Settings → Space connections. Expand the Space list to drag screens into connections. Press Esc or click the menu-bar icon again to close Settings.",
   "editor_note": "Edits are remembered immediately. Go together switches screens; Undo or ⌘Z restores edits. Existing connections start with the Space list collapsed.",
@@ -102,16 +72,10 @@
   "table_alt": "Expanded Space previews grouped by display above the editable connection table",
   "table_note": "Drag within the same display's row to connect. Editing or dragging cells does not switch actual screens.",
   "video_download": "Download video",
-  "rename_alt": "Rename connection dialog above the gallery, with Cancel and Apply buttons",
-  "rename_note": "Click a connection name or its pencil to rename it.",
   "support_label": "☕ Buy me a coffee",
-  "support_copy": "Enjoying Sideby? You can buy me a coffee ☕",
   "availability_title": "Sideby for Mac",
   "availability_text": "Requires an Apple silicon Mac running macOS 14 or later. This release was tested on an M1 Pro running macOS 27.2.1. It has not been run on Sonoma 14. App languages: English, Korean, Japanese, Traditional Chinese, Latin American Spanish and Brazilian Portuguese.",
-  "explore": "Explore Sideby",
   "nav_pricing": "Pricing",
-  "pricing_label": "ONE PURCHASE, YOUR WORKSPACES",
-  "pricing_title": "One purchase. Future updates included.",
   "pricing_intro": "Try all features for seven days from first launch. No card or automatic charge.",
   "price": "US$12.99",
   "price_caption": "One-time purchase · no subscription",
@@ -146,9 +110,7 @@
       "Request a full refund within seven days of purchase."
     ]
   ],
-  "watch_demo": "Watch demo",
   "purchase_faq_title": "Before you buy.",
-  "purchase_faq_label": "PURCHASE & LICENSE",
   "purchase_faqs": [
     [
       "Will I be charged when the trial ends?",
@@ -179,10 +141,126 @@
   "install_help": "Install and activate",
   "license_help": "Find a lost key",
   "transfer_help": "Replace a Mac",
-  "trial_button": "Download the 7-day trial",
   "buy_button": "Buy Sideby",
   "demo_title": "Save a workspace. Switch away. Come back.",
-  "layout_title": "Restore a window layout",
-  "layout_before": "Before restoring",
-  "layout_after": "Saved layout restored"
+  "lede_strong": "Save how your windows are arranged as a workspace: position, size and which one is on top.",
+  "lede_rest": "Pick a workspace and your open windows go back, across several displays or on one big screen.",
+  "hero_trial": "Download free trial",
+  "hero_buy": "Buy once, US$12.99",
+  "hero_facts": [
+    "No subscription",
+    "7-day trial, no card"
+  ],
+  "header_cta": "Try free",
+  "nav_demo": "Demo",
+  "nav_compare": "Compare",
+  "stage_label": "Interactive drawing of Sideby switching workspaces",
+  "stage": {
+    "setup_label": "Setup",
+    "multi": "Multiple displays",
+    "single": "One big display",
+    "workspaces_label": "Workspaces",
+    "names": [
+      "Code",
+      "Design",
+      "Planning"
+    ],
+    "hint": "Open the gallery",
+    "wide": "34-inch ultrawide, one desktop",
+    "save": "Save current setup",
+    "windows": {
+      "term": "Terminal",
+      "chat": "Chat — Feedback",
+      "notes": "Notes — Agenda",
+      "code": "Editor",
+      "docs": "Browser — Docs",
+      "canvas": "Canvas — Homepage",
+      "preview": "Browser — Preview",
+      "sheet": "Sheet — Budget",
+      "cal": "Calendar",
+      "browser": "Browser",
+      "chat_short": "Chat",
+      "canvas_short": "Canvas"
+    },
+    "live_multi": "{name}: every display switched together.",
+    "live_single": "{name}: the open windows moved, resized and changed order."
+  },
+  "stage_caption": "Drawing with sample windows.",
+  "stage_caption_strong": "Sideby moves the windows you already have open. It doesn't launch apps.",
+  "film_title": [
+    "Sideby's gallery,",
+    "in ten seconds."
+  ],
+  "film_lede": "Edited demo. The gallery is Sideby's real interface, and the screens are samples.",
+  "film_play": "Play",
+  "film_pause": "Pause",
+  "ways_title": [
+    "Any number of displays.",
+    "Even just one."
+  ],
+  "ways": [
+    [
+      "Across displays",
+      "On a Mac, each display has its own desktops, and they change one screen at a time. A workspace remembers which desktop every display was on, however many you connect, and switches them all at once."
+    ],
+    [
+      "On one big display",
+      "Keep several workspaces on the same desktop: the canvas wide for design, then documents side by side for planning. Your windows move, resize and change order where they are."
+    ]
+  ],
+  "details_title": [
+    "The details",
+    "that make it stick."
+  ],
+  "details": [
+    [
+      "One shortcut",
+      "Hold it and large pictures of every workspace open on the display under your pointer. Click one to switch."
+    ],
+    [
+      "The top window stays on top",
+      "Windows come back in the same front-to-back order, with the cursor in the one you were typing in."
+    ],
+    [
+      "Closed windows are skipped",
+      "If you closed or restarted a window, Sideby puts the rest back and tells you what it restored."
+    ],
+    [
+      "Stays on your Mac",
+      "Workspaces and their pictures are kept on this Mac. A picture is taken when you save or visit a desktop. Nothing records your screen continuously."
+    ]
+  ],
+  "shortcut_note": "Default shortcut",
+  "compare_title": [
+    "macOS and Sideby,",
+    "side by side."
+  ],
+  "compare_head": [
+    "Feature",
+    "macOS on its own",
+    "With Sideby"
+  ],
+  "compare_rows": [
+    [
+      "Switch every display at once",
+      "One display at a time*",
+      "Yes"
+    ],
+    [
+      "Save several window layouts on one desktop",
+      "No",
+      "Yes"
+    ],
+    [
+      "Put windows back: position, size and order",
+      "No",
+      "Yes, for open windows"
+    ],
+    [
+      "Choose by a picture of your screens",
+      "Mission Control, one display at a time",
+      "One gallery for all displays"
+    ]
+  ],
+  "compare_note": "* The macOS default: each display keeps its own desktops."
 }

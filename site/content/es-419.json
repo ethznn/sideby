@@ -7,20 +7,9 @@
   "nav_how": "Cómo funciona",
   "nav_faq": "Preguntas",
   "language_label": "Idioma",
-  "eyebrow": "CAMBIA DE ESCRITORIO EN MAC",
   "hero_1": "Cambia de tarea.",
-  "hero_2": "En dos pantallas.",
-  "intro": "Guarda el editor y la documentación para programar, el tablero y el chat para planificar. Elige una tarea y cambia ambos monitores a la vez.",
+  "hero_2": "Tus pantallas te siguen.",
   "requirements": "macOS 14+ · Apple silicon",
-  "film_note": "Demo editada en inglés con espacios de ejemplo.",
-  "benefit_label": "MENOS TIEMPO BUSCANDO",
-  "benefit_title": "Vuelve a tu tarea en un solo paso.",
-  "benefit_text": "Código y documentación. Planes y conversaciones. Agrupa las pantallas que usas juntas para no tener que buscarlas en cada monitor.",
-  "benefits": [
-    "Cambia los Spaces de varios monitores a la vez.",
-    "Guarda distintas distribuciones de ventanas en un escritorio.",
-    "Identifica tu siguiente tarea en vistas previas grandes."
-  ],
   "how_title": "Guarda lo que tienes a la vista.",
   "how_intro": "Acomoda las ventanas y guarda la distribución. Un escritorio puede tener varias.",
   "steps": [
@@ -37,25 +26,8 @@
       "Haz clic en una imagen de la galería para cambiar los Spaces conectados y restaurar la distribución guardada."
     ]
   ],
-  "matrix_label": "ELIGE POR LAS PANTALLAS",
-  "matrix_title": "Ahí está la tarea que buscabas.",
-  "matrix_text": "Mantén presionado ⌥⇧Space para abrir la galería en el monitor del puntero. Haz clic en una imagen para cambiar de conexión. «Llevar adelante» solo cambia el orden de las vistas previas. Al renombrar, la galería sigue abierta. «Ajustes» abre la ventana de configuración.",
   "matrix_alt": "Galería de Sideby con configuraciones numeradas sobre dos columnas de vistas previas",
   "matrix_note": "Galería real con conexiones ficticias y pantallas simuladas. No se capturó ningún escritorio personal.",
-  "small_features": [
-    [
-      "También sirve con un solo monitor.",
-      "Guarda varias posiciones y tamaños de ventana en un escritorio. Con más monitores puedes cambiar sus Spaces a la vez."
-    ],
-    [
-      "Si falta una ventana, puedes seguir.",
-      "Se omiten las ventanas cerradas o reiniciadas. Sideby restaura las disponibles cuando es posible y muestra el resultado."
-    ],
-    [
-      "Vistas previas cuando las necesitas.",
-      "Se reutilizan imágenes recientes, sin grabación continua ni capturas periódicas. Visita un escritorio una vez para crear su vista previa."
-    ]
-  ],
   "faq_title": "Preguntas frecuentes",
   "faqs": [
     [
@@ -84,12 +56,10 @@
     ]
   ],
   "end_title": "Vuelve a tu tarea con todas tus pantallas.",
-  "end_text": "Conecta las pantallas que usas y pasa a tu siguiente tarea.",
   "docs": "Cómo funciona",
   "privacy": "Política de privacidad",
   "footer": "Cambia de tarea. Tus pantallas te siguen.",
   "nav_editor": "Conexiones",
-  "editor_label": "Vistas y conexiones",
   "editor_title": "Más espacio para ver y editar.",
   "editor_text": "Haz clic en Sideby en la barra de menús para abrir Ajustes → Conexiones entre Spaces. Despliega la lista y arrastra las pantallas a una conexión. Presiona Esc o vuelve a hacer clic en el ícono para cerrar.",
   "editor_note": "Los cambios se guardan de inmediato. Usa el control de cambio conjunto para pasar a las pantallas y Deshacer o ⌘Z para revertir ediciones. En conexiones existentes la lista comienza contraída.",
@@ -102,16 +72,10 @@
   "table_alt": "Vistas previas de Spaces agrupadas por monitor sobre la tabla de conexiones editable",
   "table_note": "Arrastra dentro de la fila del mismo monitor para conectar. Editar o arrastrar celdas no cambia las pantallas reales.",
   "video_download": "Descargar video",
-  "rename_alt": "Cuadro para renombrar una conexión sobre la galería, con botones para cancelar y aplicar",
-  "rename_note": "Haz clic en el nombre de la conexión o en el lápiz para renombrarla.",
   "support_label": "☕ Invítame un café",
-  "support_copy": "¿Te gusta Sideby? Puedes invitarme un café ☕",
   "availability_title": "Sideby for Mac",
   "availability_text": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14. Disponible en inglés, coreano, japonés, chino tradicional, español de Latinoamérica y portugués de Brasil.",
-  "explore": "Explorar Sideby",
   "nav_pricing": "Precio",
-  "pricing_label": "UNA COMPRA PARA TUS ESPACIOS",
-  "pricing_title": "Compra una vez, con futuras actualizaciones incluidas.",
   "pricing_intro": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
   "price": "US$12.99",
   "price_caption": "Pago único · sin suscripción",
@@ -146,9 +110,7 @@
       "Solicita el reembolso total dentro de los siete días posteriores a la compra."
     ]
   ],
-  "watch_demo": "Ver demo",
   "purchase_faq_title": "Antes de comprar.",
-  "purchase_faq_label": "COMPRA Y LICENCIA",
   "purchase_faqs": [
     [
       "¿Me cobrarán al terminar la prueba?",
@@ -179,10 +141,126 @@
   "install_help": "Instalar y activar",
   "license_help": "Recuperar una clave perdida",
   "transfer_help": "Cambiar de Mac",
-  "trial_button": "Descargar la prueba de 7 días",
   "buy_button": "Comprar Sideby",
   "demo_title": "Guarda tu espacio, cambia de tarea y vuelve",
-  "layout_title": "Recupera la distribución de tus ventanas",
-  "layout_before": "Antes de restaurar",
-  "layout_after": "Distribución restaurada"
+  "lede_strong": "Guarda la distribución de tus ventanas como un espacio de trabajo: posición, tamaño y cuál está al frente.",
+  "lede_rest": "Elige un espacio de trabajo y tus ventanas abiertas vuelven a su lugar, en varias pantallas o en una sola pantalla grande.",
+  "hero_trial": "Descargar prueba gratis",
+  "hero_buy": "Comprar una vez, US$12.99",
+  "hero_facts": [
+    "Sin suscripción",
+    "Prueba de 7 días, sin tarjeta"
+  ],
+  "header_cta": "Probar gratis",
+  "nav_demo": "Demo",
+  "nav_compare": "Comparación",
+  "stage_label": "Ilustración interactiva de Sideby cambiando de espacio de trabajo",
+  "stage": {
+    "setup_label": "Configuración",
+    "multi": "Varias pantallas",
+    "single": "Una pantalla grande",
+    "workspaces_label": "Espacios de trabajo",
+    "names": [
+      "Código",
+      "Diseño",
+      "Planificación"
+    ],
+    "hint": "Abrir la galería",
+    "wide": "Ultrawide de 34 pulgadas, un solo escritorio",
+    "save": "Guardar configuración actual",
+    "windows": {
+      "term": "Terminal",
+      "chat": "Chat — Comentarios",
+      "notes": "Notas — Agenda",
+      "code": "Editor",
+      "docs": "Navegador — Docs",
+      "canvas": "Lienzo — Inicio",
+      "preview": "Navegador — Vista previa",
+      "sheet": "Hoja — Presupuesto",
+      "cal": "Calendario",
+      "browser": "Navegador",
+      "chat_short": "Chat",
+      "canvas_short": "Lienzo"
+    },
+    "live_multi": "{name}: todas las pantallas cambiaron a la vez.",
+    "live_single": "{name}: las ventanas abiertas cambiaron de posición, tamaño y orden."
+  },
+  "stage_caption": "Ilustración con ventanas de ejemplo.",
+  "stage_caption_strong": "Sideby mueve las ventanas que ya tienes abiertas. No abre apps.",
+  "film_title": [
+    "La galería de Sideby,",
+    "en diez segundos."
+  ],
+  "film_lede": "Demo editada. La galería es la interfaz real de Sideby y las pantallas son de ejemplo.",
+  "film_play": "Reproducir",
+  "film_pause": "Pausar",
+  "ways_title": [
+    "Con las pantallas que tengas.",
+    "Incluso con una sola."
+  ],
+  "ways": [
+    [
+      "En varias pantallas",
+      "En una Mac, cada pantalla tiene sus propios escritorios, y se cambian pantalla por pantalla. Un espacio de trabajo recuerda en qué escritorio estaba cada pantalla, sin importar cuántas conectes, y las cambia todas a la vez."
+    ],
+    [
+      "En una sola pantalla grande",
+      "Guarda varios espacios de trabajo en el mismo escritorio: el lienzo amplio para diseñar y, después, los documentos lado a lado para planificar. Tus ventanas se mueven, cambian de tamaño y de orden ahí mismo."
+    ]
+  ],
+  "details_title": [
+    "Los detalles",
+    "que lo vuelven un hábito."
+  ],
+  "details": [
+    [
+      "Un solo atajo",
+      "Mantenlo presionado y se abren imágenes grandes de todos tus espacios de trabajo en la pantalla donde está el puntero. Haz clic en una para cambiar."
+    ],
+    [
+      "La ventana al frente sigue al frente",
+      "Las ventanas vuelven en el mismo orden, de adelante hacia atrás, con el cursor en la que estabas escribiendo."
+    ],
+    [
+      "Las ventanas cerradas se omiten",
+      "Si cerraste o reiniciaste una ventana, Sideby devuelve las demás a su lugar y te indica qué restauró."
+    ],
+    [
+      "Se queda en tu Mac",
+      "Los espacios de trabajo y sus imágenes se guardan en esta Mac. Se toma una imagen al guardar o al visitar un escritorio. Nada graba tu pantalla de forma continua."
+    ]
+  ],
+  "shortcut_note": "Atajo predeterminado",
+  "compare_title": [
+    "macOS y Sideby,",
+    "lado a lado."
+  ],
+  "compare_head": [
+    "Función",
+    "Solo con macOS",
+    "Con Sideby"
+  ],
+  "compare_rows": [
+    [
+      "Cambiar todas las pantallas a la vez",
+      "Pantalla por pantalla*",
+      "Sí"
+    ],
+    [
+      "Guardar varias distribuciones de ventanas en un escritorio",
+      "No",
+      "Sí"
+    ],
+    [
+      "Restaurar ventanas: posición, tamaño y orden",
+      "No",
+      "Sí, las ventanas abiertas"
+    ],
+    [
+      "Elegir por una imagen de tus pantallas",
+      "Mission Control, pantalla por pantalla",
+      "Una galería para todas las pantallas"
+    ]
+  ],
+  "compare_note": "* Ajuste predeterminado de macOS: cada pantalla mantiene sus propios escritorios."
 }

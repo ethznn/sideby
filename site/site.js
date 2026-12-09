@@ -57,16 +57,181 @@ function setupLanguagePicker() {
 }
 setupLanguagePicker();
 
-const demo = document.querySelector('#film');
-if (demo) {
-  document.querySelector('[data-play-demo]').addEventListener('click', () => {
-    demo.focus();
-    demo.play().catch(() => { /* The native play control is available. */ });
-  });
-  new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) demo.pause();
-  }).observe(demo);
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) demo.pause();
-  });
+const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+// The desk drawing: Sideby's gallery opens, a workspace is picked, and every display
+// slides to its desktop, or one big display rearranges the windows it already shows.
+function setupStage() {
+  const stage = document.querySelector('#stage');
+  const source = document.querySelector('#stage-data');
+  if (!stage || !source) return;
+  const copy = JSON.parse(source.textContent);
+  const esc = text => String(text).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  let seed = 11;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const pal = ['#7aa2f7', '#9ece6a', '#e0af68', '#bb9af7', '#c0caf5', '#7dcfff'];
+  const rows = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+  const BODY = {
+    code: () => rows(11, i => `<i class="ln" style="width:${(18 + rnd() * 58) | 0}%;margin-left:${(i % 4) * 6}%;background:${pal[i % 6]}"></i>`),
+    term: () => rows(9, i => `<i class="ln" style="width:${(25 + rnd() * 60) | 0}%;background:${i % 3 ? '#5c6370' : '#9ece6a'}"></i>`),
+    docs: () => `<i class="ln" style="width:55%;height:7px;background:#2b2b2b"></i>` + rows(4, () => `<i class="ln" style="width:${(60 + rnd() * 35) | 0}%"></i>`) + `<i class="ln" style="height:16%;width:100%;background:#dfe6f5;border-radius:3px"></i>` + rows(3, () => `<i class="ln" style="width:${(50 + rnd() * 40) | 0}%"></i>`),
+    chat: () => rows(6, i => `<i class="bub${i % 2 ? ' me' : ''}"></i>`),
+    notes: () => `<i class="ln" style="width:50%;height:6px;background:#6b5a1e"></i>` + rows(6, () => `<i class="ln" style="width:${(45 + rnd() * 45) | 0}%;background:#e3cf7a"></i>`),
+    canvas: () => `<span class="arts">${['#c9b8ff', '#ffd0a8', '#b7e3c9'].map(c => `<i style="--c:${c}"></i>`).join('')}</span>`,
+    sheet: () => `<span class="sheet">${rows(35, i => `<i class="${i < 5 ? 'h' : i % 7 === 3 ? 'v' : ''}"></i>`)}</span>`,
+    cal: () => `<span class="cal">${rows(20, i => `<i class="${i === 3 || i === 11 ? 'ev' : i === 7 ? 'ev2' : ''}"></i>`)}</span>`
+  };
+  const DARK = { code: 1, term: 1 };
+  const win = (k, t, x, y, w, h, z, id) => `<div class="win k-${k}${DARK[k] ? ' dk' : ''}"${id ? ` id="${id}"` : ''} style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;z-index:${z || 1}"><div class="tb"><i></i><i></i><i></i>${esc(t)}</div><div class="bd">${BODY[k]()}</div></div>`;
+
+  // Three kinds of work: development, design and office planning.
+  const T = copy.windows;
+  const WS = [
+    { name: copy.names[0], wall: ['#c8d2e4', '#a6b4cf'] },
+    { name: copy.names[1], wall: ['#ddd3ea', '#b9a6d1'] },
+    { name: copy.names[2], wall: ['#ecdfc6', '#d4c09b'] }
+  ];
+  const MAC = [[['term', T.term, 5, 9, 90, 84]], [['chat', T.chat, 5, 9, 90, 84]], [['notes', T.notes, 6, 9, 88, 84]]];
+  const STUDIO = [
+    [['code', T.code, 3, 8, 57, 87], ['docs', T.docs, 57, 14, 40, 76]],
+    [['canvas', T.canvas, 3, 8, 64, 87], ['docs', T.preview, 62, 16, 35, 72]],
+    [['sheet', T.sheet, 3, 8, 60, 87], ['cal', T.cal, 58, 22, 39, 66]]
+  ];
+  // One desktop: the same four windows stay open and visible in every workspace.
+  const ONE = { code: T.code, canvas: T.canvas_short, docs: T.browser, chat: T.chat_short };
+  const ONE_WALL = ['#d3dbe6', '#aeb9cb'];
+  const LAYOUT = [
+    { code: [2, 8, 52, 88, 1], docs: [55, 8, 43, 54, 2], canvas: [72, 58, 26, 38, 3], chat: [53, 60, 22, 36, 4] },
+    { canvas: [2, 8, 58, 88, 1], docs: [61, 8, 37, 50, 2], chat: [78, 54, 20, 42, 3], code: [60, 56, 20, 40, 4] },
+    { docs: [2, 8, 40, 88, 1], chat: [43, 8, 27, 88, 2], canvas: [71, 8, 27, 45, 3], code: [69, 50, 29, 46, 4] }
+  ];
+  const desk = (ws, list) => `<div class="desk" style="background:linear-gradient(160deg,${ws.wall[0]},${ws.wall[1]})"><i class="mb"></i>${list.map((w, i) => win(...w, i + 1)).join('')}</div>`;
+  const tMac = stage.querySelector('#t-mac'), tStudio = stage.querySelector('#t-studio'), dWide = stage.querySelector('#d-wide');
+  tMac.innerHTML = WS.map((ws, i) => desk(ws, MAC[i])).join('');
+  tStudio.innerHTML = WS.map((ws, i) => desk(ws, STUDIO[i])).join('');
+  dWide.style.background = `linear-gradient(160deg,${ONE_WALL[0]},${ONE_WALL[1]})`;
+  dWide.innerHTML = `<i class="mb"></i>` + Object.keys(ONE).map(k => win(k, ONE[k], 0, 0, 10, 10, 1, 'w-' + k)).join('');
+
+  const tabs = stage.querySelector('#tabs');
+  tabs.innerHTML = WS.map((ws, i) => `<button type="button" data-ws="${i}" aria-pressed="false"><span style="background:${ws.wall[1]}"></span>${esc(ws.name)}</button>`).join('');
+  const live = stage.querySelector('#live');
+  const dual = stage.querySelector('#dual'), single = stage.querySelector('#single');
+  let mode = 'dual', idx = 0;
+
+  // The gallery's pictures mirror each workspace's own windows.
+  const TONE = { code: '#1e2430', term: '#15181e', notes: '#fbf0bd', canvas: '#d9cff5', sheet: '#d5e8da' };
+  const mini = (list, wall) => `<i style="background:linear-gradient(160deg,${wall[0]},${wall[1]})">${list.map(([k, x, y, w, h]) => `<u style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;background:${TONE[k] || '#fff'}"></u>`).join('')}</i>`;
+  const fromDesk = l => l.map(([k, , x, y, w, h]) => [k, x, y, w, h]);
+  const fromLayout = o => Object.entries(o).sort((a, b) => a[1][4] - b[1][4]).map(([k, [x, y, w, h]]) => [k, x, y, w, h]);
+  const galHTML = one => WS.map((ws, i) => `<div class="gc gc${i}"><span class="gn"><b>${i + 1}</b>${esc(ws.name)}</span><span class="gp${one ? ' one' : ''}">${one ? mini(fromLayout(LAYOUT[i]), ONE_WALL) : mini(fromDesk(MAC[i]), ws.wall) + mini(fromDesk(STUDIO[i]), ws.wall)}</span></div>`).join('')
+    + `<span class="gsave">${esc(copy.save)}</span><svg class="gcur" viewBox="0 0 26 34"><path d="M1 1l1 30 8-8 6 11 5-3-6-11 11-1z" fill="#fff" stroke="#283647" stroke-width="2" stroke-linejoin="round"/></svg>`;
+  const gStudio = stage.querySelector('#g-studio'), gWide = stage.querySelector('#g-wide');
+  gStudio.innerHTML = galHTML(false);
+  gWide.innerHTML = galHTML(true);
+
+  const press = i => tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.ws === i)));
+  const go = i => {
+    idx = i;
+    tMac.style.transform = tStudio.style.transform = `translateX(${-100 * i}%)`;
+    for (const k in LAYOUT[i]) {
+      const [x, y, w, h, z] = LAYOUT[i][k], el = stage.querySelector('#w-' + k);
+      Object.assign(el.style, { left: x + '%', top: y + '%', width: w + '%', height: h + '%', zIndex: z });
+    }
+    press(i);
+    live.textContent = (mode === 'dual' ? copy.live_multi : copy.live_single).replace('{name}', WS[i].name);
+  };
+  const setMode = m => {
+    mode = m;
+    dual.classList.toggle('off', m !== 'dual');
+    single.classList.toggle('off', m !== 'single');
+    stage.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === m)));
+  };
+
+  let auto = !calm.matches, onScreen = true;
+  const stop = () => { auto = false; };
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  let busy = false, queued = null;
+  // Open the gallery, move the pointer to the chosen workspace, click, then switch.
+  const pick = async (i, quick) => {
+    if (calm.matches || i === idx) { go(i); return; }
+    if (busy) { queued = i; return; }
+    busy = true;
+    press(i);
+    const [open, travel, hold, settle] = quick ? [170, 320, 140, 260] : [300, 380, 200, 380];
+    const g = mode === 'dual' ? gStudio : gWide, cur = g.querySelector('.gcur'), cards = [...g.querySelectorAll('.gc')];
+    cards.forEach((c, n) => { c.classList.toggle('cur', n === idx); c.classList.remove('hit'); });
+    cur.style.transition = 'none'; cur.style.left = '50%'; cur.style.top = '66%'; cur.getBoundingClientRect(); cur.style.transition = '';
+    g.classList.add('on');
+    await wait(open);
+    const box = g.getBoundingClientRect(), p = cards[i].querySelector('.gp').getBoundingClientRect();
+    cur.style.left = ((p.left + p.width * .42 - box.left) / box.width * 100) + '%';
+    cur.style.top = ((p.top + p.height * .55 - box.top) / box.height * 100) + '%';
+    await wait(travel);
+    cards[i].classList.add('hit');
+    await wait(hold);
+    g.classList.remove('on');
+    go(i);
+    await wait(settle);
+    busy = false;
+    if (queued !== null) { const q = queued; queued = null; if (q !== idx) pick(q, true); }
+  };
+  tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { stop(); pick(+b.dataset.ws, true); } });
+  stage.querySelector('.seg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { stop(); setMode(b.dataset.mode); go(idx); } });
+  new IntersectionObserver(es => { onScreen = es[0].isIntersecting; }).observe(stage);
+  const tick = () => {
+    if (!auto || !onScreen || document.hidden || busy) return;
+    if (idx === WS.length - 1) { setMode(mode === 'dual' ? 'single' : 'dual'); go(0); }
+    else pick(idx + 1);
+  };
+  setMode('dual');
+  go(0);
+  stage.hidden = false;
+  const caption = document.querySelector('#stage-cap');
+  if (caption) caption.hidden = false;
+  // The first switch comes early so a new visitor sees it move.
+  setTimeout(() => { tick(); setInterval(tick, 3900); }, 1100);
 }
+setupStage();
+
+// The demo plays muted while it is on screen. Without JavaScript the native controls remain.
+function setupFilm() {
+  const film = document.querySelector('#film');
+  const button = document.querySelector('#play');
+  if (!film || !button) return;
+  const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+  const PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+  let userPaused = false, inView = false;
+  const label = document.createElement('span');
+  const sync = () => {
+    button.innerHTML = film.paused ? PLAY : PAUSE;
+    label.textContent = film.paused ? button.dataset.play : button.dataset.pause;
+    button.append(label);
+  };
+  const toggle = () => {
+    if (film.paused) { userPaused = false; film.play().catch(() => { /* The button stays on Play. */ }); }
+    else { userPaused = true; film.pause(); }
+  };
+  const resume = () => {
+    if (!calm.matches && !userPaused) film.play().catch(() => { /* Play stays available. */ });
+  };
+  film.removeAttribute('controls');
+  button.hidden = false;
+  film.addEventListener('play', sync);
+  film.addEventListener('pause', sync);
+  film.addEventListener('click', toggle);
+  button.addEventListener('click', toggle);
+  new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      inView = entry.isIntersecting;
+      if (inView) resume();
+      else film.pause();
+    }
+  }, { threshold: .35 }).observe(film);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) film.pause();
+    else if (inView) resume();
+  });
+  sync();
+}
+setupFilm();

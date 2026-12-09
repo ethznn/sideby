@@ -31,12 +31,11 @@ args = parser.parse_args(); root = args.directory.resolve()
 base = args.base_url.rstrip('/') + '/'; parsed_base = urlparse(base)
 languages = ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR']
 prefixes = {code: ('' if code == 'en' else code.lower() + '/') for code in languages}
-expected = {'404.html', '.nojekyll', 'sitemap.xml', 'assets/style.css', 'assets/site.js'}
+expected = {'404.html', '.nojekyll', 'sitemap.xml', 'assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
 expected.update(prefix + 'index.html' for prefix in prefixes.values())
 for language in ['en', 'ko']:
-    expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces', 'rename'])
+    expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces'])
     expected.update(f'assets/sideby-{stem}-{language}.{ext}' for stem in ['switch'] for ext in ['png', 'mp4'])
-    expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['layout-before', 'layout-after'])
 policy_slugs = ['terms', 'refunds', 'privacy', 'support']
 expected.add('assets/sideby-review-demo-ko.mp4')
 expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs)
@@ -87,12 +86,20 @@ for language, prefix in prefixes.items():
     assert page.find('p', **{'class': 'availability'})
     assert all(claim not in text.lower() for claim in ['free &amp; open source', 'free, open-source', '무료 오픈소스', 'mit license'])
     assert 'aggregateRating' not in app and 'review' not in app, 'Only publish actual reviews'
-    assert len(page.find('a', href='#how')) >= 3
+    assert len(page.find('a', href='#how')) >= 2
+    assert not [tag for tag in page.find('link', rel='stylesheet') if urlparse(tag.get('href', '')).netloc], 'No external stylesheets or fonts'
+    assert page.find('meta', name='color-scheme', content='light'), 'The site is light only'
+    icon_version = hashlib.sha256((root / 'assets/sideby-icon.png').read_bytes()).hexdigest()[:12]
+    assert page.find('link', rel='icon', href=f'{parsed_base.path}assets/sideby-icon.png?v={icon_version}')
+    assert page.find('figure', id='stage') and page.find('script', id='stage-data'), 'The hero drawing needs its localized labels'
+    stage = json.loads(text.split('id="stage-data">')[1].split('</script>')[0])
+    assert len(stage['names']) == 3 and '{name}' in stage['live_multi'] and '{name}' in stage['live_single']
+    for anchor in ['demo', 'ways', 'details', 'compare', 'questions']:
+        assert page.find('section', id=anchor) and (anchor in ['ways', 'details'] or page.find('a', href='#' + anchor))
+    assert len(page.find('tr')) == 5, 'The comparison has a header and four rows'
     assert len(page.find('details', **{'class': 'languages'})) == 1
     assert len([item for item in page.find('details') if item.get('class') != 'languages']) == 14, 'Six product FAQs, six purchase FAQs and two editor disclosures'
     assert page.find('section', id='purchase-questions')
-    assert page.find('div', **{'class': 'layout-pair'})
-    assert page.find('a', href='#film')
     review_asset = 'assets/sideby-review-demo-ko.mp4'
     review_hash = hashlib.sha256((root / review_asset).read_bytes()).hexdigest()[:12]
     assert bool(page.find('a', href=f'{parsed_base.path}{review_asset}?v={review_hash}')) == (language == 'ko')
@@ -107,7 +114,7 @@ for language, prefix in prefixes.items():
     assert video['width'] == '1536' and video['height'] == '680'
     assert all(attribute in video for attribute in ['controls', 'muted', 'playsinline'])
     assert video['preload'] == 'none' and 'autoplay' not in video
-    for stem in ['gallery', 'editor', 'spaces', 'rename']:
+    for stem in ['gallery', 'editor', 'spaces']:
         version = hashlib.sha256((root / f'assets/sideby-{stem}-{media_lang}.png').read_bytes()).hexdigest()[:12]
         assert page.find('img', src=f'{parsed_base.path}assets/sideby-{stem}-{media_lang}.png?v={version}', width='2880', height='1800')
     assert page.find('a', href='https://buymeacoffee.com/ethznn')
@@ -126,7 +133,8 @@ for language, prefix in prefixes.items():
     assert page.find('link', rel='stylesheet', href=f'{parsed_base.path}assets/style.css?v={style_version}')
     for tag, attrs in page.tags:
         if tag == 'img':
-            assert attrs.get('alt') and attrs.get('width') and attrs.get('height')
+            assert attrs.get('width') and attrs.get('height')
+            assert attrs.get('alt') or (attrs.get('alt') == '' and attrs.get('class') == 'brand-icon'), 'Only the logo beside the brand name is decorative'
             assert not attrs['src'].endswith('.gif'), 'Start with a poster so JavaScript can respect reduced motion'
         for attribute in ['href', 'src', 'poster']:
             path = attrs.get(attribute)

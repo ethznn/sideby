@@ -6,7 +6,10 @@
 <meta name="google-site-verification" content="O7Noiv-JMtHIoDnZVVT0c3wNkL-KV5C4FBc7mQ43Tvs">
 <title>$title</title>
 <meta name="description" content="$description">
-<meta name="theme-color" content="#efebe4">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="${base_path}assets/sideby-icon.png?v=$icon_version">
+<link rel="apple-touch-icon" href="${base_path}assets/sideby-icon.png?v=$icon_version">
 <link rel="canonical" href="$canonical">
 $alternates
 <meta property="og:type" content="website">
@@ -30,47 +33,145 @@ $og_alternates
 </head>
 <body>
 <a class="skip" href="#main">$skip</a>
-<header class="header wrap">
-  <a class="brand" href="$home_path" aria-label="Sideby">sideby<span class="brand-dot" aria-hidden="true"></span></a>
-  <nav aria-label="$nav_how"><a href="#how">$nav_how</a><a href="#edit">$nav_editor</a><a href="#questions">$nav_faq</a><a href="#pricing">$nav_pricing</a></nav>
-  $language_picker
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="$home_path" aria-label="Sideby"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="32" height="32" alt="">sideby</a>
+    <nav class="nav" aria-label="$nav_how"><a href="#demo">$nav_demo</a><a href="#how">$nav_how</a><a href="#compare">$nav_compare</a><a href="#questions">$nav_faq</a><a href="#pricing">$nav_pricing</a></nav>
+    $language_picker
+    <a class="btn primary" href="https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg">$header_cta</a>
+  </div>
 </header>
 <main id="main">
-<section class="hero wrap" aria-labelledby="hero-title">
-  <p class="eyebrow"><span aria-hidden="true">↔</span> $eyebrow</p>
-  <div class="hero-copy"><h1 id="hero-title">$hero_1<br><span>$hero_2</span></h1>
-    <div class="hero-aside"><p class="intro">$intro</p>
-      <div class="actions"><a class="button primary" href="https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg">$trial_button <span aria-hidden="true">↓</span></a><a class="text-link" data-play-demo href="#film">$watch_demo <span aria-hidden="true">▷</span></a></div>
-      <p class="requirements">$requirements</p>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <h1 id="hero-title">$hero_title</h1>
+    <div class="hero-row">
+      <p class="lede"><b>$lede_strong</b> $lede_rest</p>
+      <div>
+        <div class="ctas">
+          <a class="btn primary" href="https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg">$download_icon$hero_trial</a>
+          <a class="btn ghost" href="#pricing">$hero_buy</a>
+        </div>
+        <ul class="facts">$hero_fact_items</ul>
+      </div>
     </div>
   </div>
-  <figure class="switch-demo">
-    <div class="demo-bar"><strong>$demo_title</strong><span aria-hidden="true">⌥ ⇧ Space</span></div>
-    <video id="film" src="${base_path}assets/sideby-switch-${media_lang}.mp4?v=$switch_mp4_version" poster="${base_path}assets/sideby-switch-${media_lang}.png?v=$switch_png_version" width="1536" height="680" controls muted playsinline preload="none" aria-label="$demo_title"></video>
-    <figcaption>$film_note <a href="${base_path}assets/sideby-switch-${media_lang}.mp4?v=$switch_mp4_version" download>$video_download ↓</a></figcaption>
+  <figure class="wrap stage" id="stage" aria-label="$stage_label" hidden>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="$stage_setup_label">
+        <button type="button" data-mode="dual" aria-pressed="true">$stage_multi</button>
+        <button type="button" data-mode="single" aria-pressed="false">$stage_single</button>
+      </div>
+      <div class="tabs" role="group" aria-label="$stage_workspaces_label" id="tabs"></div>
+      <p class="hint">$stage_hint <kbd>⌥</kbd><kbd>⇧</kbd><kbd>Space</kbd></p>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="setup" id="dual">
+        <div class="unit mac"><div class="screen"><div class="track" id="t-mac"></div></div><div class="base"></div><span class="lbl">MacBook Pro</span></div>
+        <div class="unit studio"><div class="screen"><div class="track" id="t-studio"></div><div class="gal" id="g-studio"></div></div><div class="neck"></div><div class="foot"></div><span class="lbl">Studio Display</span></div>
+      </div>
+      <div class="setup off" id="single">
+        <div class="unit wide"><div class="screen mv"><div class="desk" id="d-wide"></div><div class="gal w" id="g-wide"></div></div><div class="neck"></div><div class="foot"></div><span class="lbl">$stage_wide</span></div>
+      </div>
+    </div>
+    <p class="sr" aria-live="polite" id="live"></p>
+    <script type="application/json" id="stage-data">$stage_json</script>
   </figure>
+  <p class="wrap cap" id="stage-cap" hidden>$stage_caption <b>$stage_caption_strong</b></p>
 </section>
-<section class="benefit wrap section" aria-labelledby="benefit-title"><div><p class="eyebrow">$benefit_label</p><h2 id="benefit-title">$benefit_title</h2></div><div><p class="body-copy">$benefit_text</p><ul class="benefit-list">$benefit_items</ul></div></section>
-<section id="tutorial" class="layout-example section wrap" aria-labelledby="tutorial-title"><h2 id="tutorial-title">$layout_title</h2>
-<div class="layout-pair"><figure><img loading="lazy" src="${base_path}assets/sideby-layout-before-${media_lang}.png?v=$before_version" width="720" height="428" alt="$layout_before"><figcaption>$layout_before</figcaption></figure>
-<figure><img loading="lazy" src="${base_path}assets/sideby-layout-after-${media_lang}.png?v=$after_version" width="720" height="428" alt="$layout_after"><figcaption>$layout_after</figcaption></figure></div>$review_demo_link</section>
-<section id="how" class="how section" aria-labelledby="how-title"><div class="wrap"><p class="eyebrow">01 / $nav_how</p><h2 id="how-title">$how_title</h2><p class="body-copy">$how_intro</p><div class="how-layout"><ol class="steps">$step_items</ol><figure class="save-shot"><a class="screenshot-link" href="${base_path}assets/sideby-rename-${media_lang}.png?v=$rename_image_version" aria-label="$image_enlarge"><img src="${base_path}assets/sideby-rename-${media_lang}.png?v=$rename_image_version" width="2880" height="1800" loading="lazy" decoding="async" alt="$rename_alt"></a><figcaption>$rename_note · $image_enlarge ↗</figcaption></figure></div></div></section>
-<section id="gallery" class="gallery-section section wrap" aria-labelledby="matrix-title"><div class="gallery-copy"><div><p class="eyebrow">02 / $matrix_label</p><h2 id="matrix-title">$matrix_title</h2></div><div><p class="body-copy">$matrix_text</p><div class="shortcut"><kbd>⌥</kbd><kbd>⇧</kbd><kbd>Space</kbd></div></div></div><figure class="editor-shot"><a class="screenshot-link" href="${base_path}assets/sideby-gallery-${media_lang}.png?v=$gallery_image_version" aria-label="$image_enlarge"><img src="${base_path}assets/sideby-gallery-${media_lang}.png?v=$gallery_image_version" width="2880" height="1800" loading="lazy" decoding="async" alt="$matrix_alt"></a><figcaption>$matrix_note · $image_enlarge ↗</figcaption></figure></section>
-<section id="edit" class="editor section" aria-labelledby="editor-title"><div class="wrap">
-  <div class="editor-copy"><div><p class="eyebrow">03 / $editor_label</p><h2 id="editor-title">$editor_title</h2></div><div><p class="body-copy">$editor_text</p><p class="editor-note">$editor_note</p></div></div>
-  <figure class="editor-shot"><a class="screenshot-link" href="${base_path}assets/sideby-editor-${media_lang}.png?v=$editor_image_version" aria-label="$image_enlarge"><img src="${base_path}assets/sideby-editor-${media_lang}.png?v=$editor_image_version" width="2880" height="1800" loading="lazy" decoding="async" alt="$editor_alt"></a><figcaption>$editor_image_note · $image_enlarge ↗</figcaption></figure>
-  <details class="editor-overview" id="table-preview"><summary>$table_title</summary><figure class="editor-shot"><a class="screenshot-link" href="${base_path}assets/sideby-spaces-${media_lang}.png?v=$spaces_image_version" aria-label="$image_enlarge"><img src="${base_path}assets/sideby-spaces-${media_lang}.png?v=$spaces_image_version" width="2880" height="1800" loading="lazy" decoding="async" alt="$table_alt"></a><figcaption>$table_note · $image_enlarge ↗</figcaption></figure></details>
-  <details class="editor-overview"><summary>$editor_overview</summary><p class="body-copy">$editor_overview_text</p></details>
-</div></section>
-<div class="features wrap">$feature_items</div>
-<section class="questions section wrap" id="questions" aria-labelledby="faq-title"><div><p class="eyebrow">04 / $nav_faq</p><h2 id="faq-title">$faq_title</h2></div><div class="faq-list">$faq_items</div></section>
-<section id="pricing" class="pricing section wrap" aria-labelledby="pricing-title">
-  <div><p class="eyebrow">$pricing_label</p><h2 id="pricing-title">$pricing_title</h2><p class="body-copy">$pricing_intro</p><p class="publisher">$publisher</p></div>
-  <div class="price-card"><p class="price">$price</p><p class="price-caption">$price_caption</p><dl class="price-facts">$pricing_fact_items</dl><p class="price-tax">$price_tax</p><div class="price-links"><a class="button primary" href="$checkout_url">$buy_button</a><a href="$terms_url">$pricing_terms ↗</a><a href="mailto:support@sidebymac.app">$contact_label ↗</a></div></div>
+
+<section class="band tint" id="demo" aria-labelledby="demo-title">
+  <div class="wrap">
+    <div class="head-row"><h2 id="demo-title">$film_title</h2><p>$film_lede</p></div>
+    <figure class="film">
+      <video id="film" src="${base_path}assets/sideby-switch-${media_lang}.mp4?v=$switch_mp4_version" poster="${base_path}assets/sideby-switch-${media_lang}.png?v=$switch_png_version" width="1536" height="680" controls muted loop playsinline preload="none" aria-label="$demo_title"></video>
+    </figure>
+    <div class="film-bar"><span>$demo_title</span><span class="film-links">$review_demo_link<a href="${base_path}assets/sideby-switch-${media_lang}.mp4?v=$switch_mp4_version" download>$video_download ↓</a><button class="play" id="play" type="button" data-play="$film_play" data-pause="$film_pause" hidden></button></span></div>
+  </div>
 </section>
-<section id="purchase-questions" class="questions section wrap" aria-labelledby="purchase-faq-title"><div><p class="eyebrow">$purchase_faq_label</p><h2 id="purchase-faq-title">$purchase_faq_title</h2><nav class="support-shortcuts" aria-label="$support_shortcuts_label"><a href="${support_url}#installation">$install_help ↗</a><a href="${support_url}#license">$license_help ↗</a><a href="${support_url}#move-mac">$transfer_help ↗</a><a href="$refunds_url">$refunds_label ↗</a></nav></div><div class="faq-list">$purchase_faq_items</div></section>
-<section class="end"><div class="wrap"><p class="eyebrow">SIDEBY FOR MAC</p><h2>$end_title</h2><p>$end_text</p><a class="button primary" href="#how">$explore <span aria-hidden="true">↓</span></a><p class="availability"><strong>$availability_title</strong><br>$availability_text</p><p class="requirements">$requirements</p></div></section>
+
+<section class="band" id="ways" aria-labelledby="ways-title">
+  <div class="wrap">
+    <h2 id="ways-title">$ways_title</h2>
+    <div class="pair">$way_items</div>
+  </div>
+</section>
+
+<section class="band flush" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="head-row"><h2 id="how-title">$how_title</h2><p>$how_intro</p></div>
+    <ol class="steps">$step_items</ol>
+  </div>
+</section>
+
+<section class="band tint" id="details" aria-labelledby="details-title">
+  <div class="wrap">
+    <h2 id="details-title">$details_title</h2>
+    <div class="detail-grid">
+      <figure class="shot"><a class="screenshot-link" href="${base_path}assets/sideby-gallery-${media_lang}.png?v=$gallery_image_version" aria-label="$image_enlarge"><img src="${base_path}assets/sideby-gallery-${media_lang}.png?v=$gallery_image_version" width="2880" height="1800" loading="lazy" decoding="async" alt="$matrix_alt"></a><figcaption>$matrix_note</figcaption></figure>
+      <ul class="dlist">$detail_items</ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="compare" aria-labelledby="compare-title">
+  <div class="wrap">
+    <h2 id="compare-title">$compare_title</h2>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th scope="col"><span class="sr">$compare_feature</span></th><th scope="col">$compare_macos</th><th scope="col" class="sb">$compare_sideby</th></tr></thead>
+        <tbody>$compare_row_items</tbody>
+      </table>
+    </div>
+    <p class="note">$compare_note</p>
+  </div>
+</section>
+
+<section class="band tint" id="edit" aria-labelledby="editor-title">
+  <div class="wrap">
+    <div class="head-row"><h2 id="editor-title">$editor_title</h2><div><p>$editor_text</p><p class="editor-note">$editor_note</p></div></div>
+    <figure class="shot"><a class="screenshot-link" href="${base_path}assets/sideby-editor-${media_lang}.png?v=$editor_image_version" aria-label="$image_enlarge"><img src="${base_path}assets/sideby-editor-${media_lang}.png?v=$editor_image_version" width="2880" height="1800" loading="lazy" decoding="async" alt="$editor_alt"></a><figcaption>$editor_image_note</figcaption></figure>
+    <details class="editor-overview" id="table-preview"><summary>$table_title</summary><figure class="shot"><a class="screenshot-link" href="${base_path}assets/sideby-spaces-${media_lang}.png?v=$spaces_image_version" aria-label="$image_enlarge"><img src="${base_path}assets/sideby-spaces-${media_lang}.png?v=$spaces_image_version" width="2880" height="1800" loading="lazy" decoding="async" alt="$table_alt"></a><figcaption>$table_note</figcaption></figure></details>
+    <details class="editor-overview"><summary>$editor_overview</summary><p>$editor_overview_text</p></details>
+  </div>
+</section>
+
+<section class="band" id="questions" aria-labelledby="faq-title">
+  <div class="wrap qa"><div><h2 id="faq-title">$faq_title</h2></div><div class="faq-list">$faq_items</div></div>
+</section>
+
+<section class="band tint buy" id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap buy-grid">
+    <div class="price-card">
+      <p class="big">$price</p>
+      <p class="price-caption">$price_caption</p>
+      <dl class="price-facts">$pricing_fact_items</dl>
+      <p class="price-tax">$price_tax</p>
+    </div>
+    <div>
+      <h2 id="pricing-title">$end_title</h2>
+      <p class="lede">$pricing_intro</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg">$download_icon$hero_trial</a>
+        <a class="btn ghost" href="$checkout_url">$buy_button</a>
+      </div>
+      <p class="price-links"><a href="$terms_url">$pricing_terms</a><a href="mailto:support@sidebymac.app">$contact_label</a></p>
+      <p class="availability"><strong>$availability_title</strong><br>$availability_text</p>
+      <p class="publisher">$publisher</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="purchase-questions" aria-labelledby="purchase-faq-title">
+  <div class="wrap qa"><div><h2 id="purchase-faq-title">$purchase_faq_title</h2><nav class="support-shortcuts" aria-label="$support_shortcuts_label"><a href="${support_url}#installation">$install_help</a><a href="${support_url}#license">$license_help</a><a href="${support_url}#move-mac">$transfer_help</a><a href="$refunds_url">$refunds_label</a></nav></div><div class="faq-list">$purchase_faq_items</div></div>
+</section>
 </main>
-<footer class="footer wrap"><div><a class="brand" href="$home_path">sideby<span class="brand-dot" aria-hidden="true"></span></a><p>$footer</p><p>$publisher</p><p><a href="mailto:support@sidebymac.app?subject=Sideby%20feedback">$feedback_label ↗</a><br>support@sidebymac.app</p><p><a href="https://buymeacoffee.com/ethznn">$support_label ↗</a><br>$donation_note</p></div><nav aria-label="$legal_nav"><a href="$docs_url">$docs</a><a href="#pricing">$nav_pricing</a><a href="$terms_url">$terms_label</a><a href="$privacy_url">$privacy</a><a href="$refunds_url">$refunds_label</a><a href="$support_url">$support_page_label</a></nav></footer>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div><a class="brand" href="$home_path"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="26" height="26" alt="">sideby</a><p>$footer</p><p>$publisher</p><p><a href="mailto:support@sidebymac.app?subject=Sideby%20feedback">$feedback_label</a><br>support@sidebymac.app</p><p><a href="https://buymeacoffee.com/ethznn">$support_label</a><br>$donation_note</p></div>
+    <nav aria-label="$legal_nav"><a href="$docs_url">$docs</a><a href="#edit">$nav_editor</a><a href="#pricing">$nav_pricing</a><a href="$terms_url">$terms_label</a><a href="$privacy_url">$privacy</a><a href="$refunds_url">$refunds_label</a><a href="$support_url">$support_page_label</a></nav>
+  </div>
+</footer>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a0e23e50320149459455213c860bbe17"}'></script>
 </body></html>
