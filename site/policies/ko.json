@@ -1,5 +1,5 @@
 {
-  "updated": "2026년 11월 19일 갱신",
+  "updated": "2026년 12월 9일 갱신",
   "notice": "Sideby는 US$12.99 일회성 구매로 한 사람이 Mac 최대 2대에서 사용할 수 있습니다. 구매 전 7일간 체험할 수 있습니다.",
   "pages": {
     "terms": {
@@ -152,13 +152,17 @@
         {
           "title": "홈페이지 방문",
           "paragraphs": [
-            "이 정적 홈페이지에는 자체 분석 스크립트, 광고 추적기, 회원가입 또는 결제 입력 양식이 없습니다. 홈페이지를 호스팅하는 GitHub Pages는 보안을 위해 방문자의 IP 주소를 기록합니다. 외부 링크를 클릭하면 해당 서비스의 개인정보 처리방침이 적용되는 사이트로 이동합니다.",
+            "이 정적 홈페이지에는 광고 추적기, 회원가입 또는 결제 입력 양식이 없습니다. 방문 수와 페이지 속도를 확인하기 위해 Cloudflare Web Analytics를 사용합니다. 쿠키를 저장하지 않고 방문자 개인을 식별하지 않으며, Cloudflare는 페이지 주소, 유입 사이트, 브라우저 종류, 국가 같은 요청의 기술 정보를 받습니다. 홈페이지를 호스팅하는 GitHub Pages는 보안을 위해 방문자의 IP 주소를 기록합니다. 외부 링크를 클릭하면 해당 서비스의 개인정보 처리방침이 적용되는 사이트로 이동합니다.",
             "홈페이지에서 언어를 직접 선택하면 이 기기의 브라우저에 그 선택을 저장합니다."
           ],
           "links": [
             [
               "GitHub 개인정보 처리방침",
               "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            ],
+            [
+              "Cloudflare Web Analytics 안내",
+              "https://www.cloudflare.com/web-analytics/"
             ]
           ]
         },

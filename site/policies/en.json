@@ -1,5 +1,5 @@
 {
-  "updated": "Last updated November 19, 2026",
+  "updated": "Last updated December 9, 2026",
   "notice": "Sideby costs US$12.99 once for one person on up to two Macs. You can try the app for seven days before buying.",
   "pages": {
     "terms": {
@@ -152,13 +152,17 @@
         {
           "title": "The website",
           "paragraphs": [
-            "This static website does not include our own analytics scripts, advertising trackers, account registration or payment form. GitHub Pages hosts it and logs visitors’ IP addresses for security. Clicking an external link takes you to a service with its own privacy practices.",
+            "This static website has no advertising trackers, account registration or payment form. It uses Cloudflare Web Analytics to count visits and measure page speed. It sets no cookies and does not identify individual visitors; Cloudflare receives technical details of each page request, such as the page address, the referring site, the browser type and the country. GitHub Pages hosts the site and logs visitors’ IP addresses for security. Clicking an external link takes you to a service with its own privacy practices.",
             "When you choose a homepage language, your browser remembers that choice on this device."
           ],
           "links": [
             [
               "GitHub Privacy Statement",
               "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            ],
+            [
+              "Cloudflare Web Analytics",
+              "https://www.cloudflare.com/web-analytics/"
             ]
           ]
         },

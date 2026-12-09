@@ -1,5 +1,5 @@
 {
-  "updated": "Última atualização em 19 de novembro de 2026",
+  "updated": "Última atualização em 9 de dezembro de 2026",
   "notice": "O Sideby custa US$12.99 em pagamento único para uma pessoa em até dois Macs. Você pode testar o app por sete dias antes de comprar.",
   "pages": {
     "terms": {
@@ -152,13 +152,17 @@
         {
           "title": "O site",
           "paragraphs": [
-            "Este site estático não inclui scripts próprios de análise, rastreadores de anúncios, cadastro de contas nem formulário de pagamento. O GitHub Pages hospeda o site e registra endereços IP para fins de segurança. Os links externos levam a serviços com práticas próprias de privacidade.",
+            "Este site estático não inclui rastreadores de anúncios, cadastro de contas nem formulário de pagamento. Ele usa o Cloudflare Web Analytics para contar visitas e medir a velocidade das páginas. Não grava cookies nem identifica visitantes individuais; a Cloudflare recebe dados técnicos de cada solicitação, como o endereço da página, o site de origem, o tipo de navegador e o país. O GitHub Pages hospeda o site e registra endereços IP para fins de segurança. Os links externos levam a serviços com práticas próprias de privacidade.",
             "Ao escolher o idioma do site, o navegador lembra a preferência neste dispositivo."
           ],
           "links": [
             [
               "Declaração de privacidade do GitHub",
               "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            ],
+            [
+              "Sobre o Cloudflare Web Analytics",
+              "https://www.cloudflare.com/web-analytics/"
             ]
           ]
         },

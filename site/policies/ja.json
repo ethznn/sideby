@@ -1,5 +1,5 @@
 {
-  "updated": "最終更新日 2026年11月19日",
+  "updated": "最終更新日 2026年12月9日",
   "notice": "SidebyはUS$12.99の買い切りで、1人につきMac 2台まで利用できます。購入前に7日間お試しいただけます。",
   "pages": {
     "terms": {
@@ -152,13 +152,17 @@
         {
           "title": "ウェブサイト",
           "paragraphs": [
-            "この静的サイトには、当方の分析スクリプト、広告トラッカー、アカウント登録、決済フォームはありません。ホスティング元のGitHub Pagesはセキュリティのため訪問者のIPアドレスを記録します。外部リンク先には各サービスのプライバシー慣行が適用されます。",
+            "この静的サイトには、広告トラッカー、アカウント登録、決済フォームはありません。訪問数とページの表示速度を把握するためにCloudflare Web Analyticsを使用しています。Cookieは保存せず、訪問者個人を識別しません。Cloudflareは、ページのアドレス、参照元サイト、ブラウザの種類、国など、リクエストの技術情報を受け取ります。ホスティング元のGitHub Pagesはセキュリティのため訪問者のIPアドレスを記録します。外部リンク先には各サービスのプライバシー慣行が適用されます。",
             "サイトで選んだ言語は、この端末のブラウザに記憶されます。"
           ],
           "links": [
             [
               "GitHubのプライバシー声明",
               "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            ],
+            [
+              "Cloudflare Web Analyticsについて",
+              "https://www.cloudflare.com/web-analytics/"
             ]
           ]
         },

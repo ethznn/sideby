@@ -37,7 +37,7 @@ The 9.6-second demo shows saving a workspace, switching both displays and
 returning to the saved layout. It starts on request and pauses when it leaves
 the viewport or the tab is hidden. Native playback controls and the video
 download link work without JavaScript. Two still images show layout restoration.
-No analytics, external fonts, or third-party JavaScript are included.
+Cloudflare Web Analytics (cookieless) is the only third-party script. No external fonts are included.
 
 Scripts, styles, screenshots, posters and videos use content-hashed URLs. The
 gallery screenshots show the centered save and settings controls. The Korean tutorial also links to a 20-second code review example. The Space connections section lets readers expand the Space list screenshot.

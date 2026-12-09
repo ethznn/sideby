@@ -1,5 +1,5 @@
 {
-  "updated": "上次更新於 2026 年 11 月 19 日",
+  "updated": "上次更新於 2026 年 12 月 9 日",
   "notice": "Sideby 的一次性費用為 US$12.99，供一人在最多兩台 Mac 上使用。購買前可試用 7 天。",
   "pages": {
     "terms": {
@@ -152,13 +152,17 @@
         {
           "title": "網站",
           "paragraphs": [
-            "本靜態網站未設置我們自己的分析程式、廣告追蹤器、帳號註冊或付款表單。代管商 GitHub Pages 會基於安全目的記錄訪客 IP 位址。外部連結導向的服務各有自己的隱私權做法。",
+            "本靜態網站未設置廣告追蹤器、帳號註冊或付款表單。我們使用 Cloudflare Web Analytics 統計造訪次數並測量頁面速度。它不會儲存 Cookie，也不會識別個別訪客；Cloudflare 會收到每次頁面請求的技術資訊，例如頁面網址、來源網站、瀏覽器類型與國家／地區。代管商 GitHub Pages 會基於安全目的記錄訪客 IP 位址。外部連結導向的服務各有自己的隱私權做法。",
             "在網站選擇語言後，瀏覽器會在這部裝置記住你的選擇。"
           ],
           "links": [
             [
               "GitHub 隱私權聲明",
               "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            ],
+            [
+              "Cloudflare Web Analytics 說明",
+              "https://www.cloudflare.com/web-analytics/"
             ]
           ]
         },

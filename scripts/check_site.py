@@ -43,6 +43,7 @@ expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() fo
 actual = {str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
 assert actual == expected, f'Unexpected deployment files: {actual ^ expected}'
 assert not any(p.is_symlink() for p in root.rglob('*')), 'Symlinks are not deployable'
+analytics_script = 'https://static.cloudflareinsights.com/beacon.min.js'
 titles = []; descriptions = []
 def check_language_links(page, language, suffix):
     for code, prefix in prefixes.items():
@@ -71,7 +72,7 @@ for language, prefix in prefixes.items():
     assert not page.find('meta', name='robots', content='noindex')
     assert 'noindex' not in text.lower()
     assert '${' not in text and '/Users/' not in text and '127.0.0.1' not in text
-    assert all(not urlparse(tag.get('src', '')).netloc for tag in page.find('script')), 'No third-party script dependency expected'
+    assert [tag['src'] for tag in page.find('script') if urlparse(tag.get('src', '')).netloc] == [analytics_script], 'Cloudflare Web Analytics is the only third-party script'
     script_version = hashlib.sha256((root / 'assets/site.js').read_bytes()).hexdigest()[:12]
     assert page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}'), 'Version the script URL so returning visitors receive playback updates'
     data = json.loads(page.json_text); app = next(item for item in data['@graph'] if item['@type'] == 'SoftwareApplication')
@@ -167,7 +168,7 @@ for language, prefix in prefixes.items():
         assert page.find('aside', **{'class': 'policy-notice'})
         assert page.find('a', href='mailto:support@sidebymac.app')
         assert not page.find('form')
-        assert len(page.find('script')) == 1 and page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}')
+        assert len(page.find('script')) == 2 and page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}') and page.find('script', src=analytics_script)
         assert page.find('details', **{'class': 'languages'})
         assert '${' not in text and '/Users/' not in text
         for tag, attrs in page.tags:
