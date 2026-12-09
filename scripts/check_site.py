@@ -112,7 +112,7 @@ for language, prefix in prefixes.items():
     assert page.find('a', href='https://buymeacoffee.com/ethznn')
     assert page.find('section', id='pricing')
     assert 'US$12.99' in text
-    assert page.find('a', href='mailto:prxyeo@gmail.com')
+    assert page.find('a', href='mailto:support@sidebymac.app')
     for slug in policy_slugs:
         assert page.find('a', href=parsed_base.path + prefix + slug + '/')
     gallery_caption = {
@@ -132,7 +132,7 @@ for language, prefix in prefixes.items():
             if not path: continue
             parsed = urlparse(path)
             if parsed.scheme == 'mailto':
-                assert parsed.path == 'prxyeo@gmail.com'
+                assert parsed.path == 'support@sidebymac.app'
                 continue
             if parsed.scheme:
                 assert parsed.scheme == 'https'
@@ -165,7 +165,7 @@ for language, prefix in prefixes.items():
         check_language_links(page, language, slug + '/')
         assert page.find('meta', name='description')
         assert page.find('aside', **{'class': 'policy-notice'})
-        assert page.find('a', href='mailto:prxyeo@gmail.com')
+        assert page.find('a', href='mailto:support@sidebymac.app')
         assert not page.find('form')
         assert len(page.find('script')) == 1 and page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}')
         assert page.find('details', **{'class': 'languages'})
@@ -176,7 +176,7 @@ for language, prefix in prefixes.items():
                 if not url: continue
                 parsed = urlparse(url)
                 if parsed.scheme == 'mailto':
-                    assert parsed.path == 'prxyeo@gmail.com'
+                    assert parsed.path == 'support@sidebymac.app'
                     continue
                 if parsed.scheme:
                     assert parsed.scheme == 'https'

@@ -9,12 +9,12 @@
         {
           "title": "제공자",
           "paragraphs": [
-            "Sideby는 한국의 독립 개발 사업자 A GROVE가 개발하고 지원합니다. 문의 주소는 prxyeo@gmail.com입니다. Dodo Payments가 Merchant of Record로서 결제와 결제 관련 서비스를 담당합니다."
+            "Sideby는 한국의 독립 개발 사업자 A GROVE가 개발하고 지원합니다. 문의 주소는 support@sidebymac.app입니다. Dodo Payments가 Merchant of Record로서 결제와 결제 관련 서비스를 담당합니다."
           ],
           "links": [
             [
               "A GROVE에 문의",
-              "mailto:prxyeo@gmail.com"
+              "mailto:support@sidebymac.app"
             ]
           ]
         },
@@ -78,7 +78,7 @@
         {
           "title": "문의와 변경",
           "paragraphs": [
-            "구매, 호환성, 약관에 관한 문의는 prxyeo@gmail.com으로 보내주세요. 약관이 바뀌면 이 페이지와 수정일을 갱신합니다. 결제 당시 약속한 구매 권리는 해당 구매에 계속 적용됩니다."
+            "구매, 호환성, 약관에 관한 문의는 support@sidebymac.app으로 보내주세요. 약관이 바뀌면 이 페이지와 수정일을 갱신합니다. 결제 당시 약속한 구매 권리는 해당 구매에 계속 적용됩니다."
           ],
           "links": []
         }
@@ -99,12 +99,12 @@
         {
           "title": "요청 방법",
           "paragraphs": [
-            "구매할 때 사용한 이메일로 prxyeo@gmail.com에 연락하거나, 문의에 구매 이메일과 주문번호를 함께 적어주세요. 제목은 “Sideby 환불”로 보내주세요. 카드번호, 은행 정보, 신분증은 보내지 마세요."
+            "구매할 때 사용한 이메일로 support@sidebymac.app에 연락하거나, 문의에 구매 이메일과 주문번호를 함께 적어주세요. 제목은 “Sideby 환불”로 보내주세요. 카드번호, 은행 정보, 신분증은 보내지 마세요."
           ],
           "links": [
             [
               "환불 요청 이메일 보내기",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20refund"
+              "mailto:support@sidebymac.app?subject=Sideby%20refund"
             ]
           ]
         },
@@ -145,7 +145,7 @@
         {
           "title": "운영자와 문의처",
           "paragraphs": [
-            "A GROVE가 Sideby를 개발하고 고객지원을 제공합니다. 개인정보에 관한 질문이나 제공한 정보의 열람·정정·삭제 요청은 prxyeo@gmail.com으로 보내주세요. 요청자의 본인 여부 확인에 필요한 정보를 요청할 수 있습니다."
+            "A GROVE가 Sideby를 개발하고 고객지원을 제공합니다. 개인정보에 관한 질문이나 제공한 정보의 열람·정정·삭제 요청은 support@sidebymac.app으로 보내주세요. 요청자의 본인 여부 확인에 필요한 정보를 요청할 수 있습니다."
           ],
           "links": []
         },
@@ -214,12 +214,12 @@
         {
           "title": "개발자에게 문의",
           "paragraphs": [
-            "prxyeo@gmail.com으로 문의해 주세요. 한국어와 영어로 문의할 수 있습니다. Sideby는 한국의 A GROVE가 개발하며 개발자가 직접 답변합니다."
+            "support@sidebymac.app으로 문의해 주세요. 한국어와 영어로 문의할 수 있습니다. Sideby는 한국의 A GROVE가 개발하며 개발자가 직접 답변합니다."
           ],
           "links": [
             [
               "Sideby 지원 이메일 보내기",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20support"
+              "mailto:support@sidebymac.app?subject=Sideby%20support"
             ]
           ]
         },
@@ -261,7 +261,7 @@
             ],
             [
               "키 조회 문의",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20license"
+              "mailto:support@sidebymac.app?subject=Sideby%20license"
             ]
           ]
         },
@@ -274,7 +274,7 @@
           "links": [
             [
               "Mac 교체 문의",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20Mac%20transfer"
+              "mailto:support@sidebymac.app?subject=Sideby%20Mac%20transfer"
             ]
           ]
         },

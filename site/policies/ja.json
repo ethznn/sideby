@@ -9,12 +9,12 @@
         {
           "title": "提供事業者",
           "paragraphs": [
-            "Sidebyの開発とサポートは韓国の独立系事業者A GROVEが行っています。お問い合わせ先はprxyeo@gmail.comです。決済および支払い関連サービスの販売主体（Merchant of Record）はDodo Paymentsです。"
+            "Sidebyの開発とサポートは韓国の独立系事業者A GROVEが行っています。お問い合わせ先はsupport@sidebymac.appです。決済および支払い関連サービスの販売主体（Merchant of Record）はDodo Paymentsです。"
           ],
           "links": [
             [
               "A GROVEに問い合わせる",
-              "mailto:prxyeo@gmail.com"
+              "mailto:support@sidebymac.app"
             ]
           ]
         },
@@ -78,7 +78,7 @@
         {
           "title": "ご質問と変更",
           "paragraphs": [
-            "購入、互換性、本規約に関するお問い合わせはprxyeo@gmail.comまで。規約変更時にはこのページを更新し、改定日を表示します。決済時にお約束した購入者の権利は、その購入について引き続き適用されます。"
+            "購入、互換性、本規約に関するお問い合わせはsupport@sidebymac.appまで。規約変更時にはこのページを更新し、改定日を表示します。決済時にお約束した購入者の権利は、その購入について引き続き適用されます。"
           ],
           "links": []
         }
@@ -99,12 +99,12 @@
         {
           "title": "申請方法",
           "paragraphs": [
-            "購入時のアドレスからprxyeo@gmail.comにメールするか、購入時のアドレスと注文番号をご記載ください。件名は「Sideby refund」としてください。カード番号、口座情報、本人確認書類は送らないでください。"
+            "購入時のアドレスからsupport@sidebymac.appにメールするか、購入時のアドレスと注文番号をご記載ください。件名は「Sideby refund」としてください。カード番号、口座情報、本人確認書類は送らないでください。"
           ],
           "links": [
             [
               "返金を申請する",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20refund"
+              "mailto:support@sidebymac.app?subject=Sideby%20refund"
             ]
           ]
         },
@@ -145,7 +145,7 @@
         {
           "title": "お問い合わせ先",
           "paragraphs": [
-            "A GROVEがSidebyを開発し、製品サポートを行っています。プライバシーに関するご質問や、提供された情報の開示・訂正・削除のご依頼はprxyeo@gmail.comまで。ご本人からの依頼であることを確認するために必要な情報をお願いする場合があります。"
+            "A GROVEがSidebyを開発し、製品サポートを行っています。プライバシーに関するご質問や、提供された情報の開示・訂正・削除のご依頼はsupport@sidebymac.appまで。ご本人からの依頼であることを確認するために必要な情報をお願いする場合があります。"
           ],
           "links": []
         },
@@ -214,12 +214,12 @@
         {
           "title": "開発者に問い合わせる",
           "paragraphs": [
-            "Sidebyのお問い合わせ先はprxyeo@gmail.comです。サポートの対応言語は英語と韓国語です。韓国の開発元A GROVEが直接返信します。"
+            "Sidebyのお問い合わせ先はsupport@sidebymac.appです。サポートの対応言語は英語と韓国語です。韓国の開発元A GROVEが直接返信します。"
           ],
           "links": [
             [
               "サポートにメールする",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20support"
+              "mailto:support@sidebymac.app?subject=Sideby%20support"
             ]
           ]
         },
@@ -261,7 +261,7 @@
             ],
             [
               "キーの紛失について問い合わせる",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20license"
+              "mailto:support@sidebymac.app?subject=Sideby%20license"
             ]
           ]
         },
@@ -274,7 +274,7 @@
           "links": [
             [
               "Macの交換について問い合わせる",
-              "mailto:prxyeo@gmail.com?subject=Sideby%20Mac%20transfer"
+              "mailto:support@sidebymac.app?subject=Sideby%20Mac%20transfer"
             ]
           ]
         },
