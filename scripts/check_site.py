@@ -31,7 +31,7 @@ args = parser.parse_args(); root = args.directory.resolve()
 base = args.base_url.rstrip('/') + '/'; parsed_base = urlparse(base)
 languages = ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR']
 prefixes = {code: ('' if code == 'en' else code.lower() + '/') for code in languages}
-expected = {'404.html', '.nojekyll', 'sitemap.xml', 'assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
+expected = {'404.html', '.nojekyll', 'sitemap.xml', 'robots.txt','assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
 expected.update(prefix + 'index.html' for prefix in prefixes.values())
 for language in ['en', 'ko']:
     expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces'])
@@ -205,5 +205,6 @@ for language, prefix in prefixes.items():
         print(f'PASS {language}/{slug}: readable policy, canonical, language switching, navigation and support')
 urls = [node.text for node in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert urls == [base + prefix for prefix in prefixes.values()] + [base + prefix + slug + '/' for prefix in prefixes.values() for slug in policy_slugs]
+assert (root / 'robots.txt').read_text().splitlines() == ['User-agent: *', 'Allow: /', '', f'Sitemap: {base}sitemap.xml']
 assert Page((root / '404.html').read_text()).find('meta', name='robots', content='noindex')
-print(f'PASS sitemap and deployment allowlist: {len(actual)} public files; no app bundles or local production files')
+print(f'PASS robots, sitemap and deployment allowlist: {len(actual)} public files; no app bundles or local production files')
