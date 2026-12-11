@@ -80,7 +80,10 @@ for language, prefix in prefixes.items():
     assert next(item for item in data['@graph'] if item['@type'] == 'WebPage')['inLanguage'] == language
     assert len(page.find('meta', property='og:locale:alternate')) == len(languages) - 1
     assert app['offers']['price'] == '12.99' and app['offers']['priceCurrency'] == 'USD'
-    assert len(page.find('a', href='https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1')) == 1 and app['offers']['url'] == 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
+    product_checkout = 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
+    page_checkout = f'{product_checkout}&singlePage=true&showDiscounts=false&metadata_source=site-{language.lower()}'
+    assert len(page.find('a', href=page_checkout)) == 1 and app['offers']['url'] == product_checkout
+    assert '&amp;singlePage=true&amp;showDiscounts=false&amp;metadata_source=' in text, 'Escape ampersands in the buy link'
     assert page.find('a', href='https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg') and app['downloadUrl'] == 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg'
     assert page.find('details', id='privacy')
     assert page.find('p', **{'class': 'availability'})

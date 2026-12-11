@@ -27,6 +27,9 @@ template = Template((ROOT / 'site/template.html').read_text())
 esc = html.escape
 repo = 'https://github.com/ethznn/sideby'
 checkout_url = 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
+def checkout_link(source):
+    # One page with express pay and no coupon box; the source shows which page started each checkout.
+    return f'{checkout_url}&singlePage=true&showDiscounts=false&metadata_source={source}'
 script_version = hashlib.sha256((ROOT / 'site/site.js').read_bytes()).hexdigest()[:12]
 style_version = hashlib.sha256((ROOT / 'site/style.css').read_bytes()).hexdigest()[:12]
 screenshots = ['gallery', 'editor', 'spaces']
@@ -94,7 +97,7 @@ for language in languages:
     canonical = base + path
     values = {k: esc(v, quote=True) for k, v in content.items() if isinstance(v, str)}
     values.update(base_url=base, base_path=parsed.path, canonical=canonical, script_version=script_version, style_version=style_version,
-                  home_path=parsed.path + path, repo_url=repo, checkout_url=checkout_url,
+                  home_path=parsed.path + path, repo_url=repo, checkout_url=esc(checkout_link('site-' + language.lower()), quote=True),
                   docs_url='#how',
                   privacy_url=parsed.path + path + 'privacy/',
                   terms_url=parsed.path + path + 'terms/', refunds_url=parsed.path + path + 'refunds/',
