@@ -1,0 +1,266 @@
+{
+  "feedback_label": "Signaler un problème ou proposer une idée",
+  "lang": "fr",
+  "title": "Sideby — Choisissez votre espace de travail Mac d’après ses écrans",
+  "description": "Passez du développement à la planification sur tous les écrans de votre Mac en même temps. Enregistrez plusieurs dispositions de fenêtres sur un même bureau, choisissez vos espaces de travail dans une grande galerie visuelle et modifiez les connexions entre Spaces directement depuis la barre des menus.",
+  "skip": "Aller au contenu",
+  "nav_how": "Utilisation",
+  "nav_faq": "Questions",
+  "language_label": "Langue",
+  "hero_1": "Changez de tâche.",
+  "hero_2": "Vos écrans suivent.",
+  "requirements": "macOS 14+ · puce Apple",
+  "how_title": "Gardez votre configuration actuelle.",
+  "how_intro": "Disposez vos fenêtres, puis enregistrez une fois. Un même bureau peut contenir plusieurs dispositions enregistrées.",
+  "steps": [
+    [
+      "Autorisez l’accès.",
+      "Suivez le guide pour accorder l’accès Accessibilité et « Screen Switching ». Choisissez « Allow previews » si vous voulez des vignettes des écrans."
+    ],
+    [
+      "Enregistrez la configuration actuelle.",
+      "Maintenez ⌥⇧Space et cliquez sur le bouton central. Les écrans actuels et la disposition des fenêtres prises en charge sont enregistrés comme une nouvelle connexion. Renommez-la plus tard avec le bouton crayon."
+    ],
+    [
+      "Voyez-la. Retrouvez-la.",
+      "Cliquez sur une image de la galerie pour changer ensemble les Spaces connectés, puis restaurer la disposition des fenêtres enregistrée pour le bureau."
+    ]
+  ],
+  "matrix_alt": "Galerie Sideby avec des noms de configurations numérotés au-dessus de deux colonnes d’aperçus d’écrans",
+  "matrix_note": "La galerie actuelle de Sideby, avec connexions fictives et écrans simulés. Aucun bureau personnel n’a été capturé.",
+  "faq_title": "Quelques points à savoir.",
+  "faqs": [
+    [
+      "Que mémorise Sideby ?",
+      "Les Spaces connectés et les dispositions de bureau enregistrées explicitement : position et taille des fenêtres, et fenêtre active. Si les aperçus sont autorisés, une petite image de ce moment est aussi conservée sur ce Mac. Enregistrer à nouveau le même bureau crée une configuration distincte."
+    ],
+    [
+      "Sideby rouvre-t-il les apps ou restaure-t-il toutes les fenêtres ?",
+      "Après le changement de Spaces, il restaure les fenêtres enregistrées encore disponibles sur les bureaux ordinaires de destination. Il ne rouvre pas les apps, les documents ni les onglets, et ne ramène pas de fenêtres depuis un autre Space. Pour les apps en plein écran, seul le Space change. La restauration des dispositions fonctionne avec Stage Manager désactivé et reste soumise aux restrictions de taille des apps."
+    ],
+    [
+      "Et si je débranche un moniteur ?",
+      "Ses connexions sont conservées. Utilisez « Show disconnected displays » pour les consulter, puis rebranchez le moniteur pour les utiliser à nouveau."
+    ],
+    [
+      "Quels Mac sont pris en charge ?",
+      "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14."
+    ],
+    [
+      "Quelles autorisations sont nécessaires ?",
+      "L’Accessibilité permet la saisie globale configurée et la restauration des dispositions de fenêtres. L’accès « Screen Switching » permet les transitions entre bureaux ; certains chemins nécessitent aussi l’Automatisation de System Events. L’Enregistrement de l’écran est facultatif et demandé via « Allow previews »."
+    ],
+    [
+      "Où sont stockés les aperçus d’écran ?",
+      "Les aperçus ordinaires restent en mémoire ; les images de configuration et les informations de fenêtres enregistrées explicitement restent sur votre Mac. Désactiver les aperçus ne supprime pas les images de configuration enregistrées. Les images et le texte saisi ne sont pas envoyés en ligne."
+    ]
+  ],
+  "end_title": "Retour à votre tâche. Écrans compris.",
+  "docs": "Utilisation",
+  "privacy": "Politique de confidentialité",
+  "footer": "Changez de tâche. Vos écrans suivent.",
+  "nav_editor": "Connexions",
+  "editor_title": "Plus de place pour voir. Moins d’effort pour modifier.",
+  "editor_text": "Cliquez sur Sideby dans la barre des menus pour ouvrir « Settings → Space connections ». Développez la liste des Spaces pour faire glisser des écrans dans des connexions. Appuyez sur Échap ou cliquez de nouveau sur l’icône de la barre des menus pour fermer la fenêtre.",
+  "editor_note": "Les modifications sont mémorisées immédiatement. « Go together » change les écrans ; « Undo » ou ⌘Z annule les modifications. Pour les connexions existantes, la liste des Spaces est d’abord repliée.",
+  "editor_alt": "Grand éditeur de connexions avec aperçus des écrans et commandes « Show Space list » et « Go together »",
+  "editor_overview": "Et si les bureaux ou les écrans changent ?",
+  "editor_overview_text": "Repérez les nouveaux bureaux dans la liste du haut et connectez-les. Si un bureau disparaît, faites un nouveau choix dans la cellule concernée. Sideby ne le remplace jamais par un autre bureau situé à la même position. Les écrans déconnectés conservent leurs connexions.",
+  "image_enlarge": "Voir l’image en taille réelle",
+  "editor_image_note": "Interface actuelle du produit, avec données fictives et aperçus d’écrans simulés.",
+  "table_title": "Voir la liste des Spaces développée",
+  "table_alt": "Aperçus des Spaces développés, groupés par écran, au-dessus du tableau de connexions modifiable",
+  "table_note": "Faites glisser dans la ligne d’un même écran pour connecter. Modifier ou faire glisser des cellules ne change pas les écrans réels.",
+  "video_download": "Télécharger la vidéo",
+  "support_label": "☕ Offrez-moi un café",
+  "availability_title": "Sideby pour Mac",
+  "availability_text": "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14. Langues de l’app : anglais, coréen, japonais, chinois traditionnel, espagnol d’Amérique latine et portugais du Brésil.",
+  "nav_pricing": "Tarifs",
+  "pricing_intro": "Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement. Sans carte ni prélèvement automatique.",
+  "price": "US$12.99",
+  "price_caption": "Achat unique · sans abonnement",
+  "price_tax": "Le prix inclut les taxes applicables. La page de paiement peut l’afficher dans votre devise locale.",
+  "pricing_terms": "Voir les conditions de licence",
+  "contact_label": "Contacter l’assistance",
+  "publisher": "Sideby est développé par A GROVE (Corée du Sud), qui en assure aussi l’assistance.",
+  "legal_nav": "Politiques et assistance",
+  "terms_label": "Conditions d’utilisation",
+  "refunds_label": "Politique de remboursement",
+  "support_page_label": "Assistance",
+  "donation_note": "Un soutien facultatif n’est pas un achat de licence Sideby.",
+  "pricing_facts": [
+    [
+      "Essai complet de 7 jours",
+      "Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement. Sans carte ni prélèvement automatique."
+    ],
+    [
+      "Une personne, deux Mac",
+      "Utilisez la même licence achetée sur deux Mac au maximum."
+    ],
+    [
+      "Téléchargement et licence par e-mail",
+      "Dodo Payments gère le paiement et vous envoie par e-mail votre clé de licence et l’accès au programme d’installation."
+    ],
+    [
+      "Toutes les futures mises à jour de Sideby incluses",
+      "Chaque mise à jour de Sideby que nous publions, y compris les mises à niveau majeures, est incluse sans frais supplémentaires pour une personne sur deux Mac au maximum."
+    ],
+    [
+      "Remboursement intégral sous 7 jours",
+      "Demandez un remboursement intégral dans les sept jours suivant l’achat."
+    ]
+  ],
+  "purchase_faq_title": "Avant d’acheter.",
+  "purchase_faqs": [
+    [
+      "Serai-je débité à la fin de l’essai ?",
+      "Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement. Sans carte ni prélèvement automatique."
+    ],
+    [
+      "Que vais-je recevoir après l’achat ?",
+      "Dodo Payments gère le paiement et vous envoie par e-mail votre clé de licence et l’accès au programme d’installation. Ouvrez le DMG, faites glisser Sideby dans le dossier Applications, puis ouvrez-le. Après l’achat, collez la clé reçue dans l’e-mail d’achat dans « Settings → License » et choisissez « Activate »."
+    ],
+    [
+      "Et si je change de Mac ou perds ma clé ?",
+      "Sur votre ancien Mac, ouvrez « Settings → License » et désactivez ce Mac en étant connecté à Internet. Saisissez la même clé sur votre nouveau Mac. Si l’ancien Mac n’est plus disponible, écrivez à l’assistance en indiquant votre référence de commande."
+    ],
+    [
+      "Devrai-je payer à nouveau pour une mise à niveau majeure ?",
+      "Non. Chaque future mise à jour de Sideby que nous publions, y compris les mises à niveau majeures, est incluse sans frais supplémentaires. Votre licence n’a pas de date d’expiration prévue. Cela ne garantit ni un calendrier de mises à jour, ni la poursuite indéfinie du développement, ni la compatibilité avec chaque future version de macOS."
+    ],
+    [
+      "Comment demander un remboursement ?",
+      "Écrivez à support@sidebymac.app dans les sept jours suivant l’achat, avec votre adresse e-mail d’achat et votre référence de commande, pour demander un remboursement intégral. Aucun dépannage préalable n’est nécessaire. L’essai de sept jours commence au premier lancement ; le délai distinct de sept jours pour demander un remboursement commence à l’achat."
+    ],
+    [
+      "Puis-je utiliser Sideby hors ligne ?",
+      "Connectez-vous à Internet pour activer votre licence. Après une vérification réussie, vous pouvez utiliser les fonctionnalités payantes hors ligne jusqu’à 30 jours. Reconnectez-vous pour vérifier la licence lorsque l’app vous le demande. Vos espaces de travail enregistrés restent sur votre Mac."
+    ]
+  ],
+  "support_shortcuts_label": "Aide à l’installation et à la licence",
+  "install_help": "Installer et activer",
+  "license_help": "Retrouver une clé perdue",
+  "transfer_help": "Changer de Mac",
+  "buy_button": "Acheter Sideby",
+  "demo_title": "Enregistrez un espace de travail. Passez à autre chose. Revenez.",
+  "lede_strong": "Enregistrez la disposition de vos fenêtres comme espace de travail : position, taille et fenêtre au premier plan.",
+  "lede_rest": "Choisissez un espace de travail et vos fenêtres ouvertes reprennent leur place, sur plusieurs écrans comme sur un seul grand écran.",
+  "hero_trial": "Télécharger l’essai gratuit",
+  "hero_buy": "Achat unique, US$12.99",
+  "hero_facts": [
+    "Sans abonnement",
+    "Essai de 7 jours, sans carte"
+  ],
+  "header_cta": "Essai gratuit",
+  "nav_demo": "Démo",
+  "nav_compare": "Comparer",
+  "stage_label": "Dessin interactif de Sideby qui change d’espace de travail",
+  "stage": {
+    "setup_label": "Configuration",
+    "multi": "Plusieurs écrans",
+    "single": "Un grand écran",
+    "workspaces_label": "Espaces de travail",
+    "names": [
+      "Code",
+      "Design",
+      "Planification"
+    ],
+    "hint": "Ouvrir la galerie",
+    "wide": "Écran ultra-large 34 pouces, un seul bureau",
+    "save": "Enregistrer la configuration",
+    "windows": {
+      "term": "Terminal",
+      "chat": "Chat — Retours",
+      "notes": "Notes — Ordre du jour",
+      "code": "Éditeur",
+      "docs": "Navigateur — Docs",
+      "canvas": "Canevas — Accueil",
+      "preview": "Navigateur — Aperçu",
+      "sheet": "Tableur — Budget",
+      "cal": "Calendrier",
+      "browser": "Navigateur",
+      "chat_short": "Chat",
+      "canvas_short": "Canevas"
+    },
+    "live_multi": "{name} : tous les écrans ont changé ensemble.",
+    "live_single": "{name} : les fenêtres ouvertes ont été déplacées, redimensionnées et réordonnées."
+  },
+  "stage_caption": "Dessin avec des fenêtres d’exemple.",
+  "stage_caption_strong": "Sideby déplace les fenêtres déjà ouvertes. Il ne lance pas d’apps.",
+  "film_title": [
+    "La galerie de Sideby,",
+    "en dix secondes."
+  ],
+  "film_lede": "Démo montée. La galerie est la véritable interface de Sideby ; les écrans sont des exemples.",
+  "film_play": "Lire",
+  "film_pause": "Pause",
+  "ways_title": [
+    "Autant d’écrans qu’il vous faut.",
+    "Même un seul."
+  ],
+  "ways": [
+    [
+      "Sur plusieurs écrans",
+      "Sur Mac, chaque écran a ses propres bureaux, qui changent un écran à la fois. Un espace de travail mémorise le bureau affiché sur chaque écran, quel que soit leur nombre, et les change tous en même temps."
+    ],
+    [
+      "Sur un seul grand écran",
+      "Gardez plusieurs espaces de travail sur le même bureau : le canevas en grand pour le design, puis des documents côte à côte pour la planification. Vos fenêtres se déplacent, se redimensionnent et changent d’ordre là où elles sont."
+    ]
+  ],
+  "details_title": [
+    "Les détails",
+    "qui font la différence."
+  ],
+  "details": [
+    [
+      "Un seul raccourci",
+      "Maintenez-le enfoncé : de grandes images de chaque espace de travail s’ouvrent sur l’écran situé sous votre pointeur. Cliquez sur l’une d’elles pour basculer."
+    ],
+    [
+      "La fenêtre du dessus reste au-dessus",
+      "Les fenêtres reviennent dans le même ordre d’empilement, avec le curseur dans celle où vous tapiez."
+    ],
+    [
+      "Les fenêtres fermées sont ignorées",
+      "Si vous avez fermé ou relancé une fenêtre, Sideby remet les autres en place et vous indique ce qu’il a restauré."
+    ],
+    [
+      "Tout reste sur votre Mac",
+      "Les espaces de travail et leurs images sont conservés sur ce Mac. Une image est prise quand vous enregistrez ou visitez un bureau. Rien n’enregistre votre écran en continu."
+    ]
+  ],
+  "shortcut_note": "Raccourci par défaut",
+  "compare_title": [
+    "macOS et Sideby,",
+    "côte à côte."
+  ],
+  "compare_head": [
+    "Fonction",
+    "macOS seul",
+    "Avec Sideby"
+  ],
+  "compare_rows": [
+    [
+      "Changer tous les écrans à la fois",
+      "Un écran à la fois*",
+      "Oui"
+    ],
+    [
+      "Enregistrer plusieurs dispositions de fenêtres sur un même bureau",
+      "Non",
+      "Oui"
+    ],
+    [
+      "Remettre les fenêtres en place : position, taille et ordre",
+      "Non",
+      "Oui, pour les fenêtres ouvertes"
+    ],
+    [
+      "Choisir d’après une image de vos écrans",
+      "Mission Control, un écran à la fois",
+      "Une galerie pour tous les écrans"
+    ]
+  ],
+  "compare_note": "* Comportement par défaut de macOS : chaque écran garde ses propres bureaux."
+}

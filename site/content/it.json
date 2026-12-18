@@ -1,0 +1,266 @@
+{
+  "feedback_label": "Segnala un problema o proponi un’idea",
+  "lang": "it",
+  "title": "Sideby — Scegli l’area di lavoro del tuo Mac dai suoi schermi",
+  "description": "Passa dallo sviluppo alla pianificazione su tutti i monitor del Mac insieme. Salva disposizioni di finestre diverse sulla stessa scrivania, scegli le aree di lavoro in una grande galleria visiva e modifica le connessioni tra Spaces direttamente dalla barra dei menu.",
+  "skip": "Vai al contenuto",
+  "nav_how": "Come si usa",
+  "nav_faq": "Domande",
+  "language_label": "Lingua",
+  "hero_1": "Cambia attività.",
+  "hero_2": "Gli schermi ti seguono.",
+  "requirements": "macOS 14+ · chip Apple",
+  "how_title": "Tieni la configurazione che hai già.",
+  "how_intro": "Disponi le finestre e salva una volta. Una scrivania può contenere più disposizioni salvate.",
+  "steps": [
+    [
+      "Concedi l’accesso.",
+      "Segui la guida per Accessibilità e per l’accesso “Screen Switching”. Scegli “Allow previews” se vuoi le miniature degli schermi."
+    ],
+    [
+      "Salva la configurazione attuale.",
+      "Tieni premuto ⌥⇧Space e fai clic sul pulsante centrale. Salva gli schermi attuali e le disposizioni delle finestre supportate come nuova connessione. Puoi rinominarla in seguito con il pulsante a forma di matita."
+    ],
+    [
+      "Guardala. Ritrovala.",
+      "Fai clic su un’immagine nella galleria per cambiare insieme gli Spaces collegati e ripristinare la disposizione delle finestre salvata sulla scrivania."
+    ]
+  ],
+  "matrix_alt": "Galleria di Sideby con i nomi numerati delle configurazioni sopra due colonne di anteprime dei monitor",
+  "matrix_note": "La galleria attuale di Sideby con connessioni fittizie e schermate simulate. Non è stata acquisita nessuna scrivania personale.",
+  "faq_title": "Alcune cose da sapere.",
+  "faqs": [
+    [
+      "Cosa ricorda Sideby?",
+      "Gli Spaces collegati e le disposizioni della scrivania salvate esplicitamente: posizione e dimensioni delle finestre e la finestra attiva. Se consenti le anteprime, su questo Mac viene conservata anche una piccola immagine di quel momento. Salvare di nuovo la stessa scrivania crea una configurazione separata."
+    ],
+    [
+      "Riapre le app o ripristina tutte le finestre?",
+      "Dopo il cambio di Spaces, ripristina le finestre salvate ancora disponibili sulle scrivanie ordinarie di destinazione. Non riapre app, documenti o schede, né sposta finestre da un altro Space. Per le app a tutto schermo cambia solo lo Space. Il ripristino della disposizione funziona con Stage Manager disattivato ed è soggetto ai limiti di dimensione delle app."
+    ],
+    [
+      "E se scollego un monitor?",
+      "Le sue connessioni vengono conservate. Usa “Show disconnected displays” per rivederle, poi ricollega il monitor per usarle di nuovo."
+    ],
+    [
+      "Quali Mac sono supportati?",
+      "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14."
+    ],
+    [
+      "Quali permessi servono?",
+      "Accessibilità serve per l’input globale configurato e per il ripristino della disposizione delle finestre. L’accesso “Screen Switching” consente le transizioni tra scrivanie; alcuni percorsi richiedono anche l’Automazione di System Events. Registrazione schermo è facoltativa e viene richiesta tramite “Allow previews”."
+    ],
+    [
+      "Dove vengono salvate le anteprime degli schermi?",
+      "Le anteprime normali restano in memoria; le immagini delle configurazioni salvate esplicitamente e le informazioni sulle finestre restano sul tuo Mac. Disattivare le anteprime non rimuove le immagini delle configurazioni salvate. Le immagini e ciò che digiti non vengono caricati online."
+    ]
+  ],
+  "end_title": "Torna al tuo lavoro. Schermi compresi.",
+  "docs": "Come funziona",
+  "privacy": "Informativa sulla privacy",
+  "footer": "Cambia attività. Gli schermi ti seguono.",
+  "nav_editor": "Connessioni",
+  "editor_title": "Più spazio per vedere. Meno fatica per modificare.",
+  "editor_text": "Fai clic su Sideby nella barra dei menu per aprire “Settings → Space connections”. Espandi l’elenco degli Spaces per trascinare gli schermi nelle connessioni. Premi Esc o fai di nuovo clic sull’icona nella barra dei menu per chiudere le impostazioni.",
+  "editor_note": "Le modifiche vengono memorizzate subito. “Go together” cambia gli schermi; “Undo” o ⌘Z annullano le modifiche. Per le connessioni esistenti l’elenco degli Spaces parte chiuso.",
+  "editor_alt": "Grande editor delle connessioni con anteprime dei monitor e i controlli “Show Space list” e “Go together”",
+  "editor_overview": "E se cambiano scrivanie o monitor?",
+  "editor_overview_text": "Trova le nuove scrivanie nell’elenco in alto e collegale. Se una scrivania scompare, scegli di nuovo nella cella interessata. Sideby non la sostituisce mai con un’altra scrivania nella stessa posizione. I monitor scollegati conservano le loro connessioni.",
+  "image_enlarge": "Mostra l’immagine a dimensione intera",
+  "editor_image_note": "Interfaccia attuale del prodotto con dati fittizi e anteprime simulate degli schermi.",
+  "table_title": "Guarda l’elenco degli Spaces espanso",
+  "table_alt": "Anteprime degli Spaces espanse, raggruppate per monitor, sopra la tabella modificabile delle connessioni",
+  "table_note": "Trascina all’interno della riga dello stesso monitor per collegare. Modificare o trascinare le celle non cambia gli schermi reali.",
+  "video_download": "Scarica il video",
+  "support_label": "☕ Offrimi un caffè",
+  "availability_title": "Sideby per Mac",
+  "availability_text": "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14. Lingue dell’app: inglese, coreano, giapponese, cinese tradizionale, spagnolo latinoamericano e portoghese brasiliano.",
+  "nav_pricing": "Prezzo",
+  "pricing_intro": "Prova tutte le funzioni per sette giorni dal primo avvio. Nessuna carta, nessun addebito automatico.",
+  "price": "US$12.99",
+  "price_caption": "Acquisto una tantum · nessun abbonamento",
+  "price_tax": "Il prezzo include le imposte applicabili. La pagina di pagamento può mostrarlo nella tua valuta locale.",
+  "pricing_terms": "Leggi i termini di licenza",
+  "contact_label": "Contatta l’assistenza",
+  "publisher": "Sideby è sviluppato e supportato da A GROVE, Corea del Sud.",
+  "legal_nav": "Termini e assistenza",
+  "terms_label": "Condizioni d’uso",
+  "refunds_label": "Politica di rimborso",
+  "support_page_label": "Assistenza",
+  "donation_note": "Il supporto facoltativo non è l’acquisto di una licenza di Sideby.",
+  "pricing_facts": [
+    [
+      "Prova completa di 7 giorni",
+      "Prova tutte le funzioni per sette giorni dal primo avvio. Nessuna carta, nessun addebito automatico."
+    ],
+    [
+      "Una persona, due Mac",
+      "Usa la stessa licenza acquistata su un massimo di due Mac."
+    ],
+    [
+      "Download e licenza via email",
+      "Dodo Payments gestisce il pagamento e ti invia via email la chiave di licenza e l’accesso al programma di installazione."
+    ],
+    [
+      "Tutti i futuri aggiornamenti di Sideby inclusi",
+      "Ogni aggiornamento di Sideby che pubblichiamo, comprese le nuove versioni principali, è incluso senza costi aggiuntivi per una persona su un massimo di due Mac."
+    ],
+    [
+      "Rimborso completo entro 7 giorni",
+      "Richiedi il rimborso completo entro sette giorni dall’acquisto."
+    ]
+  ],
+  "purchase_faq_title": "Prima di acquistare.",
+  "purchase_faqs": [
+    [
+      "Mi verrà addebitato qualcosa alla fine della prova?",
+      "Prova tutte le funzioni per sette giorni dal primo avvio. Nessuna carta, nessun addebito automatico."
+    ],
+    [
+      "Cosa ricevo dopo l’acquisto?",
+      "Dodo Payments gestisce il pagamento e ti invia via email la chiave di licenza e l’accesso al programma di installazione. Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Settings → License” e scegli “Activate”."
+    ],
+    [
+      "E se cambio Mac o perdo la chiave?",
+      "Sul vecchio Mac, apri “Settings → License” e disattiva quel Mac mentre sei online. Inserisci la stessa chiave sul nuovo Mac. Se il vecchio Mac non è disponibile, scrivi all’assistenza indicando il riferimento dell’ordine."
+    ],
+    [
+      "Dovrò pagare di nuovo per una nuova versione principale?",
+      "No. Ogni futuro aggiornamento di Sideby che pubblichiamo, comprese le nuove versioni principali, è incluso senza costi aggiuntivi. La tua licenza non ha una scadenza prevista. Questo non garantisce un calendario degli aggiornamenti, uno sviluppo a tempo indeterminato né la compatibilità con ogni futura versione di macOS."
+    ],
+    [
+      "Come richiedo un rimborso?",
+      "Scrivi a support@sidebymac.app entro sette giorni dall’acquisto, indicando l’email usata per l’acquisto e il riferimento dell’ordine, per richiedere il rimborso completo. Non è necessario tentare prima di risolvere il problema. La prova di sette giorni inizia al primo avvio; il periodo separato di sette giorni per richiedere il rimborso inizia dall’acquisto."
+    ],
+    [
+      "Posso usare Sideby offline?",
+      "Connettiti a internet per attivare la licenza. Dopo una verifica riuscita, puoi usare le funzioni a pagamento offline per un massimo di 30 giorni. Riconnettiti per verificare la licenza quando l’app lo chiede. Le aree di lavoro salvate restano sul tuo Mac."
+    ]
+  ],
+  "support_shortcuts_label": "Aiuto per installazione e licenza",
+  "install_help": "Installa e attiva",
+  "license_help": "Trova una chiave persa",
+  "transfer_help": "Cambia Mac",
+  "buy_button": "Acquista Sideby",
+  "demo_title": "Salva un’area di lavoro. Passa ad altro. Ritrovala.",
+  "lede_strong": "Salva la disposizione delle finestre come area di lavoro: posizione, dimensioni e quale sta in primo piano.",
+  "lede_rest": "Scegli un’area di lavoro e le finestre aperte tornano al loro posto, su più monitor o su un unico grande schermo.",
+  "hero_trial": "Scarica la prova gratuita",
+  "hero_buy": "Acquisto unico, US$12.99",
+  "hero_facts": [
+    "Nessun abbonamento",
+    "Prova di 7 giorni, senza carta"
+  ],
+  "header_cta": "Prova gratis",
+  "nav_demo": "Demo",
+  "nav_compare": "Confronto",
+  "stage_label": "Disegno interattivo di Sideby che cambia area di lavoro",
+  "stage": {
+    "setup_label": "Configurazione",
+    "multi": "Più monitor",
+    "single": "Un grande monitor",
+    "workspaces_label": "Aree di lavoro",
+    "names": [
+      "Codice",
+      "Design",
+      "Pianificazione"
+    ],
+    "hint": "Apri la galleria",
+    "wide": "Ultrawide da 34 pollici, una scrivania",
+    "save": "Salva configurazione",
+    "windows": {
+      "term": "Terminale",
+      "chat": "Chat — Feedback",
+      "notes": "Note — Agenda",
+      "code": "Editor",
+      "docs": "Browser — Documenti",
+      "canvas": "Canvas — Homepage",
+      "preview": "Browser — Anteprima",
+      "sheet": "Foglio — Budget",
+      "cal": "Calendario",
+      "browser": "Browser",
+      "chat_short": "Chat",
+      "canvas_short": "Canvas"
+    },
+    "live_multi": "{name}: tutti i monitor sono cambiati insieme.",
+    "live_single": "{name}: le finestre aperte sono state spostate, ridimensionate e riordinate."
+  },
+  "stage_caption": "Disegno con finestre di esempio.",
+  "stage_caption_strong": "Sideby sposta le finestre che hai già aperto. Non avvia app.",
+  "film_title": [
+    "La galleria di Sideby,",
+    "in dieci secondi."
+  ],
+  "film_lede": "Demo montata. La galleria è la vera interfaccia di Sideby; gli schermi sono esempi.",
+  "film_play": "Riproduci",
+  "film_pause": "Pausa",
+  "ways_title": [
+    "Qualsiasi numero di monitor.",
+    "Anche uno solo."
+  ],
+  "ways": [
+    [
+      "Su più monitor",
+      "Sul Mac ogni monitor ha le sue scrivanie, che cambiano uno schermo alla volta. Un’area di lavoro ricorda su quale scrivania si trovava ogni monitor, a prescindere da quanti ne colleghi, e li cambia tutti insieme."
+    ],
+    [
+      "Su un unico grande monitor",
+      "Tieni più aree di lavoro sulla stessa scrivania: il canvas a tutta larghezza per il design, poi i documenti affiancati per la pianificazione. Le finestre si spostano, si ridimensionano e cambiano ordine lì dove sono."
+    ]
+  ],
+  "details_title": [
+    "I dettagli",
+    "che fanno la differenza."
+  ],
+  "details": [
+    [
+      "Una sola scorciatoia",
+      "Tienila premuta e sul monitor sotto il puntatore si aprono grandi immagini di ogni area di lavoro. Fai clic su una per passarci."
+    ],
+    [
+      "La finestra davanti resta davanti",
+      "Le finestre tornano nello stesso ordine di sovrapposizione, con il cursore in quella in cui stavi scrivendo."
+    ],
+    [
+      "Le finestre chiuse vengono saltate",
+      "Se hai chiuso o riaperto una finestra, Sideby rimette a posto le altre e ti dice cosa ha ripristinato."
+    ],
+    [
+      "Resta sul tuo Mac",
+      "Le aree di lavoro e le loro immagini restano su questo Mac. Un’immagine viene acquisita quando salvi o visiti una scrivania. Nulla registra il tuo schermo in modo continuo."
+    ]
+  ],
+  "shortcut_note": "Scorciatoia predefinita",
+  "compare_title": [
+    "macOS e Sideby,",
+    "fianco a fianco."
+  ],
+  "compare_head": [
+    "Funzione",
+    "Solo macOS",
+    "Con Sideby"
+  ],
+  "compare_rows": [
+    [
+      "Cambiare tutti i monitor insieme",
+      "Un monitor alla volta*",
+      "Sì"
+    ],
+    [
+      "Salvare più disposizioni di finestre su una scrivania",
+      "No",
+      "Sì"
+    ],
+    [
+      "Rimettere a posto le finestre: posizione, dimensioni e ordine",
+      "No",
+      "Sì, per le finestre aperte"
+    ],
+    [
+      "Scegliere da un’immagine dei tuoi schermi",
+      "Mission Control, un monitor alla volta",
+      "Una galleria per tutti i monitor"
+    ]
+  ],
+  "compare_note": "* Il comportamento predefinito di macOS: ogni monitor ha le sue scrivanie."
+}

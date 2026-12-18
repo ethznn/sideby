@@ -1,0 +1,309 @@
+{
+  "updated": "最后更新：2026 年 12 月 9 日",
+  "notice": "Sideby 一次性付费 US$12.99，供一人在最多两台 Mac 上使用。购买前可以试用 7 天。",
+  "translation_note": "本页是为方便阅读而提供的译文。如与英文版本有出入，以英文版本为准。",
+  "translation_link": "阅读英文版本",
+  "pages": {
+    "terms": {
+      "title": "使用条款",
+      "summary": "你购买 Sideby 所包含的内容、试用方式，以及获取帮助的途径。",
+      "sections": [
+        {
+          "title": "谁提供 Sideby",
+          "paragraphs": [
+            "Sideby 由韩国的独立开发者企业 A GROVE 开发并提供支持。联系方式：support@sidebymac.app。Dodo Payments 作为记录商户（Merchant of Record）负责结账及与付款相关的服务。"
+          ],
+          "links": [
+            [
+              "联系 A GROVE",
+              "mailto:support@sidebymac.app"
+            ]
+          ]
+        },
+        {
+          "title": "一次购买，最多两台 Mac",
+          "paragraphs": [
+            "首发价格为 US$12.99，一次性付款，不是订阅。适用税费和最终金额将在你确认付款前显示。",
+            "一份许可证允许一人在其拥有或控制的最多两台 Mac 上使用 Sideby。请勿共享或转售密钥。如需更换 Mac 或解决激活数量限制问题，请联系支持团队。"
+          ],
+          "links": []
+        },
+        {
+          "title": "7 天试用",
+          "paragraphs": [
+            "首次启动后 7 天内可试用全部功能。无需银行卡，不会自动扣费。试用结束后，激活许可证即可继续切换或保存布局。"
+          ],
+          "links": []
+        },
+        {
+          "title": "你的许可证与未来所有更新",
+          "paragraphs": [
+            "你的许可证没有预定的到期日。我们未来发布的每一次 Sideby 更新（包括主要版本升级）均不额外收费。例如，购买版本 1 也包括 Sideby 版本 2 及之后的版本（如有发布）。许可范围相同：一人最多两台 Mac。",
+            "此承诺涵盖无需额外购买即可获得未来的 Sideby 更新。它不保证特定的更新时间表、无限期的开发，或与未来每个 macOS 版本的兼容性。面向新买家的销售条件发生变更，不会取消依照本条款购买的客户所享有的更新权利。"
+          ],
+          "links": []
+        },
+        {
+          "title": "交付与激活",
+          "paragraphs": [
+            "Dodo Payments 负责结账，并通过电子邮件发送你的许可证密钥和安装程序的获取方式。打开 DMG，将 Sideby 拖到“应用程序”文件夹，然后打开它。购买后，将购买邮件中的密钥粘贴到“Settings → License”中，然后选择“Activate”。",
+            "激活许可证需要连接互联网。验证成功后，付费功能最多可离线使用 30 天。App 提示时，请重新联网以验证许可证。你保存的工作区会保留在你的 Mac 上。"
+          ],
+          "links": []
+        },
+        {
+          "title": "支持的使用方式",
+          "paragraphs": [
+            "Sideby 目前支持搭载 Apple 芯片并运行 macOS 14 或更高版本的 Mac。它需要产品页面中所述的 macOS 权限。窗口恢复取决于受支持且可用的窗口以及 App 自身的限制；它不会重新打开 App、文稿或浏览器标签页。购买前请先了解这些限制。需要搭载 Apple 芯片并运行 macOS 14 或更高版本的 Mac。此版本已在运行 macOS 27.2.1 的 M1 Pro 上测试，尚未在 Sonoma 14 上运行过。"
+          ],
+          "links": []
+        },
+        {
+          "title": "退款与你的权利",
+          "paragraphs": [
+            "购买后 7 天内可申请全额退款。退款完成后，与该笔购买相关的付费许可证随即终止。本条款不限制你依法享有的强制性消费者权利。"
+          ],
+          "links": [
+            [
+              "阅读退款政策",
+              "/sideby/zh-hans/refunds/"
+            ]
+          ]
+        },
+        {
+          "title": "早期版本与其他许可",
+          "paragraphs": [
+            "本购买条款适用于付费的 Sideby 产品。它不会撤销早期版本依据 MIT 许可证已授予的权利，也不会取代适用的第三方软件许可。"
+          ],
+          "links": []
+        },
+        {
+          "title": "疑问与变更",
+          "paragraphs": [
+            "如对购买、兼容性或本条款有疑问，请联系 support@sidebymac.app。条款变更时，我们会更新本页面并注明修订日期。结账时承诺的购买权利仍适用于该笔购买。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "refunds": {
+      "title": "退款政策",
+      "summary": "购买 Sideby 后 7 天内可申请全额退款。",
+      "sections": [
+        {
+          "title": "7 天全额退款",
+          "paragraphs": [
+            "如果 Sideby 不适合你，可以在购买后 7 天内申请全额退款。申请退款前，你无需先与我们一起排查问题。此政策适用于付费的 Sideby 许可证，不适用于通过其他服务进行的自愿捐赠。",
+            "免费试用期和退款期是分开计算的：试用期从首次启动时开始；退款期从你购买时开始。"
+          ],
+          "links": []
+        },
+        {
+          "title": "如何申请",
+          "paragraphs": [
+            "请使用购买时的电子邮件地址发送邮件至 support@sidebymac.app，或在邮件中注明该地址和订单编号。邮件主题请写“Sideby refund”。请勿提供银行卡号、银行账户信息或身份证件。"
+          ],
+          "links": [
+            [
+              "申请退款",
+              "mailto:support@sidebymac.app?subject=Sideby%20refund"
+            ]
+          ]
+        },
+        {
+          "title": "退款方式",
+          "paragraphs": [
+            "Dodo Payments 会将款项退回原付款方式。我们申请的是购买金额的全额退款，不会从中扣除我们的手续费。处理完成后，Dodo 会发送确认。退款何时显示在你的账单上，取决于你的银行或支付服务提供商。"
+          ],
+          "links": []
+        },
+        {
+          "title": "许可证会怎样",
+          "paragraphs": [
+            "退款成功后，相关的付费许可证将被停用。请停止使用已退款的许可证。退款无法远程删除已经下载的安装程序。"
+          ],
+          "links": []
+        },
+        {
+          "title": "其他情况",
+          "paragraphs": [
+            "如遇重复扣款、未收到交付内容，或涉及适用的消费者法律赋予的权利，即使已超过 7 天也请联系我们。本政策不限制法定的强制性权利。任何必要的例外情况将与 Dodo Payments 协调处理。"
+          ],
+          "links": []
+        },
+        {
+          "title": "没有需要取消的订阅",
+          "paragraphs": [
+            "Sideby 是一次性购买。没有需要取消的定期订阅，也没有试用后的自动扣费。未来的 Sideby 更新不会另收升级费用。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "summary": "Sideby 网站、App、支持服务和购买流程如何处理信息。",
+      "sections": [
+        {
+          "title": "联系方式",
+          "paragraphs": [
+            "A GROVE 开发 Sideby 并负责产品支持。如对隐私有疑问，或希望访问、更正或删除你向我们提供的信息，请联系 support@sidebymac.app。我们可能会要求你提供核实该请求确实来自你本人所需的信息。"
+          ],
+          "links": []
+        },
+        {
+          "title": "网站",
+          "paragraphs": [
+            "本静态网站没有广告追踪器、账户注册或付款表单。它使用 Cloudflare Web Analytics 统计访问量并衡量页面速度。它不设置 Cookie，也不识别个人访客；Cloudflare 会接收每次页面请求的技术信息，例如页面地址、来源网站、浏览器类型和所在国家或地区。网站由 GitHub Pages 托管，GitHub Pages 会出于安全目的记录访客的 IP 地址。点按外部链接会将你带到另一项服务，该服务有其自己的隐私做法。",
+            "当你选择首页语言时，你的浏览器会在这台设备上记住该选择。"
+          ],
+          "links": [
+            [
+              "GitHub 隐私声明",
+              "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            ],
+            [
+              "Cloudflare Web Analytics",
+              "https://www.cloudflare.com/web-analytics/"
+            ]
+          ]
+        },
+        {
+          "title": "你的工作区保留在你的 Mac 上",
+          "paragraphs": [
+            "Sideby 使用你授予的 macOS 权限来关联空间并恢复受支持的窗口。普通预览保存在内存中；你明确保存的布局图像和窗口信息存储在你的 Mac 上。Sideby 不会上传屏幕预览和键入的内容。",
+            "预览所需的“屏幕录制”权限是可选的。停用预览会停止使用预览，但不会删除之前保存的布局图像。你可以在 App 中移除已保存的布局，并在 macOS 的“系统设置”中管理权限。"
+          ],
+          "links": []
+        },
+        {
+          "title": "购买与许可证验证",
+          "paragraphs": [
+            "Dodo Payments 作为记录商户（Merchant of Record）处理结账。它处理的信息包括你的购买邮箱、账单信息、付款记录和许可证权益。我们使用所获得的订单信息来提供支持、查询购买记录和协调退款。我们不会接收或存储你完整的银行卡号。",
+            "当你在“Settings → License”中输入密钥时，Sideby 会向 Dodo 发送该密钥和一个随机生成的激活名称。为了验证或释放该激活，它会发送该密钥和 Dodo 分配的激活 ID。Sideby 将其许可证和试用记录保存在这台 Mac 的 macOS 钥匙串中。屏幕预览、窗口内容和键入的内容不包含在这些请求中。"
+          ],
+          "links": [
+            [
+              "Dodo Payments 隐私政策",
+              "https://dodopayments.com/legal/privacy-policy"
+            ]
+          ]
+        },
+        {
+          "title": "支持邮件",
+          "paragraphs": [
+            "如果你给我们发送电子邮件，我们会收到你的电子邮件地址、邮件内容以及你选择发送的任何附件。我们使用这些信息来回复并解决问题。除非特定且适当的支持流程需要，请避免发送包含敏感内容的桌面截图、密码、完整的许可证密钥或银行卡信息。我们的电子邮件服务提供商会处理这些邮件，以便传送和存储它们。"
+          ],
+          "links": []
+        },
+        {
+          "title": "保留与共享",
+          "paragraphs": [
+            "我们仅在处理你的请求、管理你的许可证、解决争议和履行法定记录保存义务所需的范围内保留支持和购买相关记录。当这些目的不再需要时，我们会删除记录或对其进行匿名化处理。本地工作区数据保留在你的 Mac 上，由你掌控。",
+            "我们不会出售你的个人信息。信息由提供网站和支持服务所需的托管、付款和电子邮件服务处理，并可能根据这些服务提供商的安排在你所在国家或地区以外进行处理。在法律要求时，我们也可能披露信息。Dodo 会根据其自身政策独立保留付款记录。"
+          ],
+          "links": []
+        },
+        {
+          "title": "你的请求与变更",
+          "paragraphs": [
+            "如需行使适用的隐私权利或询问保留期限，请给我们发送电子邮件。即使在你提出删除请求后，我们或 Dodo 仍可能出于法律目的需要保留某些交易记录。如有此类限制，我们会向你说明。我们的做法发生变化时，本页面会随之更新。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "support": {
+      "title": "支持",
+      "summary": "由 A GROVE 直接提供 Sideby、购买、许可证和退款方面的帮助。",
+      "sections": [
+        {
+          "title": "联系开发者",
+          "paragraphs": [
+            "如需 Sideby 方面的帮助，请发送电子邮件至 support@sidebymac.app。支持服务提供英语和韩语。Sideby 由韩国的 A GROVE 开发，由开发者本人回复。"
+          ],
+          "links": [
+            [
+              "发送邮件给 Sideby 支持",
+              "mailto:support@sidebymac.app?subject=Sideby%20support"
+            ]
+          ]
+        },
+        {
+          "title": "当前可用情况",
+          "paragraphs": [
+            "首次启动后 7 天内可试用全部功能。无需银行卡，不会自动扣费。"
+          ],
+          "links": []
+        },
+        {
+          "title": "App 问题",
+          "paragraphs": [
+            "请告诉我们你的 Sideby 版本、macOS 版本、Mac 机型、显示器配置以及导致问题的操作步骤。描述你预期的结果和实际发生的情况。如需分享截图，请先移除个人或机密信息。"
+          ],
+          "links": []
+        },
+        {
+          "id": "installation",
+          "title": "安装与激活",
+          "paragraphs": [
+            "需要搭载 Apple 芯片并运行 macOS 14 或更高版本的 Mac。此版本已在运行 macOS 27.2.1 的 M1 Pro 上测试，尚未在 Sonoma 14 上运行过。",
+            "打开 DMG，将 Sideby 拖到“应用程序”文件夹，然后打开它。购买后，将购买邮件中的密钥粘贴到“Settings → License”中，然后选择“Activate”。",
+            "出现提示时，请允许“辅助功能”和“Screen Switching”。“屏幕录制”可启用可选的预览功能。"
+          ],
+          "links": []
+        },
+        {
+          "id": "license",
+          "title": "找回丢失的许可证密钥",
+          "paragraphs": [
+            "打开客户门户，输入你购买 Sideby 时使用的电子邮件地址。点按收件箱中的登录链接即可查看你的许可证密钥。",
+            "Dodo Payments 会通过电子邮件发送你的许可证密钥。请在收件箱和垃圾邮件文件夹中查找购买确认邮件。如果找不到，请使用购买时的电子邮件地址联系我们，并尽可能附上订单编号。请勿发送完整的许可证密钥或银行卡号。"
+          ],
+          "links": [
+            [
+              "查找我的许可证密钥",
+              "https://customer.dodopayments.com/login/bus_0NrrytEUcFLZy8EqYTXFC"
+            ],
+            [
+              "咨询丢失的密钥",
+              "mailto:support@sidebymac.app?subject=Sideby%20license"
+            ]
+          ]
+        },
+        {
+          "id": "move-mac",
+          "title": "更换 Mac",
+          "paragraphs": [
+            "在联网状态下，于旧 Mac 上打开“Settings → License”并停用这台 Mac。然后在新 Mac 上输入同一个密钥。如果无法使用旧 Mac，请附上订单编号发送电子邮件给支持团队。"
+          ],
+          "links": [
+            [
+              "咨询更换 Mac",
+              "mailto:support@sidebymac.app?subject=Sideby%20Mac%20transfer"
+            ]
+          ]
+        },
+        {
+          "title": "退款",
+          "paragraphs": [
+            "购买后 7 天内可通过电子邮件申请全额退款。你无需先完成故障排除。"
+          ],
+          "links": [
+            [
+              "退款政策",
+              "/sideby/zh-hans/refunds/"
+            ]
+          ]
+        },
+        {
+          "title": "产品与付款的责任分工",
+          "paragraphs": [
+            "A GROVE 负责 App、兼容性和许可证使用方面的问题。Dodo Payments 作为记录商户（Merchant of Record）负责结账和付款处理。如果问题需要 Dodo 协助，我们会引导你前往相应的付款支持渠道。"
+          ],
+          "links": []
+        }
+      ]
+    }
+  }
+}

@@ -8,6 +8,10 @@ The public product site is separate from the owner's portfolio:
 - Traditional Chinese: <https://sidebymac.app/zh-hant/>
 - Latin American Spanish: <https://sidebymac.app/es-419/>
 - Brazilian Portuguese: <https://sidebymac.app/pt-br/>
+- Simplified Chinese: <https://sidebymac.app/zh-hans/>
+- German: <https://sidebymac.app/de/>
+- French: <https://sidebymac.app/fr/>
+- Italian: <https://sidebymac.app/it/>
 - Sitemap: <https://sidebymac.app/sitemap.xml>
 
 This repository deploys the Sideby site at the root of its custom domain. The portfolio at
@@ -16,10 +20,15 @@ Do not change that repository or its Pages settings when publishing Sideby.
 
 ## Edit and preview
 
-Each app language has a matching JSON file in `site/content/` and `site/policies/`.
-The six languages share the HTML templates, styles and script. The upper-right
+Each site language has a matching JSON file in `site/content/` and `site/policies/`.
+The ten languages share the HTML templates, styles and script. The upper-right
 language menu links to the same page in each language. Korean pages use Korean
 demo media. All other pages use the English recordings and screenshots.
+
+German, French, Simplified Chinese and Italian have a site before the app has
+those languages, so their pages name the app's controls in English. Their
+policies carry a `translation_note` saying the English text governs; the build
+puts it at the top of each policy page with a link to the English page.
 
 ```sh
 python3 scripts/build_site.py
@@ -30,7 +39,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory .build/website/sideby
 ```
 
 Open `http://127.0.0.1:8765/` or `/ko/`. The local preview keeps the
-production canonical URLs. Review the six languages at narrow and wide widths,
+production canonical URLs. Review the ten languages at narrow and wide widths,
 keyboard navigation, and with reduced motion.
 
 The site is light only: a white page with light grey panels, black ink and blue

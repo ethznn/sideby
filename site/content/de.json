@@ -1,0 +1,266 @@
+{
+  "feedback_label": "Problem melden oder Idee vorschlagen",
+  "lang": "de",
+  "title": "Sideby — Mac-Arbeitsbereiche per Bildschirmvorschau wählen",
+  "description": "Wechsle auf allen Displays deines Mac gemeinsam von der Entwicklung zur Planung. Speichere verschiedene Fensteranordnungen auf demselben Schreibtisch, wähle Arbeitsbereiche in einer großen Galerie mit Vorschaubildern und bearbeite Space-Verbindungen direkt in der Menüleiste.",
+  "skip": "Zum Inhalt springen",
+  "nav_how": "So geht’s",
+  "nav_faq": "Fragen",
+  "language_label": "Sprache",
+  "hero_1": "Aufgabe wechseln.",
+  "hero_2": "Bildschirme ziehen mit.",
+  "requirements": "macOS 14+ · Apple Chip",
+  "how_title": "Behalte dein Setup, wie es ist.",
+  "how_intro": "Ordne deine Fenster an und speichere einmal. Ein Schreibtisch kann mehrere gespeicherte Anordnungen enthalten.",
+  "steps": [
+    [
+      "Zugriff erlauben.",
+      "Folge der Anleitung, um den Zugriff auf Bedienungshilfen und „Screen Switching“ zu erlauben. Wähle „Allow previews“, wenn du Miniaturen deiner Bildschirme sehen möchtest."
+    ],
+    [
+      "Aktuelles Setup speichern.",
+      "Halte ⌥⇧Space gedrückt und klicke auf die Taste in der Mitte. Speichere die aktuellen Bildschirme und die unterstützten Fensteranordnungen als neue Verbindung. Mit dem Stiftsymbol kannst du sie später umbenennen."
+    ],
+    [
+      "Sehen. Zurückkehren.",
+      "Klicke in der Galerie auf ein Bild, um verbundene Spaces gemeinsam zu wechseln. Danach wird die gespeicherte Fensteranordnung des Schreibtischs wiederhergestellt."
+    ]
+  ],
+  "matrix_alt": "Sideby-Galerie mit nummerierten Setup-Namen über zwei Spalten mit Display-Vorschauen",
+  "matrix_note": "Die aktuelle Galerie von Sideby mit fiktiven Verbindungen und simulierten Bildschirmen. Es wurde kein persönlicher Schreibtisch aufgenommen.",
+  "faq_title": "Gut zu wissen.",
+  "faqs": [
+    [
+      "Was merkt sich Sideby?",
+      "Verbundene Spaces und ausdrücklich gespeicherte Schreibtisch-Anordnungen: Position und Größe der Fenster sowie das aktive Fenster. Wenn Vorschauen erlaubt sind, wird auch ein kleines Bild dieses Moments auf diesem Mac aufbewahrt. Speicherst du denselben Schreibtisch erneut, entsteht ein separates Setup."
+    ],
+    [
+      "Öffnet es Apps erneut oder stellt es jedes Fenster wieder her?",
+      "Nach dem Wechsel der Spaces stellt Sideby gespeicherte Fenster wieder her, die auf den normalen Ziel-Schreibtischen noch verfügbar sind. Es öffnet keine Apps, Dokumente oder Tabs erneut und holt keine Fenster aus einem anderen Space. Bei Apps im Vollbild werden nur die Spaces gewechselt. Die Wiederherstellung von Anordnungen funktioniert bei ausgeschaltetem Stage Manager und hängt von den Größenbeschränkungen der Apps ab."
+    ],
+    [
+      "Was passiert, wenn ich einen Monitor trenne?",
+      "Seine Verbindungen bleiben erhalten. Mit „Show disconnected displays“ kannst du sie ansehen. Schließe den Monitor wieder an, um sie erneut zu nutzen."
+    ],
+    [
+      "Welche Macs werden unterstützt?",
+      "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt."
+    ],
+    [
+      "Welche Berechtigungen sind nötig?",
+      "Bedienungshilfen werden für konfigurierte globale Eingaben und die Wiederherstellung von Fensteranordnungen verwendet. Der Zugriff für „Screen Switching“ erlaubt Wechsel zwischen Schreibtischen; manche Wege benötigen zusätzlich die Automation für System Events. Bildschirmaufnahme ist optional und wird über „Allow previews“ angefragt."
+    ],
+    [
+      "Wo werden Bildschirmvorschauen gespeichert?",
+      "Normale Vorschauen bleiben im Arbeitsspeicher; ausdrücklich gespeicherte Setup-Bilder und Fensterinformationen bleiben auf deinem Mac. Das Deaktivieren der Vorschauen entfernt keine gespeicherten Setup-Bilder. Bilder und Tastatureingaben werden nicht hochgeladen."
+    ]
+  ],
+  "end_title": "Zurück zur Aufgabe. Mit allen Bildschirmen.",
+  "docs": "So geht’s",
+  "privacy": "Datenschutz",
+  "footer": "Aufgabe wechseln. Bildschirme ziehen mit.",
+  "nav_editor": "Verbindungen",
+  "editor_title": "Mehr Überblick. Leichter bearbeiten.",
+  "editor_text": "Klicke in der Menüleiste auf Sideby und öffne „Settings → Space connections“. Klappe die Space-Liste auf, um Bildschirme in Verbindungen zu ziehen. Drücke Esc oder klicke erneut auf das Symbol in der Menüleiste, um das Fenster zu schließen.",
+  "editor_note": "Änderungen werden sofort gespeichert. „Go together“ wechselt die Bildschirme; „Undo“ oder ⌘Z macht Änderungen rückgängig. Bei bestehenden Verbindungen ist die Space-Liste zunächst eingeklappt.",
+  "editor_alt": "Großer Verbindungseditor mit Display-Vorschauen und den Bedienelementen „Show Space list“ und „Go together“",
+  "editor_overview": "Was, wenn sich Schreibtische oder Displays ändern?",
+  "editor_overview_text": "Neue Schreibtische findest du in der oberen Liste und kannst sie dort verbinden. Verschwindet ein Schreibtisch, wähle in der betroffenen Zelle neu. Sideby ersetzt ihn nie durch einen anderen Schreibtisch an derselben Position. Getrennte Displays behalten ihre Verbindungen.",
+  "image_enlarge": "Bild in voller Größe ansehen",
+  "editor_image_note": "Aktuelle Produktoberfläche mit fiktiven Daten und simulierten Bildschirmvorschauen.",
+  "table_title": "Die aufgeklappte Space-Liste ansehen",
+  "table_alt": "Aufgeklappte Space-Vorschauen, nach Display gruppiert, über der bearbeitbaren Verbindungstabelle",
+  "table_note": "Ziehe innerhalb der Zeile desselben Displays, um zu verbinden. Das Bearbeiten oder Ziehen von Zellen wechselt nicht die echten Bildschirme.",
+  "video_download": "Video herunterladen",
+  "support_label": "☕ Lad mich auf einen Kaffee ein",
+  "availability_title": "Sideby für Mac",
+  "availability_text": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, lateinamerikanisches Spanisch und brasilianisches Portugiesisch.",
+  "nav_pricing": "Preis",
+  "pricing_intro": "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung.",
+  "price": "US$12.99",
+  "price_caption": "Einmalkauf · kein Abo",
+  "price_tax": "Der Preis enthält anfallende Steuern. Beim Bezahlen wird er eventuell in deiner Landeswährung angezeigt.",
+  "pricing_terms": "Lizenzbedingungen ansehen",
+  "contact_label": "Support kontaktieren",
+  "publisher": "Sideby wird von A GROVE, Südkorea, entwickelt und betreut.",
+  "legal_nav": "Richtlinien und Support",
+  "terms_label": "Nutzungsbedingungen",
+  "refunds_label": "Rückerstattung",
+  "support_page_label": "Support",
+  "donation_note": "Freiwillige Unterstützung ist kein Kauf einer Sideby-Lizenz.",
+  "pricing_facts": [
+    [
+      "7 Tage alle Funktionen testen",
+      "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung."
+    ],
+    [
+      "Eine Person, zwei Macs",
+      "Nutze dieselbe gekaufte Lizenz auf bis zu zwei Macs."
+    ],
+    [
+      "Download und Lizenz per E-Mail",
+      "Dodo Payments wickelt den Kauf ab und sendet dir deinen Lizenzschlüssel und den Zugang zum Installationsprogramm per E-Mail."
+    ],
+    [
+      "Alle künftigen Sideby-Updates inklusive",
+      "Jedes Sideby-Update, das wir veröffentlichen, auch große Upgrades, ist für eine Person auf bis zu zwei Macs ohne Aufpreis enthalten."
+    ],
+    [
+      "7 Tage volle Rückerstattung",
+      "Fordere innerhalb von sieben Tagen nach dem Kauf eine vollständige Rückerstattung an."
+    ]
+  ],
+  "purchase_faq_title": "Vor dem Kauf.",
+  "purchase_faqs": [
+    [
+      "Wird mir nach dem Test etwas berechnet?",
+      "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung."
+    ],
+    [
+      "Was erhalte ich nach dem Kauf?",
+      "Dodo Payments wickelt den Kauf ab und sendet dir deinen Lizenzschlüssel und den Zugang zum Installationsprogramm per E-Mail. Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Settings → License“ ein und wähle „Activate“."
+    ],
+    [
+      "Was, wenn ich meinen Mac ersetze oder meinen Schlüssel verliere?",
+      "Öffne auf deinem alten Mac „Settings → License“ und deaktiviere diesen Mac, während er online ist. Gib denselben Schlüssel auf deinem neuen Mac ein. Ist der alte Mac nicht mehr verfügbar, schreib dem Support eine E-Mail mit deiner Bestellnummer."
+    ],
+    [
+      "Muss ich für ein großes Upgrade erneut bezahlen?",
+      "Nein. Jedes künftige Sideby-Update, das wir veröffentlichen, auch große Upgrades, ist ohne Aufpreis enthalten. Deine Lizenz hat kein festgelegtes Ablaufdatum. Das garantiert keinen bestimmten Update-Zeitplan, keine unbegrenzte Weiterentwicklung und keine Kompatibilität mit jeder künftigen macOS-Version."
+    ],
+    [
+      "Wie fordere ich eine Rückerstattung an?",
+      "Schreib innerhalb von sieben Tagen nach dem Kauf an support@sidebymac.app und gib deine Kauf-E-Mail-Adresse und Bestellnummer an, um eine vollständige Rückerstattung anzufordern. Du musst vorher keine Fehlersuche durchführen. Der siebentägige Test beginnt beim ersten Start; die separate siebentägige Frist für Rückerstattungsanfragen beginnt mit dem Kauf."
+    ],
+    [
+      "Kann ich Sideby offline nutzen?",
+      "Zum Aktivieren deiner Lizenz brauchst du eine Internetverbindung. Nach einer erfolgreichen Prüfung kannst du kostenpflichtige Funktionen bis zu 30 Tage offline nutzen. Stell eine Verbindung her, um die Lizenz zu prüfen, wenn die App dich darum bittet. Deine gespeicherten Arbeitsbereiche bleiben auf deinem Mac."
+    ]
+  ],
+  "support_shortcuts_label": "Hilfe zu Installation & Lizenz",
+  "install_help": "Installieren und aktivieren",
+  "license_help": "Verlorenen Schlüssel finden",
+  "transfer_help": "Mac ersetzen",
+  "buy_button": "Sideby kaufen",
+  "demo_title": "Arbeitsbereich speichern. Wechseln. Zurückkommen.",
+  "lede_strong": "Speichere die Anordnung deiner Fenster als Arbeitsbereich: Position, Größe und welches Fenster oben liegt.",
+  "lede_rest": "Wähle einen Arbeitsbereich, und deine offenen Fenster kehren an ihren Platz zurück – über mehrere Displays oder auf einem großen Bildschirm.",
+  "hero_trial": "Testversion laden",
+  "hero_buy": "Einmal kaufen, US$12.99",
+  "hero_facts": [
+    "Kein Abo",
+    "7 Tage testen, ohne Karte"
+  ],
+  "header_cta": "Gratis testen",
+  "nav_demo": "Demo",
+  "nav_compare": "Vergleich",
+  "stage_label": "Interaktive Zeichnung: Sideby wechselt Arbeitsbereiche",
+  "stage": {
+    "setup_label": "Setup",
+    "multi": "Mehrere Displays",
+    "single": "Ein großes Display",
+    "workspaces_label": "Arbeitsbereiche",
+    "names": [
+      "Code",
+      "Design",
+      "Planung"
+    ],
+    "hint": "Galerie öffnen",
+    "wide": "34-Zoll-Ultrawide, ein Schreibtisch",
+    "save": "Aktuelles Setup speichern",
+    "windows": {
+      "term": "Terminal",
+      "chat": "Chat — Feedback",
+      "notes": "Notizen — Agenda",
+      "code": "Editor",
+      "docs": "Browser — Doku",
+      "canvas": "Canvas — Homepage",
+      "preview": "Browser — Vorschau",
+      "sheet": "Tabelle — Budget",
+      "cal": "Kalender",
+      "browser": "Browser",
+      "chat_short": "Chat",
+      "canvas_short": "Canvas"
+    },
+    "live_multi": "{name}: Alle Displays haben gemeinsam gewechselt.",
+    "live_single": "{name}: Die offenen Fenster wurden verschoben, in der Größe angepasst und neu geordnet."
+  },
+  "stage_caption": "Zeichnung mit Beispielfenstern.",
+  "stage_caption_strong": "Sideby bewegt die Fenster, die du schon geöffnet hast. Es startet keine Apps.",
+  "film_title": [
+    "Sidebys Galerie",
+    "in zehn Sekunden."
+  ],
+  "film_lede": "Geschnittene Demo. Die Galerie ist die echte Oberfläche von Sideby, die Bildschirme sind Beispiele.",
+  "film_play": "Abspielen",
+  "film_pause": "Pause",
+  "ways_title": [
+    "Beliebig viele Displays.",
+    "Auch nur eins."
+  ],
+  "ways": [
+    [
+      "Über mehrere Displays",
+      "Am Mac hat jedes Display eigene Schreibtische, und sie wechseln immer nur auf einem Bildschirm. Ein Arbeitsbereich merkt sich, welcher Schreibtisch auf jedem Display aktiv war – egal, wie viele du anschließt – und wechselt alle auf einmal."
+    ],
+    [
+      "Auf einem großen Display",
+      "Lege mehrere Arbeitsbereiche auf demselben Schreibtisch an: die Zeichenfläche breit fürs Design, dann Dokumente nebeneinander für die Planung. Deine Fenster werden direkt dort verschoben, in der Größe angepasst und neu geordnet."
+    ]
+  ],
+  "details_title": [
+    "Die Details,",
+    "auf die es ankommt."
+  ],
+  "details": [
+    [
+      "Ein Kurzbefehl",
+      "Halte ihn gedrückt, und auf dem Display unter dem Zeiger erscheinen große Bilder aller Arbeitsbereiche. Klicke auf eines, um zu wechseln."
+    ],
+    [
+      "Das oberste Fenster bleibt oben",
+      "Fenster kehren in derselben Reihenfolge von vorne nach hinten zurück, mit dem Cursor in dem Fenster, in dem du getippt hast."
+    ],
+    [
+      "Geschlossene Fenster werden übersprungen",
+      "Hast du ein Fenster geschlossen oder neu gestartet, stellt Sideby die übrigen wieder her und zeigt dir, was wiederhergestellt wurde."
+    ],
+    [
+      "Bleibt auf deinem Mac",
+      "Arbeitsbereiche und ihre Bilder werden auf diesem Mac gespeichert. Ein Bild entsteht, wenn du einen Schreibtisch speicherst oder aufrufst. Nichts zeichnet deinen Bildschirm dauerhaft auf."
+    ]
+  ],
+  "shortcut_note": "Standard-Kurzbefehl",
+  "compare_title": [
+    "macOS und Sideby",
+    "im Vergleich."
+  ],
+  "compare_head": [
+    "Funktion",
+    "Nur macOS",
+    "Mit Sideby"
+  ],
+  "compare_rows": [
+    [
+      "Alle Displays auf einmal wechseln",
+      "Ein Display nach dem anderen*",
+      "Ja"
+    ],
+    [
+      "Mehrere Fensteranordnungen auf einem Schreibtisch speichern",
+      "Nein",
+      "Ja"
+    ],
+    [
+      "Fenster wiederherstellen: Position, Größe und Reihenfolge",
+      "Nein",
+      "Ja, für offene Fenster"
+    ],
+    [
+      "Per Bild deiner Bildschirme auswählen",
+      "Mission Control, jeweils ein Display",
+      "Eine Galerie für alle Displays"
+    ]
+  ],
+  "compare_note": "* Standard in macOS: Jedes Display hat eigene Schreibtische."
+}

@@ -42,9 +42,9 @@ function setupLanguagePicker() {
     for (const tag of navigator.languages || [navigator.language]) {
       let locale;
       try { locale = new Intl.Locale(tag); } catch { continue; }
-      const code = locale.language;
-      if (code === 'zh' && locale.maximize().script !== 'Hant') continue;
-      preference = links.find(link => link.lang.split('-')[0] === code)?.lang;
+      // Chinese pages differ by script: zh-TW and zh-HK read zh-Hant, zh-CN and zh-SG read zh-Hans.
+      const code = locale.language === 'zh' ? `zh-${locale.maximize().script}` : locale.language;
+      preference = links.find(link => link.lang === code || link.lang.split('-')[0] === code)?.lang;
       if (preference) break;
     }
   }

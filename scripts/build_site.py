@@ -34,7 +34,7 @@ script_version = hashlib.sha256((ROOT / 'site/site.js').read_bytes()).hexdigest(
 style_version = hashlib.sha256((ROOT / 'site/style.css').read_bytes()).hexdigest()[:12]
 screenshots = ['gallery', 'editor', 'spaces']
 # Languages written without spaces join the two halves of a heading directly.
-unspaced = {'ja', 'zh-Hant'}
+unspaced = {'ja', 'zh-Hant', 'zh-Hans'}
 download_icon = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" '
                  'stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>')
 way_icons = [
@@ -56,14 +56,19 @@ def media(name, extension):
     shutil.copyfile(source, assets / source.name)
     return version
 
-# Tags match the app. Paths stay lowercase for shareable URLs.
+# Tags match the app's language tags; German, French, Simplified Chinese and Italian have a
+# site before the app. Paths stay lowercase for shareable URLs.
 languages = {
     'en': ('English', 'en_US'),
     'ko': ('한국어', 'ko_KR'),
     'ja': ('日本語', 'ja_JP'),
     'zh-Hant': ('繁體中文', 'zh_TW'),
+    'zh-Hans': ('简体中文', 'zh_CN'),
     'es-419': ('Español (Latinoamérica)', 'es_LA'),
     'pt-BR': ('Português (Brasil)', 'pt_BR'),
+    'de': ('Deutsch', 'de_DE'),
+    'fr': ('Français', 'fr_FR'),
+    'it': ('Italiano', 'it_IT'),
 }
 
 def locale_path(code):
@@ -169,6 +174,12 @@ for language in languages:
     target.mkdir(parents=True, exist_ok=True)
     (target / 'index.html').write_text(template.substitute(values))
 policy_template = Template((ROOT / 'site/policy.html').read_text())
+def translation_note(policies, slug):
+    # Some translated policies say up front that the English text governs.
+    if 'translation_note' not in policies:
+        return ''
+    return (f'<p class="policy-translation">{esc(policies["translation_note"])} '
+            f'<a href="{parsed.path}{slug}/" hreflang="en">{esc(policies["translation_link"])}</a></p>')
 project_prefix = '/sideby/'
 site_paths = [locale_path(code) for code in languages]
 for language in languages:
@@ -192,6 +203,7 @@ for language in languages:
                       icon_version=media('icon', 'png'), skip=esc(content['skip']), language_label=esc(content['language_label']),
                       nav_pricing=esc(content['nav_pricing']), legal_nav=esc(content['legal_nav']),
                       policy_links=links, summary=esc(policy['summary']), sections=''.join(sections),
+                      translation_note=translation_note(policies, slug),
                       notice=esc(policies['notice']), updated=esc(policies['updated']),
                       publisher=esc(content['publisher']), contact_label=esc(content['contact_label']))
         target = output / path

@@ -29,7 +29,9 @@ parser.add_argument('directory', nargs='?', type=Path, default=Path('.build/webs
 parser.add_argument('--base-url', default='https://sidebymac.app/')
 args = parser.parse_args(); root = args.directory.resolve()
 base = args.base_url.rstrip('/') + '/'; parsed_base = urlparse(base)
-languages = ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR']
+languages = ['en', 'ko', 'ja', 'zh-Hant', 'zh-Hans', 'es-419', 'pt-BR', 'de', 'fr', 'it']
+# Policies translated without a native legal review say the English text governs.
+english_prevails = {'zh-Hans', 'de', 'fr', 'it'}
 prefixes = {code: ('' if code == 'en' else code.lower() + '/') for code in languages}
 expected = {'404.html', '.nojekyll', 'sitemap.xml', 'robots.txt','assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
 expected.update(prefix + 'index.html' for prefix in prefixes.values())
@@ -130,6 +132,8 @@ for language, prefix in prefixes.items():
         'en': 'fictional connections and synthetic screens', 'ko': '가상 연결과 합성 화면',
         'ja': '架空の接続と合成画面', 'zh-Hant': '虛構的組合與合成畫面',
         'es-419': 'conexiones ficticias y pantallas simuladas', 'pt-BR': 'conexões fictícias e telas simuladas',
+        'zh-Hans': '虚构的组合与合成画面', 'de': 'fiktiven Verbindungen und simulierten Bildschirmen',
+        'fr': 'connexions fictives et écrans simulés', 'it': 'connessioni fittizie e schermate simulate',
     }[language]
     assert gallery_caption in text, 'Gallery caption must identify the sample content'
     style_version = hashlib.sha256((root / 'assets/style.css').read_bytes()).hexdigest()[:12]
@@ -177,6 +181,11 @@ for language, prefix in prefixes.items():
         check_language_links(page, language, slug + '/')
         assert page.find('meta', name='description')
         assert page.find('aside', **{'class': 'policy-notice'})
+        if language in english_prevails:
+            assert len(page.find('p', **{'class': 'policy-translation'})) == 1
+            assert page.find('a', href=parsed_base.path + slug + '/', hreflang='en'), 'Link the English text that governs'
+        else:
+            assert not page.find('p', **{'class': 'policy-translation'})
         assert page.find('a', href='mailto:support@sidebymac.app')
         assert not page.find('form')
         assert len(page.find('script')) == 2 and page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}') and page.find('script', src=analytics_script)
