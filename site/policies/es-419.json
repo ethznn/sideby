@@ -29,7 +29,7 @@
         {
           "title": "Siete días de prueba",
           "paragraphs": [
-            "Prueba todas las funciones por siete días desde que abras la app por primera vez. Sin tarjeta ni cargos automáticos. Al terminar, activa una licencia para seguir cambiando o guardando configuraciones."
+            "Prueba todas las funciones por siete días desde que abras la app por primera vez. Sin tarjeta ni cargos automáticos. Al terminar, activa una licencia para seguir cambiando o guardando disposiciones."
           ],
           "links": []
         },
@@ -44,7 +44,7 @@
         {
           "title": "Entrega y activación",
           "paragraphs": [
-            "Dodo Payments procesa el pago y te envía la clave y el acceso al instalador. Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Pega la clave del correo en Ajustes → Licencia y selecciona Activar.",
+            "Dodo Payments procesa el pago y te envía la clave y el acceso al instalador. Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Pega la clave del correo en Configuración → Licencia y selecciona Activar.",
             "Necesitas internet para activar la licencia. Después de verificarla, puedes usar las funciones de pago sin conexión hasta 30 días. Vuelve a conectarte cuando la app te pida verificarla. Los espacios guardados permanecen en tu Mac."
           ],
           "links": []
@@ -169,8 +169,8 @@
         {
           "title": "Tus espacios permanecen en tu Mac",
           "paragraphs": [
-            "Sideby usa los permisos de macOS que le concedes para conectar Spaces y restaurar ventanas compatibles. Las vistas previas normales se mantienen en memoria. Las imágenes de configuraciones guardadas y sus datos de ventanas permanecen en tu Mac. Sideby no sube vistas previas ni texto ingresado.",
-            "La grabación de pantalla para vistas previas es opcional. Desactivarlas detiene su uso sin borrar imágenes de configuraciones guardadas. Puedes eliminar configuraciones desde la app y administrar los permisos en la configuración del sistema de macOS."
+            "Sideby usa los permisos de macOS que le concedes para conectar Spaces y restaurar ventanas compatibles. Las vistas previas normales se mantienen en memoria. Las imágenes de disposiciones guardadas y sus datos de ventanas permanecen en tu Mac. Sideby no sube vistas previas ni texto ingresado.",
+            "La grabación de pantalla para vistas previas es opcional. Desactivarlas detiene su uso sin borrar imágenes de disposiciones guardadas. Puedes eliminar disposiciones desde la app y administrar los permisos en Configuración del Sistema de macOS."
           ],
           "links": []
         },
@@ -178,7 +178,7 @@
           "title": "Compras y verificación de licencia",
           "paragraphs": [
             "Dodo Payments procesa el pago como vendedor registrado. Maneja datos como correo de compra, facturación, registros de pago y derechos de licencia. Usamos la información del pedido disponible para brindar soporte, consultar compras y coordinar reembolsos. No recibimos ni guardamos el número completo de tu tarjeta.",
-            "Al ingresar una clave en Ajustes → Licencia, Sideby envía a Dodo la clave y un nombre de activación generado al azar. Para verificar o liberar la activación envía la clave y el identificador asignado por Dodo. Los registros de licencia y prueba se guardan en el Llavero de macOS de esta Mac. Estas solicitudes no incluyen vistas previas, contenido de ventanas ni texto ingresado."
+            "Al ingresar una clave en Configuración → Licencia, Sideby envía a Dodo la clave y un nombre de activación generado al azar. Para verificar o liberar la activación envía la clave y el identificador asignado por Dodo. Los registros de licencia y prueba se guardan en el Llavero de macOS de esta Mac. Estas solicitudes no incluyen vistas previas, contenido de ventanas ni texto ingresado."
           ],
           "links": [
             [
@@ -246,7 +246,7 @@
           "title": "Instalar y activar",
           "paragraphs": [
             "Requiere una Mac con chip de Apple y macOS 14 o posterior. Esta versión se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14.",
-            "Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Tras comprar, pega la clave del correo en Ajustes → Licencia y selecciona Activar.",
+            "Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Tras comprar, pega la clave del correo en Configuración → Licencia y selecciona Activar.",
             "Cuando se te pida, permite Accesibilidad y el cambio de pantallas. La grabación de pantalla habilita las vistas previas opcionales."
           ],
           "links": []
@@ -273,7 +273,7 @@
           "id": "move-mac",
           "title": "Cambiar de Mac",
           "paragraphs": [
-            "Conecta tu Mac anterior a internet y desactívala en Ajustes → Licencia. Ingresa la misma clave en la nueva Mac. Si no tienes acceso a la anterior, escribe a soporte con la referencia del pedido."
+            "Conecta tu Mac anterior a internet y desactívala en Configuración → Licencia. Ingresa la misma clave en la nueva Mac. Si no tienes acceso a la anterior, escribe a soporte con la referencia del pedido."
           ],
           "links": [
             [

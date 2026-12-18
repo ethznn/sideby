@@ -25,10 +25,11 @@ The ten languages share the HTML templates, styles and script. The upper-right
 language menu links to the same page in each language. Korean pages use Korean
 demo media. All other pages use the English recordings and screenshots.
 
-German, French, Simplified Chinese and Italian have a site before the app has
-those languages, so their pages name the app's controls in English. Their
-policies carry a `translation_note` saying the English text governs; the build
-puts it at the top of each policy page with a link to the English page.
+Pages quote the app's controls with the exact strings the app shows in that
+language and name macOS features the way macOS does in that language. German,
+French, Simplified Chinese and Italian policies carry a `translation_note`
+saying the English text governs; the build puts it at the top of each policy
+page with a link to the English page.
 
 ```sh
 python3 scripts/build_site.py

@@ -2,7 +2,7 @@
   "feedback_label": "Signaler un problème ou proposer une idée",
   "lang": "fr",
   "title": "Sideby — Choisissez votre espace de travail Mac d’après ses écrans",
-  "description": "Passez du développement à la planification sur tous les écrans de votre Mac en même temps. Enregistrez plusieurs dispositions de fenêtres sur un même bureau, choisissez vos espaces de travail dans une grande galerie visuelle et modifiez les connexions entre Spaces directement depuis la barre des menus.",
+  "description": "Passez du développement à la planification sur tous les écrans de votre Mac en même temps. Enregistrez plusieurs dispositions de fenêtres sur un même bureau, choisissez vos espaces de travail dans une grande galerie visuelle et modifiez les liaisons de Spaces directement depuis la barre des menus.",
   "skip": "Aller au contenu",
   "nav_how": "Utilisation",
   "nav_faq": "Questions",
@@ -14,25 +14,25 @@
   "how_intro": "Disposez vos fenêtres, puis enregistrez une fois. Un même bureau peut contenir plusieurs dispositions enregistrées.",
   "steps": [
     [
-      "Autorisez l’accès.",
-      "Suivez le guide pour accorder l’accès Accessibilité et « Screen Switching ». Choisissez « Allow previews » si vous voulez des vignettes des écrans."
+      "Autoriser l’accès.",
+      "Suivez le guide pour accorder l’accès Accessibilité et « Changement de Space ». Choisissez « Autoriser les aperçus » si vous voulez des vignettes des écrans."
     ],
     [
-      "Enregistrez la configuration actuelle.",
-      "Maintenez ⌥⇧Space et cliquez sur le bouton central. Les écrans actuels et la disposition des fenêtres prises en charge sont enregistrés comme une nouvelle connexion. Renommez-la plus tard avec le bouton crayon."
+      "Enregistrer la configuration actuelle.",
+      "Maintenez ⌥⇧Space et cliquez sur le bouton central. Les écrans actuels et la disposition des fenêtres prises en charge sont enregistrés comme une nouvelle liaison. Renommez-la plus tard avec le bouton crayon."
     ],
     [
       "Voyez-la. Retrouvez-la.",
-      "Cliquez sur une image de la galerie pour changer ensemble les Spaces connectés, puis restaurer la disposition des fenêtres enregistrée pour le bureau."
+      "Cliquez sur une image de la galerie pour changer ensemble les Spaces liés, puis restaurer la disposition des fenêtres enregistrée pour le bureau."
     ]
   ],
   "matrix_alt": "Galerie Sideby avec des noms de configurations numérotés au-dessus de deux colonnes d’aperçus d’écrans",
-  "matrix_note": "La galerie actuelle de Sideby, avec connexions fictives et écrans simulés. Aucun bureau personnel n’a été capturé.",
+  "matrix_note": "La galerie actuelle de Sideby, avec liaisons fictives et écrans simulés. Aucun bureau personnel n’a été capturé.",
   "faq_title": "Quelques points à savoir.",
   "faqs": [
     [
       "Que mémorise Sideby ?",
-      "Les Spaces connectés et les dispositions de bureau enregistrées explicitement : position et taille des fenêtres, et fenêtre active. Si les aperçus sont autorisés, une petite image de ce moment est aussi conservée sur ce Mac. Enregistrer à nouveau le même bureau crée une configuration distincte."
+      "Les Spaces liés et les dispositions de bureau enregistrées explicitement : position et taille des fenêtres, et fenêtre active. Si les aperçus sont autorisés, une petite image de ce moment est aussi conservée sur ce Mac. Enregistrer à nouveau le même bureau crée une configuration distincte."
     ],
     [
       "Sideby rouvre-t-il les apps ou restaure-t-il toutes les fenêtres ?",
@@ -40,7 +40,7 @@
     ],
     [
       "Et si je débranche un moniteur ?",
-      "Ses connexions sont conservées. Utilisez « Show disconnected displays » pour les consulter, puis rebranchez le moniteur pour les utiliser à nouveau."
+      "Ses liaisons sont conservées. Utilisez « Afficher les écrans déconnectés » pour les consulter, puis rebranchez le moniteur pour les utiliser à nouveau."
     ],
     [
       "Quels Mac sont pris en charge ?",
@@ -48,7 +48,7 @@
     ],
     [
       "Quelles autorisations sont nécessaires ?",
-      "L’Accessibilité permet la saisie globale configurée et la restauration des dispositions de fenêtres. L’accès « Screen Switching » permet les transitions entre bureaux ; certains chemins nécessitent aussi l’Automatisation de System Events. L’Enregistrement de l’écran est facultatif et demandé via « Allow previews »."
+      "L’Accessibilité permet la saisie globale configurée et la restauration des dispositions de fenêtres. L’accès « Changement de Space » permet les transitions entre bureaux ; certains chemins nécessitent aussi l’Automatisation d’Évènements système. L’Enregistrement de l’écran est facultatif et demandé via « Autoriser les aperçus »."
     ],
     [
       "Où sont stockés les aperçus d’écran ?",
@@ -59,22 +59,22 @@
   "docs": "Utilisation",
   "privacy": "Politique de confidentialité",
   "footer": "Changez de tâche. Vos écrans suivent.",
-  "nav_editor": "Connexions",
+  "nav_editor": "Liaisons",
   "editor_title": "Plus de place pour voir. Moins d’effort pour modifier.",
-  "editor_text": "Cliquez sur Sideby dans la barre des menus pour ouvrir « Settings → Space connections ». Développez la liste des Spaces pour faire glisser des écrans dans des connexions. Appuyez sur Échap ou cliquez de nouveau sur l’icône de la barre des menus pour fermer la fenêtre.",
-  "editor_note": "Les modifications sont mémorisées immédiatement. « Go together » change les écrans ; « Undo » ou ⌘Z annule les modifications. Pour les connexions existantes, la liste des Spaces est d’abord repliée.",
-  "editor_alt": "Grand éditeur de connexions avec aperçus des écrans et commandes « Show Space list » et « Go together »",
+  "editor_text": "Cliquez sur Sideby dans la barre des menus pour ouvrir « Réglages → Liaisons de Spaces ». Développez la liste des Spaces pour faire glisser des écrans dans des liaisons. Appuyez sur Esc ou cliquez de nouveau sur l’icône de la barre des menus pour fermer la fenêtre.",
+  "editor_note": "Les modifications sont mémorisées immédiatement. « Y aller » change les écrans ; « Annuler » ou ⌘Z annule les modifications. Pour les liaisons existantes, la liste des Spaces est d’abord repliée.",
+  "editor_alt": "Grand éditeur de liaisons avec aperçus des écrans et commandes « Afficher la liste des Spaces » et « Y aller »",
   "editor_overview": "Et si les bureaux ou les écrans changent ?",
-  "editor_overview_text": "Repérez les nouveaux bureaux dans la liste du haut et connectez-les. Si un bureau disparaît, faites un nouveau choix dans la cellule concernée. Sideby ne le remplace jamais par un autre bureau situé à la même position. Les écrans déconnectés conservent leurs connexions.",
+  "editor_overview_text": "Repérez les nouveaux bureaux dans la liste du haut et liez-les. Si un bureau disparaît, faites un nouveau choix dans la cellule concernée. Sideby ne le remplace jamais par un autre bureau situé à la même position. Les écrans déconnectés conservent leurs liaisons.",
   "image_enlarge": "Voir l’image en taille réelle",
   "editor_image_note": "Interface actuelle du produit, avec données fictives et aperçus d’écrans simulés.",
   "table_title": "Voir la liste des Spaces développée",
-  "table_alt": "Aperçus des Spaces développés, groupés par écran, au-dessus du tableau de connexions modifiable",
-  "table_note": "Faites glisser dans la ligne d’un même écran pour connecter. Modifier ou faire glisser des cellules ne change pas les écrans réels.",
+  "table_alt": "Aperçus des Spaces développés, groupés par écran, au-dessus du tableau des liaisons modifiable",
+  "table_note": "Faites glisser dans la ligne d’un même écran pour lier. Modifier ou faire glisser des cellules ne change pas les écrans réels.",
   "video_download": "Télécharger la vidéo",
   "support_label": "☕ Offrez-moi un café",
   "availability_title": "Sideby pour Mac",
-  "availability_text": "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14. Langues de l’app : anglais, coréen, japonais, chinois traditionnel, espagnol d’Amérique latine et portugais du Brésil.",
+  "availability_text": "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14. Langues de l’app : anglais, coréen, japonais, chinois traditionnel, chinois simplifié, espagnol d’Amérique latine, portugais du Brésil, allemand, français et italien.",
   "nav_pricing": "Tarifs",
   "pricing_intro": "Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement. Sans carte ni prélèvement automatique.",
   "price": "US$12.99",
@@ -118,11 +118,11 @@
     ],
     [
       "Que vais-je recevoir après l’achat ?",
-      "Dodo Payments gère le paiement et vous envoie par e-mail votre clé de licence et l’accès au programme d’installation. Ouvrez le DMG, faites glisser Sideby dans le dossier Applications, puis ouvrez-le. Après l’achat, collez la clé reçue dans l’e-mail d’achat dans « Settings → License » et choisissez « Activate »."
+      "Dodo Payments gère le paiement et vous envoie par e-mail votre clé de licence et l’accès au programme d’installation. Ouvrez le DMG, faites glisser Sideby dans le dossier Applications, puis ouvrez-le. Après l’achat, collez la clé reçue dans l’e-mail d’achat dans « Réglages → Licence » et choisissez « Activer »."
     ],
     [
       "Et si je change de Mac ou perds ma clé ?",
-      "Sur votre ancien Mac, ouvrez « Settings → License » et désactivez ce Mac en étant connecté à Internet. Saisissez la même clé sur votre nouveau Mac. Si l’ancien Mac n’est plus disponible, écrivez à l’assistance en indiquant votre référence de commande."
+      "Sur votre ancien Mac, ouvrez « Réglages → Licence » et désactivez ce Mac en étant connecté à Internet. Saisissez la même clé sur votre nouveau Mac. Si l’ancien Mac n’est plus disponible, écrivez à l’assistance en indiquant votre référence de commande."
     ],
     [
       "Devrai-je payer à nouveau pour une mise à niveau majeure ?",
@@ -167,7 +167,7 @@
     ],
     "hint": "Ouvrir la galerie",
     "wide": "Écran ultra-large 34 pouces, un seul bureau",
-    "save": "Enregistrer la configuration",
+    "save": "Enregistrer la configuration actuelle",
     "windows": {
       "term": "Terminal",
       "chat": "Chat — Retours",

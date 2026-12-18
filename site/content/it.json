@@ -2,7 +2,7 @@
   "feedback_label": "Segnala un problema o proponi un’idea",
   "lang": "it",
   "title": "Sideby — Scegli l’area di lavoro del tuo Mac dai suoi schermi",
-  "description": "Passa dallo sviluppo alla pianificazione su tutti i monitor del Mac insieme. Salva disposizioni di finestre diverse sulla stessa scrivania, scegli le aree di lavoro in una grande galleria visiva e modifica le connessioni tra Spaces direttamente dalla barra dei menu.",
+  "description": "Passa dallo sviluppo alla pianificazione su tutti gli schermi del Mac insieme. Salva layout delle finestre diversi sulla stessa scrivania, scegli le aree di lavoro in una grande galleria visiva e modifica i collegamenti tra spazi direttamente dalla barra dei menu.",
   "skip": "Vai al contenuto",
   "nav_how": "Come si usa",
   "nav_faq": "Domande",
@@ -11,36 +11,36 @@
   "hero_2": "Gli schermi ti seguono.",
   "requirements": "macOS 14+ · chip Apple",
   "how_title": "Tieni la configurazione che hai già.",
-  "how_intro": "Disponi le finestre e salva una volta. Una scrivania può contenere più disposizioni salvate.",
+  "how_intro": "Disponi le finestre e salva una volta. Una scrivania può contenere più layout salvati.",
   "steps": [
     [
-      "Concedi l’accesso.",
-      "Segui la guida per Accessibilità e per l’accesso “Screen Switching”. Scegli “Allow previews” se vuoi le miniature degli schermi."
+      "Consenti l’accesso.",
+      "Segui la guida per Accessibilità e per l’accesso “Cambio schermata”. Scegli “Consenti anteprime” se vuoi le miniature degli schermi."
     ],
     [
-      "Salva la configurazione attuale.",
-      "Tieni premuto ⌥⇧Space e fai clic sul pulsante centrale. Salva gli schermi attuali e le disposizioni delle finestre supportate come nuova connessione. Puoi rinominarla in seguito con il pulsante a forma di matita."
+      "Salva configurazione attuale.",
+      "Tieni premuto ⌥⇧Space e fai clic sul pulsante centrale. Salva gli schermi attuali e i layout delle finestre supportate come nuovo collegamento. Puoi rinominarlo in seguito con il pulsante a forma di matita."
     ],
     [
       "Guardala. Ritrovala.",
-      "Fai clic su un’immagine nella galleria per cambiare insieme gli Spaces collegati e ripristinare la disposizione delle finestre salvata sulla scrivania."
+      "Fai clic su un’immagine nella galleria per cambiare insieme gli spazi collegati e ripristinare il layout delle finestre salvato sulla scrivania."
     ]
   ],
-  "matrix_alt": "Galleria di Sideby con i nomi numerati delle configurazioni sopra due colonne di anteprime dei monitor",
-  "matrix_note": "La galleria attuale di Sideby con connessioni fittizie e schermate simulate. Non è stata acquisita nessuna scrivania personale.",
+  "matrix_alt": "Galleria di Sideby con i nomi numerati delle configurazioni sopra due colonne di anteprime degli schermi",
+  "matrix_note": "La galleria attuale di Sideby con collegamenti fittizi e schermate simulate. Non è stata acquisita nessuna scrivania personale.",
   "faq_title": "Alcune cose da sapere.",
   "faqs": [
     [
       "Cosa ricorda Sideby?",
-      "Gli Spaces collegati e le disposizioni della scrivania salvate esplicitamente: posizione e dimensioni delle finestre e la finestra attiva. Se consenti le anteprime, su questo Mac viene conservata anche una piccola immagine di quel momento. Salvare di nuovo la stessa scrivania crea una configurazione separata."
+      "Gli spazi collegati e i layout della scrivania salvati esplicitamente: posizione e dimensioni delle finestre e la finestra attiva. Se consenti le anteprime, su questo Mac viene conservata anche una piccola immagine di quel momento. Salvare di nuovo la stessa scrivania crea una configurazione separata."
     ],
     [
       "Riapre le app o ripristina tutte le finestre?",
-      "Dopo il cambio di Spaces, ripristina le finestre salvate ancora disponibili sulle scrivanie ordinarie di destinazione. Non riapre app, documenti o schede, né sposta finestre da un altro Space. Per le app a tutto schermo cambia solo lo Space. Il ripristino della disposizione funziona con Stage Manager disattivato ed è soggetto ai limiti di dimensione delle app."
+      "Dopo il cambio di spazi, ripristina le finestre salvate ancora disponibili sulle scrivanie ordinarie di destinazione. Non riapre app, documenti o schede, né sposta finestre da un altro spazio. Per le app a tutto schermo cambia solo lo spazio. Il ripristino del layout funziona con Stage Manager disattivato ed è soggetto ai limiti di dimensione delle app."
     ],
     [
       "E se scollego un monitor?",
-      "Le sue connessioni vengono conservate. Usa “Show disconnected displays” per rivederle, poi ricollega il monitor per usarle di nuovo."
+      "I suoi collegamenti vengono conservati. Usa “Mostra gli schermi scollegati” per rivederli, poi ricollega il monitor per usarli di nuovo."
     ],
     [
       "Quali Mac sono supportati?",
@@ -48,7 +48,7 @@
     ],
     [
       "Quali permessi servono?",
-      "Accessibilità serve per l’input globale configurato e per il ripristino della disposizione delle finestre. L’accesso “Screen Switching” consente le transizioni tra scrivanie; alcuni percorsi richiedono anche l’Automazione di System Events. Registrazione schermo è facoltativa e viene richiesta tramite “Allow previews”."
+      "Accessibilità serve per l’input globale configurato e per il ripristino del layout delle finestre. L’accesso “Cambio schermata” consente le transizioni tra scrivanie; alcuni percorsi richiedono anche l’Automazione per Eventi di sistema. Registrazione schermo è facoltativa e viene richiesta tramite “Consenti anteprime”."
     ],
     [
       "Dove vengono salvate le anteprime degli schermi?",
@@ -59,22 +59,22 @@
   "docs": "Come funziona",
   "privacy": "Informativa sulla privacy",
   "footer": "Cambia attività. Gli schermi ti seguono.",
-  "nav_editor": "Connessioni",
+  "nav_editor": "Collegamenti",
   "editor_title": "Più spazio per vedere. Meno fatica per modificare.",
-  "editor_text": "Fai clic su Sideby nella barra dei menu per aprire “Settings → Space connections”. Espandi l’elenco degli Spaces per trascinare gli schermi nelle connessioni. Premi Esc o fai di nuovo clic sull’icona nella barra dei menu per chiudere le impostazioni.",
-  "editor_note": "Le modifiche vengono memorizzate subito. “Go together” cambia gli schermi; “Undo” o ⌘Z annullano le modifiche. Per le connessioni esistenti l’elenco degli Spaces parte chiuso.",
-  "editor_alt": "Grande editor delle connessioni con anteprime dei monitor e i controlli “Show Space list” e “Go together”",
-  "editor_overview": "E se cambiano scrivanie o monitor?",
-  "editor_overview_text": "Trova le nuove scrivanie nell’elenco in alto e collegale. Se una scrivania scompare, scegli di nuovo nella cella interessata. Sideby non la sostituisce mai con un’altra scrivania nella stessa posizione. I monitor scollegati conservano le loro connessioni.",
+  "editor_text": "Fai clic su Sideby nella barra dei menu per aprire “Impostazioni → Collegamenti spazi”. Espandi l’elenco degli spazi per trascinare gli schermi nei collegamenti. Premi Esc o fai di nuovo clic sull’icona nella barra dei menu per chiudere le impostazioni.",
+  "editor_note": "Le modifiche vengono memorizzate subito. “Vai insieme” cambia gli schermi; “Annulla” o ⌘Z annullano le modifiche. Per i collegamenti esistenti l’elenco degli spazi parte chiuso.",
+  "editor_alt": "Grande editor dei collegamenti con anteprime degli schermi e i controlli “Mostra elenco spazi” e “Vai insieme”",
+  "editor_overview": "E se cambiano scrivanie o schermi?",
+  "editor_overview_text": "Trova le nuove scrivanie nell’elenco in alto e collegale. Se una scrivania scompare, scegli di nuovo nella cella interessata. Sideby non la sostituisce mai con un’altra scrivania nella stessa posizione. Gli schermi scollegati conservano i loro collegamenti.",
   "image_enlarge": "Mostra l’immagine a dimensione intera",
   "editor_image_note": "Interfaccia attuale del prodotto con dati fittizi e anteprime simulate degli schermi.",
-  "table_title": "Guarda l’elenco degli Spaces espanso",
-  "table_alt": "Anteprime degli Spaces espanse, raggruppate per monitor, sopra la tabella modificabile delle connessioni",
-  "table_note": "Trascina all’interno della riga dello stesso monitor per collegare. Modificare o trascinare le celle non cambia gli schermi reali.",
+  "table_title": "Guarda l’elenco degli spazi espanso",
+  "table_alt": "Anteprime degli spazi espanse, raggruppate per schermo, sopra la tabella modificabile dei collegamenti",
+  "table_note": "Trascina all’interno della riga dello stesso schermo per collegare. Modificare o trascinare le celle non cambia gli schermi reali.",
   "video_download": "Scarica il video",
   "support_label": "☕ Offrimi un caffè",
   "availability_title": "Sideby per Mac",
-  "availability_text": "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14. Lingue dell’app: inglese, coreano, giapponese, cinese tradizionale, spagnolo latinoamericano e portoghese brasiliano.",
+  "availability_text": "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14. Lingue dell’app: inglese, coreano, giapponese, cinese tradizionale, cinese semplificato, spagnolo latinoamericano, portoghese brasiliano, tedesco, francese e italiano.",
   "nav_pricing": "Prezzo",
   "pricing_intro": "Prova tutte le funzioni per sette giorni dal primo avvio. Nessuna carta, nessun addebito automatico.",
   "price": "US$12.99",
@@ -118,11 +118,11 @@
     ],
     [
       "Cosa ricevo dopo l’acquisto?",
-      "Dodo Payments gestisce il pagamento e ti invia via email la chiave di licenza e l’accesso al programma di installazione. Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Settings → License” e scegli “Activate”."
+      "Dodo Payments gestisce il pagamento e ti invia via email la chiave di licenza e l’accesso al programma di installazione. Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Impostazioni → Licenza” e scegli “Attiva”."
     ],
     [
       "E se cambio Mac o perdo la chiave?",
-      "Sul vecchio Mac, apri “Settings → License” e disattiva quel Mac mentre sei online. Inserisci la stessa chiave sul nuovo Mac. Se il vecchio Mac non è disponibile, scrivi all’assistenza indicando il riferimento dell’ordine."
+      "Sul vecchio Mac, apri “Impostazioni → Licenza” e disattiva quel Mac mentre sei online. Inserisci la stessa chiave sul nuovo Mac. Se il vecchio Mac non è disponibile, scrivi all’assistenza indicando il riferimento dell’ordine."
     ],
     [
       "Dovrò pagare di nuovo per una nuova versione principale?",
@@ -144,7 +144,7 @@
   "buy_button": "Acquista Sideby",
   "demo_title": "Salva un’area di lavoro. Passa ad altro. Ritrovala.",
   "lede_strong": "Salva la disposizione delle finestre come area di lavoro: posizione, dimensioni e quale sta in primo piano.",
-  "lede_rest": "Scegli un’area di lavoro e le finestre aperte tornano al loro posto, su più monitor o su un unico grande schermo.",
+  "lede_rest": "Scegli un’area di lavoro e le finestre aperte tornano al loro posto, su più schermi o su un unico grande schermo.",
   "hero_trial": "Scarica la prova gratuita",
   "hero_buy": "Acquisto unico, US$12.99",
   "hero_facts": [
@@ -157,8 +157,8 @@
   "stage_label": "Disegno interattivo di Sideby che cambia area di lavoro",
   "stage": {
     "setup_label": "Configurazione",
-    "multi": "Più monitor",
-    "single": "Un grande monitor",
+    "multi": "Più schermi",
+    "single": "Un grande schermo",
     "workspaces_label": "Aree di lavoro",
     "names": [
       "Codice",
@@ -167,7 +167,7 @@
     ],
     "hint": "Apri la galleria",
     "wide": "Ultrawide da 34 pollici, una scrivania",
-    "save": "Salva configurazione",
+    "save": "Salva configurazione attuale",
     "windows": {
       "term": "Terminale",
       "chat": "Chat — Feedback",
@@ -182,7 +182,7 @@
       "chat_short": "Chat",
       "canvas_short": "Canvas"
     },
-    "live_multi": "{name}: tutti i monitor sono cambiati insieme.",
+    "live_multi": "{name}: tutti gli schermi sono cambiati insieme.",
     "live_single": "{name}: le finestre aperte sono state spostate, ridimensionate e riordinate."
   },
   "stage_caption": "Disegno con finestre di esempio.",
@@ -195,16 +195,16 @@
   "film_play": "Riproduci",
   "film_pause": "Pausa",
   "ways_title": [
-    "Qualsiasi numero di monitor.",
+    "Qualsiasi numero di schermi.",
     "Anche uno solo."
   ],
   "ways": [
     [
-      "Su più monitor",
-      "Sul Mac ogni monitor ha le sue scrivanie, che cambiano uno schermo alla volta. Un’area di lavoro ricorda su quale scrivania si trovava ogni monitor, a prescindere da quanti ne colleghi, e li cambia tutti insieme."
+      "Su più schermi",
+      "Sul Mac ogni schermo ha le sue scrivanie, che cambiano uno schermo alla volta. Un’area di lavoro ricorda su quale scrivania si trovava ogni schermo, a prescindere da quanti ne colleghi, e li cambia tutti insieme."
     ],
     [
-      "Su un unico grande monitor",
+      "Su un unico grande schermo",
       "Tieni più aree di lavoro sulla stessa scrivania: il canvas a tutta larghezza per il design, poi i documenti affiancati per la pianificazione. Le finestre si spostano, si ridimensionano e cambiano ordine lì dove sono."
     ]
   ],
@@ -215,7 +215,7 @@
   "details": [
     [
       "Una sola scorciatoia",
-      "Tienila premuta e sul monitor sotto il puntatore si aprono grandi immagini di ogni area di lavoro. Fai clic su una per passarci."
+      "Tienila premuta e sullo schermo sotto il puntatore si aprono grandi immagini di ogni area di lavoro. Fai clic su una per passarci."
     ],
     [
       "La finestra davanti resta davanti",
@@ -242,12 +242,12 @@
   ],
   "compare_rows": [
     [
-      "Cambiare tutti i monitor insieme",
-      "Un monitor alla volta*",
+      "Cambiare tutti gli schermi insieme",
+      "Uno schermo alla volta*",
       "Sì"
     ],
     [
-      "Salvare più disposizioni di finestre su una scrivania",
+      "Salvare più layout di finestre su una scrivania",
       "No",
       "Sì"
     ],
@@ -258,9 +258,9 @@
     ],
     [
       "Scegliere da un’immagine dei tuoi schermi",
-      "Mission Control, un monitor alla volta",
-      "Una galleria per tutti i monitor"
+      "Mission Control, uno schermo alla volta",
+      "Una galleria per tutti gli schermi"
     ]
   ],
-  "compare_note": "* Il comportamento predefinito di macOS: ogni monitor ha le sue scrivanie."
+  "compare_note": "* Il comportamento predefinito di macOS: ogni schermo ha le sue scrivanie."
 }

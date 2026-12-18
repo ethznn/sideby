@@ -2,7 +2,7 @@
   "feedback_label": "Problem melden oder Idee vorschlagen",
   "lang": "de",
   "title": "Sideby — Mac-Arbeitsbereiche per Bildschirmvorschau wählen",
-  "description": "Wechsle auf allen Displays deines Mac gemeinsam von der Entwicklung zur Planung. Speichere verschiedene Fensteranordnungen auf demselben Schreibtisch, wähle Arbeitsbereiche in einer großen Galerie mit Vorschaubildern und bearbeite Space-Verbindungen direkt in der Menüleiste.",
+  "description": "Wechsle auf allen Displays deines Mac gemeinsam von der Entwicklung zur Planung. Speichere verschiedene Fensterlayouts auf demselben Schreibtisch, wähle Arbeitsbereiche in einer großen Galerie mit Vorschaubildern und bearbeite Space-Verbindungen direkt in der Menüleiste.",
   "skip": "Zum Inhalt springen",
   "nav_how": "So geht’s",
   "nav_faq": "Fragen",
@@ -10,37 +10,37 @@
   "hero_1": "Aufgabe wechseln.",
   "hero_2": "Bildschirme ziehen mit.",
   "requirements": "macOS 14+ · Apple Chip",
-  "how_title": "Behalte dein Setup, wie es ist.",
-  "how_intro": "Ordne deine Fenster an und speichere einmal. Ein Schreibtisch kann mehrere gespeicherte Anordnungen enthalten.",
+  "how_title": "Behalte deine Konfiguration, wie sie ist.",
+  "how_intro": "Ordne deine Fenster an und speichere einmal. Ein Schreibtisch kann mehrere gespeicherte Layouts enthalten.",
   "steps": [
     [
       "Zugriff erlauben.",
-      "Folge der Anleitung, um den Zugriff auf Bedienungshilfen und „Screen Switching“ zu erlauben. Wähle „Allow previews“, wenn du Miniaturen deiner Bildschirme sehen möchtest."
+      "Folge der Anleitung, um den Zugriff auf Bedienungshilfen und „Bildschirmwechsel“ zu erlauben. Wähle „Vorschauen erlauben“, wenn du Miniaturen deiner Bildschirme sehen möchtest."
     ],
     [
-      "Aktuelles Setup speichern.",
-      "Halte ⌥⇧Space gedrückt und klicke auf die Taste in der Mitte. Speichere die aktuellen Bildschirme und die unterstützten Fensteranordnungen als neue Verbindung. Mit dem Stiftsymbol kannst du sie später umbenennen."
+      "Aktuelle Konfiguration sichern.",
+      "Halte ⌥⇧Space gedrückt und klicke auf die Taste in der Mitte. Speichere die aktuellen Bildschirme und die unterstützten Fensterlayouts als neue Verbindung. Mit dem Stiftsymbol kannst du sie später umbenennen."
     ],
     [
       "Sehen. Zurückkehren.",
-      "Klicke in der Galerie auf ein Bild, um verbundene Spaces gemeinsam zu wechseln. Danach wird die gespeicherte Fensteranordnung des Schreibtischs wiederhergestellt."
+      "Klicke in der Galerie auf ein Bild, um verbundene Spaces gemeinsam zu wechseln. Danach wird das gespeicherte Fensterlayout des Schreibtischs wiederhergestellt."
     ]
   ],
-  "matrix_alt": "Sideby-Galerie mit nummerierten Setup-Namen über zwei Spalten mit Display-Vorschauen",
+  "matrix_alt": "Sideby-Galerie mit nummerierten Konfigurationsnamen über zwei Spalten mit Display-Vorschauen",
   "matrix_note": "Die aktuelle Galerie von Sideby mit fiktiven Verbindungen und simulierten Bildschirmen. Es wurde kein persönlicher Schreibtisch aufgenommen.",
   "faq_title": "Gut zu wissen.",
   "faqs": [
     [
       "Was merkt sich Sideby?",
-      "Verbundene Spaces und ausdrücklich gespeicherte Schreibtisch-Anordnungen: Position und Größe der Fenster sowie das aktive Fenster. Wenn Vorschauen erlaubt sind, wird auch ein kleines Bild dieses Moments auf diesem Mac aufbewahrt. Speicherst du denselben Schreibtisch erneut, entsteht ein separates Setup."
+      "Verbundene Spaces und ausdrücklich gespeicherte Schreibtisch-Layouts: Position und Größe der Fenster sowie das aktive Fenster. Wenn Vorschauen erlaubt sind, wird auch ein kleines Bild dieses Moments auf diesem Mac aufbewahrt. Speicherst du denselben Schreibtisch erneut, entsteht eine separate Konfiguration."
     ],
     [
       "Öffnet es Apps erneut oder stellt es jedes Fenster wieder her?",
-      "Nach dem Wechsel der Spaces stellt Sideby gespeicherte Fenster wieder her, die auf den normalen Ziel-Schreibtischen noch verfügbar sind. Es öffnet keine Apps, Dokumente oder Tabs erneut und holt keine Fenster aus einem anderen Space. Bei Apps im Vollbild werden nur die Spaces gewechselt. Die Wiederherstellung von Anordnungen funktioniert bei ausgeschaltetem Stage Manager und hängt von den Größenbeschränkungen der Apps ab."
+      "Nach dem Wechsel der Spaces stellt Sideby gespeicherte Fenster wieder her, die auf den normalen Ziel-Schreibtischen noch verfügbar sind. Es öffnet keine Apps, Dokumente oder Tabs erneut und holt keine Fenster aus einem anderen Space. Bei Vollbild-Apps werden nur die Spaces gewechselt. Die Wiederherstellung von Layouts funktioniert bei ausgeschaltetem Stage Manager und hängt von den Größenbeschränkungen der Apps ab."
     ],
     [
       "Was passiert, wenn ich einen Monitor trenne?",
-      "Seine Verbindungen bleiben erhalten. Mit „Show disconnected displays“ kannst du sie ansehen. Schließe den Monitor wieder an, um sie erneut zu nutzen."
+      "Seine Verbindungen bleiben erhalten. Mit „Nicht angeschlossene Displays anzeigen“ kannst du sie ansehen. Schließe den Monitor wieder an, um sie erneut zu nutzen."
     ],
     [
       "Welche Macs werden unterstützt?",
@@ -48,11 +48,11 @@
     ],
     [
       "Welche Berechtigungen sind nötig?",
-      "Bedienungshilfen werden für konfigurierte globale Eingaben und die Wiederherstellung von Fensteranordnungen verwendet. Der Zugriff für „Screen Switching“ erlaubt Wechsel zwischen Schreibtischen; manche Wege benötigen zusätzlich die Automation für System Events. Bildschirmaufnahme ist optional und wird über „Allow previews“ angefragt."
+      "Bedienungshilfen werden für konfigurierte globale Eingaben und die Wiederherstellung von Fensterlayouts verwendet. Der Zugriff für „Bildschirmwechsel“ erlaubt Wechsel zwischen Schreibtischen; manche Wege benötigen zusätzlich die Automation für „System-Events“. Bildschirmaufnahme ist optional und wird über „Vorschauen erlauben“ angefragt."
     ],
     [
       "Wo werden Bildschirmvorschauen gespeichert?",
-      "Normale Vorschauen bleiben im Arbeitsspeicher; ausdrücklich gespeicherte Setup-Bilder und Fensterinformationen bleiben auf deinem Mac. Das Deaktivieren der Vorschauen entfernt keine gespeicherten Setup-Bilder. Bilder und Tastatureingaben werden nicht hochgeladen."
+      "Normale Vorschauen bleiben im Arbeitsspeicher; ausdrücklich gespeicherte Konfigurationsbilder und Fensterinformationen bleiben auf deinem Mac. Das Deaktivieren der Vorschauen entfernt keine gespeicherten Konfigurationsbilder. Bilder und Tastatureingaben werden nicht hochgeladen."
     ]
   ],
   "end_title": "Zurück zur Aufgabe. Mit allen Bildschirmen.",
@@ -61,9 +61,9 @@
   "footer": "Aufgabe wechseln. Bildschirme ziehen mit.",
   "nav_editor": "Verbindungen",
   "editor_title": "Mehr Überblick. Leichter bearbeiten.",
-  "editor_text": "Klicke in der Menüleiste auf Sideby und öffne „Settings → Space connections“. Klappe die Space-Liste auf, um Bildschirme in Verbindungen zu ziehen. Drücke Esc oder klicke erneut auf das Symbol in der Menüleiste, um das Fenster zu schließen.",
-  "editor_note": "Änderungen werden sofort gespeichert. „Go together“ wechselt die Bildschirme; „Undo“ oder ⌘Z macht Änderungen rückgängig. Bei bestehenden Verbindungen ist die Space-Liste zunächst eingeklappt.",
-  "editor_alt": "Großer Verbindungseditor mit Display-Vorschauen und den Bedienelementen „Show Space list“ und „Go together“",
+  "editor_text": "Klicke in der Menüleiste auf Sideby und öffne „Einstellungen → Space-Verbindungen“. Klappe die Space-Liste auf, um Bildschirme in Verbindungen zu ziehen. Drücke Esc oder klicke erneut auf das Symbol in der Menüleiste, um das Fenster zu schließen.",
+  "editor_note": "Änderungen werden sofort gespeichert. „Wechseln“ schaltet die Bildschirme um; „Widerrufen“ oder ⌘Z macht Änderungen rückgängig. Bei bestehenden Verbindungen ist die Space-Liste zunächst eingeklappt.",
+  "editor_alt": "Großer Verbindungseditor mit Display-Vorschauen und den Bedienelementen „Space-Liste einblenden“ und „Wechseln“",
   "editor_overview": "Was, wenn sich Schreibtische oder Displays ändern?",
   "editor_overview_text": "Neue Schreibtische findest du in der oberen Liste und kannst sie dort verbinden. Verschwindet ein Schreibtisch, wähle in der betroffenen Zelle neu. Sideby ersetzt ihn nie durch einen anderen Schreibtisch an derselben Position. Getrennte Displays behalten ihre Verbindungen.",
   "image_enlarge": "Bild in voller Größe ansehen",
@@ -74,7 +74,7 @@
   "video_download": "Video herunterladen",
   "support_label": "☕ Lad mich auf einen Kaffee ein",
   "availability_title": "Sideby für Mac",
-  "availability_text": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, lateinamerikanisches Spanisch und brasilianisches Portugiesisch.",
+  "availability_text": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, vereinfachtes Chinesisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch und Italienisch.",
   "nav_pricing": "Preis",
   "pricing_intro": "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung.",
   "price": "US$12.99",
@@ -118,11 +118,11 @@
     ],
     [
       "Was erhalte ich nach dem Kauf?",
-      "Dodo Payments wickelt den Kauf ab und sendet dir deinen Lizenzschlüssel und den Zugang zum Installationsprogramm per E-Mail. Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Settings → License“ ein und wähle „Activate“."
+      "Dodo Payments wickelt den Kauf ab und sendet dir deinen Lizenzschlüssel und den Zugang zum Installationsprogramm per E-Mail. Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Einstellungen → Lizenz“ ein und wähle „Aktivieren“."
     ],
     [
       "Was, wenn ich meinen Mac ersetze oder meinen Schlüssel verliere?",
-      "Öffne auf deinem alten Mac „Settings → License“ und deaktiviere diesen Mac, während er online ist. Gib denselben Schlüssel auf deinem neuen Mac ein. Ist der alte Mac nicht mehr verfügbar, schreib dem Support eine E-Mail mit deiner Bestellnummer."
+      "Öffne auf deinem alten Mac „Einstellungen → Lizenz“ und deaktiviere diesen Mac, während er online ist. Gib denselben Schlüssel auf deinem neuen Mac ein. Ist der alte Mac nicht mehr verfügbar, schreib dem Support eine E-Mail mit deiner Bestellnummer."
     ],
     [
       "Muss ich für ein großes Upgrade erneut bezahlen?",
@@ -167,7 +167,7 @@
     ],
     "hint": "Galerie öffnen",
     "wide": "34-Zoll-Ultrawide, ein Schreibtisch",
-    "save": "Aktuelles Setup speichern",
+    "save": "Aktuelle Konfiguration sichern",
     "windows": {
       "term": "Terminal",
       "chat": "Chat — Feedback",
@@ -247,7 +247,7 @@
       "Ja"
     ],
     [
-      "Mehrere Fensteranordnungen auf einem Schreibtisch speichern",
+      "Mehrere Fensterlayouts auf einem Schreibtisch speichern",
       "Nein",
       "Ja"
     ],

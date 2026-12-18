@@ -31,7 +31,7 @@
         {
           "title": "Sieben Tage zum Testen",
           "paragraphs": [
-            "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung. Aktiviere nach dem Test eine Lizenz, um weiterhin Setups zu wechseln oder zu speichern."
+            "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung. Aktiviere nach dem Test eine Lizenz, um weiterhin Konfigurationen zu wechseln oder zu sichern."
           ],
           "links": []
         },
@@ -46,7 +46,7 @@
         {
           "title": "Lieferung und Aktivierung",
           "paragraphs": [
-            "Dodo Payments wickelt den Kauf ab und sendet dir deinen Lizenzschlüssel und den Zugang zum Installationsprogramm per E-Mail. Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Settings → License“ ein und wähle „Activate“.",
+            "Dodo Payments wickelt den Kauf ab und sendet dir deinen Lizenzschlüssel und den Zugang zum Installationsprogramm per E-Mail. Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Einstellungen → Lizenz“ ein und wähle „Aktivieren“.",
             "Zum Aktivieren deiner Lizenz brauchst du eine Internetverbindung. Nach einer erfolgreichen Prüfung kannst du kostenpflichtige Funktionen bis zu 30 Tage offline nutzen. Stell eine Verbindung her, um die Lizenz zu prüfen, wenn die App dich darum bittet. Deine gespeicherten Arbeitsbereiche bleiben auf deinem Mac."
           ],
           "links": []
@@ -171,8 +171,8 @@
         {
           "title": "Deine Arbeitsbereiche bleiben auf deinem Mac",
           "paragraphs": [
-            "Sideby nutzt die macOS-Berechtigungen, die du erteilst, um Spaces zu verbinden und unterstützte Fenster wiederherzustellen. Normale Vorschauen werden im Arbeitsspeicher gehalten; ausdrücklich gespeicherte Setup-Bilder und Fensterinformationen werden auf deinem Mac gespeichert. Bildschirmvorschauen und Tastatureingaben werden von Sideby nicht hochgeladen.",
-            "Bildschirmaufnahme ist für Vorschauen optional. Das Deaktivieren der Vorschauen beendet ihre Nutzung, entfernt aber keine zuvor gespeicherten Setup-Bilder. Du kannst gespeicherte Setups in der App entfernen und Berechtigungen in den Systemeinstellungen von macOS verwalten."
+            "Sideby nutzt die macOS-Berechtigungen, die du erteilst, um Spaces zu verbinden und unterstützte Fenster wiederherzustellen. Normale Vorschauen werden im Arbeitsspeicher gehalten; ausdrücklich gespeicherte Konfigurationsbilder und Fensterinformationen werden auf deinem Mac gespeichert. Bildschirmvorschauen und Tastatureingaben werden von Sideby nicht hochgeladen.",
+            "Bildschirmaufnahme ist für Vorschauen optional. Das Deaktivieren der Vorschauen beendet ihre Nutzung, entfernt aber keine zuvor gespeicherten Konfigurationsbilder. Du kannst gespeicherte Konfigurationen in der App entfernen und Berechtigungen in den Systemeinstellungen von macOS verwalten."
           ],
           "links": []
         },
@@ -180,7 +180,7 @@
           "title": "Käufe und Lizenzprüfung",
           "paragraphs": [
             "Dodo Payments wickelt den Bezahlvorgang als Merchant of Record ab. Dodo verarbeitet Informationen wie deine Kauf-E-Mail-Adresse, Rechnungsdaten, Zahlungsbelege und deinen Lizenzanspruch. Wir nutzen die Bestellinformationen, die uns vorliegen, um Support zu leisten, Käufe nachzuschlagen und Rückerstattungen abzustimmen. Deine vollständige Kartennummer erhalten oder speichern wir nicht.",
-            "Wenn du unter „Settings → License“ einen Schlüssel eingibst, sendet Sideby den Schlüssel und einen zufällig erzeugten Aktivierungsnamen an Dodo. Um diese Aktivierung zu prüfen oder freizugeben, sendet die App den Schlüssel und die von Dodo vergebene Aktivierungs-ID. Sideby speichert seine Lizenz- und Testdaten im macOS-Schlüsselbund auf diesem Mac. Bildschirmvorschauen, Fensterinhalte und Tastatureingaben sind nicht Teil dieser Anfragen."
+            "Wenn du unter „Einstellungen → Lizenz“ einen Schlüssel eingibst, sendet Sideby den Schlüssel und einen zufällig erzeugten Aktivierungsnamen an Dodo. Um diese Aktivierung zu prüfen oder freizugeben, sendet die App den Schlüssel und die von Dodo vergebene Aktivierungs-ID. Sideby speichert seine Lizenz- und Testdaten im macOS-Schlüsselbund auf diesem Mac. Bildschirmvorschauen, Fensterinhalte und Tastatureingaben sind nicht Teil dieser Anfragen."
           ],
           "links": [
             [
@@ -248,8 +248,8 @@
           "title": "Installieren und aktivieren",
           "paragraphs": [
             "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt.",
-            "Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Settings → License“ ein und wähle „Activate“.",
-            "Erlaube Bedienungshilfen und „Screen Switching“, wenn du dazu aufgefordert wirst. Bildschirmaufnahme ermöglicht optionale Vorschauen."
+            "Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Einstellungen → Lizenz“ ein und wähle „Aktivieren“.",
+            "Erlaube Bedienungshilfen und „Bildschirmwechsel“, wenn du dazu aufgefordert wirst. Bildschirmaufnahme ermöglicht optionale Vorschauen."
           ],
           "links": []
         },
@@ -275,7 +275,7 @@
           "id": "move-mac",
           "title": "Mac ersetzen",
           "paragraphs": [
-            "Öffne auf deinem alten Mac „Settings → License“ und deaktiviere diesen Mac, während er online ist. Gib denselben Schlüssel auf deinem neuen Mac ein. Ist der alte Mac nicht mehr verfügbar, schreib dem Support eine E-Mail mit deiner Bestellnummer."
+            "Öffne auf deinem alten Mac „Einstellungen → Lizenz“ und deaktiviere diesen Mac, während er online ist. Gib denselben Schlüssel auf deinem neuen Mac ein. Ist der alte Mac nicht mehr verfügbar, schreib dem Support eine E-Mail mit deiner Bestellnummer."
           ],
           "links": [
             [

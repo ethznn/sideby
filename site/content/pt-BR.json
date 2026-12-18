@@ -2,7 +2,7 @@
   "feedback_label": "Relatar um problema ou sugerir uma ideia",
   "lang": "pt-BR",
   "title": "Sideby — Encontre seu espaço de trabalho no Mac pelas telas",
-  "description": "Passe da programação ao planejamento em todos os monitores de uma vez. Salve várias disposições de janelas na mesma mesa, escolha pela prévia e edite as conexões entre Spaces pela barra de menus.",
+  "description": "Passe da programação ao planejamento em todos os monitores de uma vez. Salve vários layouts de janelas na mesma mesa, escolha pela prévia e edite as conexões entre Spaces pela barra de menus.",
   "skip": "Pular para o conteúdo",
   "nav_how": "Como funciona",
   "nav_faq": "Dúvidas",
@@ -11,32 +11,32 @@
   "hero_2": "As telas vão junto.",
   "requirements": "macOS 14+ · Apple silicon",
   "how_title": "Salve a disposição atual.",
-  "how_intro": "Organize as janelas e salve a disposição. Uma mesa pode ter várias.",
+  "how_intro": "Organize as janelas e salve o layout. Uma mesa pode ter vários.",
   "steps": [
     [
       "Conceda as permissões.",
       "Siga o guia para permitir Acessibilidade e troca de telas. Se quiser miniaturas, permita as prévias."
     ],
     [
-      "Salve a configuração atual.",
-      "Segure ⌥⇧Space e clique no botão central para salvar as telas atuais e a disposição das janelas compatíveis em uma nova conexão. Use o lápis para renomeá-la depois."
+      "Salve a disposição atual.",
+      "Segure ⌥⇧Space e clique no botão central para salvar as telas atuais e o layout das janelas compatíveis em uma nova conexão. Use o lápis para renomeá-la depois."
     ],
     [
       "Veja a prévia e volte.",
-      "Clique em uma imagem da galeria para alternar os Spaces conectados e restaurar a disposição salva."
+      "Clique em uma imagem da galeria para alternar os Spaces conectados e restaurar o layout salvo."
     ]
   ],
-  "matrix_alt": "Galeria do Sideby com configurações numeradas acima de duas colunas de prévias",
+  "matrix_alt": "Galeria do Sideby com disposições numeradas acima de duas colunas de prévias",
   "matrix_note": "Galeria real com conexões fictícias e telas simuladas. Nenhuma mesa pessoal foi capturada.",
   "faq_title": "Dúvidas frequentes",
   "faqs": [
     [
       "O que o Sideby memoriza?",
-      "Os Spaces conectados e as disposições que você salva, com posição, tamanho e janela em foco. Se permitir prévias, uma miniatura daquele momento também fica no Mac. Salvar a mesma mesa de novo cria outra configuração."
+      "Os Spaces conectados e os layouts que você salva, com posição, tamanho e janela em foco. Se permitir prévias, uma miniatura daquele momento também fica no Mac. Salvar a mesma mesa de novo cria outra disposição."
     ],
     [
       "Ele reabre apps ou restaura todas as janelas?",
-      "Após alternar os Spaces, restaura as janelas salvas ainda disponíveis nas mesas comuns de destino. Não reabre apps, documentos nem abas, nem traz janelas de outro Space. Em tela cheia, apenas alterna o Space. Para restaurar disposições, desative o Organizador Visual. Valem os limites de tamanho de cada app."
+      "Após alternar os Spaces, restaura as janelas salvas ainda disponíveis nas mesas comuns de destino. Não reabre apps, documentos nem abas, nem traz janelas de outro Space. Em tela cheia, apenas alterna o Space. Para restaurar layouts, desative o Organizador Visual. Valem os limites de tamanho de cada app."
     ],
     [
       "O que acontece se eu desconectar um monitor?",
@@ -48,11 +48,11 @@
     ],
     [
       "Quais permissões são necessárias?",
-      "Acessibilidade permite os comandos globais configurados e a restauração das janelas. A permissão de troca de telas permite alternar mesas. Algumas ações também exigem automação do System Events. A gravação de tela é opcional e só é solicitada ao permitir prévias."
+      "Acessibilidade permite os comandos globais configurados e a restauração das janelas. A permissão de troca de telas permite alternar mesas. Algumas ações também exigem automação de Eventos do Sistema. A gravação de tela é opcional e só é solicitada ao permitir prévias."
     ],
     [
       "Onde ficam as prévias das telas?",
-      "As prévias comuns ficam na memória. Imagens das configurações salvas e dados das janelas ficam no Mac. Desativar as prévias não apaga as imagens salvas. Imagens e texto digitado não são enviados."
+      "As prévias comuns ficam na memória. Imagens das disposições salvas e dados das janelas ficam no Mac. Desativar as prévias não apaga as imagens salvas. Imagens e texto digitado não são enviados."
     ]
   ],
   "end_title": "Volte à tarefa com todas as telas.",
@@ -62,8 +62,8 @@
   "nav_editor": "Conexões",
   "editor_title": "Mais espaço para ver e editar.",
   "editor_text": "Clique no Sideby na barra de menus para abrir Ajustes → Conexões entre Spaces. Expanda a lista e arraste telas para as conexões. Pressione Esc ou clique novamente no ícone para fechar.",
-  "editor_note": "As alterações são salvas na hora. Use o controle de troca conjunta para alternar as telas e Desfazer ou ⌘Z para reverter edições. Nas conexões existentes, a lista começa recolhida.",
-  "editor_alt": "Editor de conexões com prévias e controles para mostrar a lista e alternar os Spaces juntos",
+  "editor_note": "As alterações são salvas na hora. Use Ir juntos para alternar as telas e Desfazer ou ⌘Z para reverter edições. Nas conexões existentes, a lista começa recolhida.",
+  "editor_alt": "Editor de conexões com prévias e os controles Mostrar lista de Spaces e Ir juntos",
   "editor_overview": "E se as mesas ou os monitores mudarem?",
   "editor_overview_text": "Encontre as novas mesas na lista superior e conecte-as. Se uma desaparecer, escolha outra na célula correspondente. O Sideby não a substitui por outra na mesma posição. Monitores desconectados mantêm suas conexões.",
   "image_enlarge": "Ver imagem em tamanho real",
@@ -74,7 +74,7 @@
   "video_download": "Baixar vídeo",
   "support_label": "☕ Me pague um café",
   "availability_title": "Sideby for Mac",
-  "availability_text": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado em um M1 Pro com macOS 27.2.1. Não foi executado no Sonoma 14. Disponível em inglês, coreano, japonês, chinês tradicional, espanhol da América Latina e português do Brasil.",
+  "availability_text": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado em um M1 Pro com macOS 27.2.1. Não foi executado no Sonoma 14. Disponível em inglês, coreano, japonês, chinês tradicional, chinês simplificado, espanhol da América Latina, português do Brasil, alemão, francês e italiano.",
   "nav_pricing": "Preço",
   "pricing_intro": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
   "price": "US$12.99",
@@ -143,7 +143,7 @@
   "transfer_help": "Trocar de Mac",
   "buy_button": "Comprar o Sideby",
   "demo_title": "Salve seu espaço, troque de tarefa e volte",
-  "lede_strong": "Salve a disposição das janelas como um espaço de trabalho: posição, tamanho e qual delas fica na frente.",
+  "lede_strong": "Salve o layout das janelas como um espaço de trabalho: posição, tamanho e qual delas fica na frente.",
   "lede_rest": "Escolha um espaço de trabalho e as janelas abertas voltam ao lugar, em vários monitores ou em uma só tela grande.",
   "hero_trial": "Baixar o teste grátis",
   "hero_buy": "Compra única, US$12.99",
@@ -167,7 +167,7 @@
     ],
     "hint": "Abrir a galeria",
     "wide": "Ultrawide de 34 polegadas, uma mesa",
-    "save": "Salvar configuração atual",
+    "save": "Salvar a disposição atual",
     "windows": {
       "term": "Terminal",
       "chat": "Chat — Feedback",
@@ -247,7 +247,7 @@
       "Sim"
     ],
     [
-      "Salvar várias disposições de janelas na mesma mesa",
+      "Salvar vários layouts de janelas na mesma mesa",
       "Não",
       "Sim"
     ],

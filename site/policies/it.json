@@ -46,7 +46,7 @@
         {
           "title": "Consegna e attivazione",
           "paragraphs": [
-            "Dodo Payments gestisce il checkout e ti invia via email la chiave di licenza e l’accesso al programma di installazione. Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Settings → License” e scegli “Activate”.",
+            "Dodo Payments gestisce il checkout e ti invia via email la chiave di licenza e l’accesso al programma di installazione. Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Impostazioni → Licenza” e scegli “Attiva”.",
             "Connettiti a internet per attivare la licenza. Dopo una verifica riuscita, puoi usare le funzioni a pagamento offline per un massimo di 30 giorni. Riconnettiti per verificare la licenza quando l’app lo chiede. Le aree di lavoro salvate restano sul tuo Mac."
           ],
           "links": []
@@ -171,7 +171,7 @@
         {
           "title": "Le tue aree di lavoro restano sul tuo Mac",
           "paragraphs": [
-            "Sideby usa i permessi di macOS che concedi per collegare gli Spaces e ripristinare le finestre supportate. Le anteprime normali restano in memoria; le immagini delle configurazioni salvate esplicitamente e le informazioni sulle finestre sono archiviate sul tuo Mac. Sideby non carica le anteprime degli schermi né ciò che digiti.",
+            "Sideby usa i permessi di macOS che concedi per collegare gli spazi e ripristinare le finestre supportate. Le anteprime normali restano in memoria; le immagini delle configurazioni salvate esplicitamente e le informazioni sulle finestre sono archiviate sul tuo Mac. Sideby non carica le anteprime degli schermi né ciò che digiti.",
             "Registrazione schermo è facoltativa per le anteprime. Disattivare le anteprime ne interrompe l’uso ma non rimuove le immagini delle configurazioni salvate in precedenza. Puoi rimuovere le configurazioni salvate nell’app e gestire i permessi in Impostazioni di Sistema di macOS."
           ],
           "links": []
@@ -180,7 +180,7 @@
           "title": "Acquisti e verifica della licenza",
           "paragraphs": [
             "Dodo Payments gestisce il checkout come Merchant of Record. Tratta informazioni come l’email di acquisto, i dati di fatturazione, i registri dei pagamenti e il diritto alla licenza. Usiamo le informazioni sugli ordini a nostra disposizione per fornire assistenza, cercare gli acquisti e coordinare i rimborsi. Non riceviamo né conserviamo il numero completo della tua carta di pagamento.",
-            "Quando inserisci una chiave in “Settings → License”, Sideby invia a Dodo la chiave e un nome di attivazione generato casualmente. Per verificare o rilasciare quell’attivazione, invia la chiave e l’ID di attivazione assegnato da Dodo. Sideby conserva i dati di licenza e di prova nel Portachiavi di macOS su questo Mac. Anteprime degli schermi, contenuti delle finestre e ciò che digiti non fanno parte di queste richieste."
+            "Quando inserisci una chiave in “Impostazioni → Licenza”, Sideby invia a Dodo la chiave e un nome di attivazione generato casualmente. Per verificare o rilasciare quell’attivazione, invia la chiave e l’ID di attivazione assegnato da Dodo. Sideby conserva i dati di licenza e di prova nel Portachiavi di macOS su questo Mac. Anteprime degli schermi, contenuti delle finestre e ciò che digiti non fanno parte di queste richieste."
           ],
           "links": [
             [
@@ -239,7 +239,7 @@
         {
           "title": "Problemi con l’app",
           "paragraphs": [
-            "Indicaci la versione di Sideby, la versione di macOS, il modello di Mac, la configurazione dei monitor e i passaggi che hanno portato al problema. Descrivi cosa ti aspettavi e cosa è successo. Se condividi uno screenshot, rimuovi prima le informazioni personali o riservate."
+            "Indicaci la versione di Sideby, la versione di macOS, il modello di Mac, la configurazione degli schermi e i passaggi che hanno portato al problema. Descrivi cosa ti aspettavi e cosa è successo. Se condividi uno screenshot, rimuovi prima le informazioni personali o riservate."
           ],
           "links": []
         },
@@ -248,8 +248,8 @@
           "title": "Installazione e attivazione",
           "paragraphs": [
             "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14.",
-            "Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Settings → License” e scegli “Activate”.",
-            "Quando richiesto, consenti Accessibilità e “Screen Switching”. Registrazione schermo abilita le anteprime facoltative."
+            "Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Impostazioni → Licenza” e scegli “Attiva”.",
+            "Quando richiesto, consenti Accessibilità e “Cambio schermata”. Registrazione schermo abilita le anteprime facoltative."
           ],
           "links": []
         },
@@ -275,7 +275,7 @@
           "id": "move-mac",
           "title": "Sostituire un Mac",
           "paragraphs": [
-            "Sul vecchio Mac, apri “Settings → License” e disattiva quel Mac mentre sei online. Inserisci la stessa chiave sul nuovo Mac. Se il vecchio Mac non è disponibile, scrivi all’assistenza indicando il riferimento dell’ordine."
+            "Sul vecchio Mac, apri “Impostazioni → Licenza” e disattiva quel Mac mentre sei online. Inserisci la stessa chiave sul nuovo Mac. Se il vecchio Mac non è disponibile, scrivi all’assistenza indicando il riferimento dell’ordine."
           ],
           "links": [
             [

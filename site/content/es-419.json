@@ -18,7 +18,7 @@
       "Sigue la guía para permitir Accesibilidad y el cambio de pantallas. Si quieres miniaturas, permite las vistas previas."
     ],
     [
-      "Guarda la configuración actual.",
+      "Guarda la disposición actual.",
       "Mantén presionado ⌥⇧Space y haz clic en el botón central para guardar las pantallas actuales y la distribución de las ventanas compatibles. Puedes cambiarle el nombre con el lápiz."
     ],
     [
@@ -26,17 +26,17 @@
       "Haz clic en una imagen de la galería para cambiar los Spaces conectados y restaurar la distribución guardada."
     ]
   ],
-  "matrix_alt": "Galería de Sideby con configuraciones numeradas sobre dos columnas de vistas previas",
+  "matrix_alt": "Galería de Sideby con disposiciones numeradas sobre dos columnas de vistas previas",
   "matrix_note": "Galería real con conexiones ficticias y pantallas simuladas. No se capturó ningún escritorio personal.",
   "faq_title": "Preguntas frecuentes",
   "faqs": [
     [
       "¿Qué recuerda Sideby?",
-      "Los Spaces conectados y las distribuciones que guardas expresamente, con posición, tamaño y ventana activa. Si permites las vistas previas, también guarda una miniatura en esta Mac. Volver a guardar el mismo escritorio crea otra configuración."
+      "Los Spaces conectados y las distribuciones que guardas expresamente, con posición, tamaño y ventana activa. Si permites las vistas previas, también guarda una miniatura en esta Mac. Volver a guardar el mismo escritorio crea otra disposición."
     ],
     [
       "¿Vuelve a abrir apps o restaura todas las ventanas?",
-      "Tras cambiar de Space, restaura las ventanas guardadas que siguen disponibles en los escritorios normales de destino. No reabre apps, documentos ni pestañas, ni trae ventanas de otro Space. En pantalla completa solo cambia de Space. La restauración requiere desactivar el Organizador Visual y respeta los límites de tamaño de cada app."
+      "Tras cambiar de Space, restaura las ventanas guardadas que siguen disponibles en los escritorios normales de destino. No reabre apps, documentos ni pestañas, ni trae ventanas de otro Space. En pantalla completa solo cambia de Space. La restauración requiere desactivar el Organizador visual y respeta los límites de tamaño de cada app."
     ],
     [
       "¿Qué pasa si desconecto un monitor?",
@@ -48,11 +48,11 @@
     ],
     [
       "¿Qué permisos necesita?",
-      "Accesibilidad permite la entrada global configurada y la restauración de ventanas. El permiso de cambio de pantallas permite pasar de un escritorio a otro. Algunas acciones también requieren automatización de System Events. La grabación de pantalla es opcional y se solicita al permitir vistas previas."
+      "Accesibilidad permite la entrada global configurada y la restauración de ventanas. El permiso de cambio de pantallas permite pasar de un escritorio a otro. Algunas acciones también requieren automatización de Eventos del Sistema. La grabación de pantalla es opcional y se solicita al permitir vistas previas."
     ],
     [
       "¿Dónde se guardan las vistas previas?",
-      "Las vistas previas normales permanecen en memoria. Las imágenes de configuraciones guardadas y los datos de ventanas se quedan en tu Mac. Desactivar las vistas previas no borra las imágenes guardadas. No se suben imágenes ni texto ingresado."
+      "Las vistas previas normales permanecen en memoria. Las imágenes de disposiciones guardadas y los datos de ventanas se quedan en tu Mac. Desactivar las vistas previas no borra las imágenes guardadas. No se suben imágenes ni texto ingresado."
     ]
   ],
   "end_title": "Vuelve a tu tarea con todas tus pantallas.",
@@ -61,9 +61,9 @@
   "footer": "Cambia de tarea. Tus pantallas te siguen.",
   "nav_editor": "Conexiones",
   "editor_title": "Más espacio para ver y editar.",
-  "editor_text": "Haz clic en Sideby en la barra de menús para abrir Ajustes → Conexiones entre Spaces. Despliega la lista y arrastra las pantallas a una conexión. Presiona Esc o vuelve a hacer clic en el ícono para cerrar.",
-  "editor_note": "Los cambios se guardan de inmediato. Usa el control de cambio conjunto para pasar a las pantallas y Deshacer o ⌘Z para revertir ediciones. En conexiones existentes la lista comienza contraída.",
-  "editor_alt": "Editor de conexiones con vistas previas y controles para mostrar la lista y cambiar de Spaces a la vez",
+  "editor_text": "Haz clic en Sideby en la barra de menús para abrir Configuración → Conexiones entre Spaces. Despliega la lista y arrastra las pantallas a una conexión. Presiona Esc o vuelve a hacer clic en el ícono para cerrar.",
+  "editor_note": "Los cambios se guardan de inmediato. Usa Ir juntos para pasar a las pantallas y Deshacer o ⌘Z para revertir ediciones. En conexiones existentes la lista comienza contraída.",
+  "editor_alt": "Editor de conexiones con vistas previas y los controles Mostrar lista de Spaces e Ir juntos",
   "editor_overview": "¿Y si cambian los escritorios o monitores?",
   "editor_overview_text": "Busca los nuevos escritorios en la lista superior y conéctalos. Si desaparece uno, vuelve a elegir en la celda correspondiente. Sideby no lo sustituye por otro en la misma posición. Las conexiones se conservan al desconectar el monitor.",
   "image_enlarge": "Ver imagen completa",
@@ -74,7 +74,7 @@
   "video_download": "Descargar video",
   "support_label": "☕ Invítame un café",
   "availability_title": "Sideby for Mac",
-  "availability_text": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14. Disponible en inglés, coreano, japonés, chino tradicional, español de Latinoamérica y portugués de Brasil.",
+  "availability_text": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14. Disponible en inglés, coreano, japonés, chino tradicional, chino simplificado, español de Latinoamérica, portugués de Brasil, alemán, francés e italiano.",
   "nav_pricing": "Precio",
   "pricing_intro": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
   "price": "US$12.99",
@@ -118,11 +118,11 @@
     ],
     [
       "¿Qué recibiré después de comprar?",
-      "Dodo Payments procesa el pago y te envía la clave y el acceso al instalador. Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Pega la clave del correo en Ajustes → Licencia y selecciona Activar."
+      "Dodo Payments procesa el pago y te envía la clave y el acceso al instalador. Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Pega la clave del correo en Configuración → Licencia y selecciona Activar."
     ],
     [
       "¿Y si cambio de Mac o pierdo la clave?",
-      "Conecta tu Mac anterior a internet y desactívala en Ajustes → Licencia. Ingresa la misma clave en la nueva Mac. Si no tienes acceso a la anterior, escribe a soporte con la referencia del pedido."
+      "Conecta tu Mac anterior a internet y desactívala en Configuración → Licencia. Ingresa la misma clave en la nueva Mac. Si no tienes acceso a la anterior, escribe a soporte con la referencia del pedido."
     ],
     [
       "¿Tengo que pagar por una actualización mayor?",
@@ -167,7 +167,7 @@
     ],
     "hint": "Abrir la galería",
     "wide": "Ultrawide de 34 pulgadas, un solo escritorio",
-    "save": "Guardar configuración actual",
+    "save": "Guardar la disposición actual",
     "windows": {
       "term": "Terminal",
       "chat": "Chat — Comentarios",

@@ -132,8 +132,8 @@ for language, prefix in prefixes.items():
         'en': 'fictional connections and synthetic screens', 'ko': '가상 연결과 합성 화면',
         'ja': '架空の接続と合成画面', 'zh-Hant': '虛構的組合與合成畫面',
         'es-419': 'conexiones ficticias y pantallas simuladas', 'pt-BR': 'conexões fictícias e telas simuladas',
-        'zh-Hans': '虚构的组合与合成画面', 'de': 'fiktiven Verbindungen und simulierten Bildschirmen',
-        'fr': 'connexions fictives et écrans simulés', 'it': 'connessioni fittizie e schermate simulate',
+        'zh-Hans': '虚构的连接与合成画面', 'de': 'fiktiven Verbindungen und simulierten Bildschirmen',
+        'fr': 'liaisons fictives et écrans simulés', 'it': 'collegamenti fittizi e schermate simulate',
     }[language]
     assert gallery_caption in text, 'Gallery caption must identify the sample content'
     style_version = hashlib.sha256((root / 'assets/style.css').read_bytes()).hexdigest()[:12]
