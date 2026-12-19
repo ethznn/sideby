@@ -65,6 +65,10 @@ keyboard navigation, and with reduced motion.
 The site is light only: a white page with light grey panels, black ink and blue
 actions. It does not follow the system's dark appearance. Copy must not suggest
 a fixed number of displays. Sideby works with any number, including one.
+The purchase block says where the release was tested; only the supported-Macs
+answer says it has not been run on Sonoma 14. Do not say that Screen Switching
+access is picked up after Touch ID: it has not been confirmed, and
+`check_site.py` rejects any page that mentions Touch ID.
 
 The first screen has an interactive drawing of a desk. `site/site.js` builds it
 from the localized labels in each language's `stage` entry: Sideby's gallery
@@ -96,7 +100,34 @@ repository root, app bundles, local captures or production directories. `check_s
 list, metadata, language links, structured data, anchors, and resource paths.
 New or replaced media still needs visual privacy review before publication.
 
-The trial buttons link to the latest Sideby.dmg release asset. Purchase buttons open Dodo checkout. The website deploys independently from signed app releases and Sparkle updates.
+The website deploys independently from signed app releases and Sparkle updates.
+
+## Download, checkout and thank-you pages
+
+Each language also has `download/`, `buy/` and `thanks/` pages built from
+`site/page.html` and the `download_page`, `buy_page` and `thanks_page` entries
+of its content file. They are `noindex` and stay out of the sitemap, so
+Cloudflare Web Analytics counts download and purchase intent by path.
+
+- The trial buttons open `download/`. On a Mac it starts the latest Sideby.dmg
+  release asset, lists the three install steps and explains, before the
+  permission prompt, what macOS 27.3 shows and what Sideby uses the access
+  for. Phones, tablets and PCs get "Sideby is a Mac app" with a button that
+  shares or mails the page's link instead of downloading.
+- The buy buttons open `buy/` (`rel="nofollow"`), which forwards to Dodo
+  checkout with `metadata_source=site-<language>`, `metadata_lang`, and
+  `redirect_url` set to that language's `thanks/` page. Without JavaScript its
+  button holds the same link. Price and product stay as they are, and the
+  coupon box stays hidden (`showDiscounts=false`).
+- A link from a channel can carry `?ref=` and that channel's `?code=`, for
+  example `https://sidebymac.app/de/?ref=ifun&code=IFUN25`. `site.js` keeps
+  them for the tab and adds them to the `download/` and `buy/` links; `buy/`
+  sends them to Dodo as `metadata_ref` and `discountCode`. Only plain tokens
+  are used. The site never shows a code or a sale.
+- Dodo sends buyers back to `thanks/` with the payment status, email and
+  license key in the query. The page's head reads the status, clears the
+  address before any other script, and sends no referrer. A failed or
+  cancelled payment shows a retry link instead of the activation steps.
 
 ## Search setup
 

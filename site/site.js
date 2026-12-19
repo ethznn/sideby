@@ -60,6 +60,92 @@ function setupLanguagePicker() {
 }
 setupLanguagePicker();
 
+// A link from a channel can carry ?ref= and that channel's ?code=. They follow the visitor to the
+// download page and into checkout, for this tab only. Anything that isn't a plain token is ignored.
+const carry = (() => {
+  const params = new URLSearchParams(location.search);
+  const found = {};
+  for (const [key, pattern] of [['ref', /^[\w.-]{1,64}$/], ['code', /^[\w-]{1,64}$/]]) {
+    const stored = `sideby.${key}`;
+    let value = params.get(key);
+    if (value && pattern.test(value)) {
+      try { sessionStorage.setItem(stored, value); } catch { /* Storage is optional. */ }
+    } else {
+      value = null;
+      try { value = sessionStorage.getItem(stored); } catch { /* Storage is optional. */ }
+    }
+    if (value && pattern.test(value)) found[key] = value;
+  }
+  return found;
+})();
+for (const link of document.querySelectorAll('a[data-carry]')) {
+  const url = new URL(link.href);
+  for (const [key, value] of Object.entries(carry)) url.searchParams.set(key, value);
+  link.href = url.href;
+}
+
+// /buy/ opens Dodo checkout with the visitor's ref and code. The list price and the coupon box
+// stay as they are: a code is applied for the buyer, never typed (showDiscounts=false).
+function setupCheckout() {
+  const link = document.querySelector('#checkout');
+  if (!link) return;
+  const url = new URL(link.href);
+  if (carry.ref) url.searchParams.set('metadata_ref', carry.ref);
+  if (carry.code) url.searchParams.set('discountCode', carry.code);
+  link.href = url.href;
+  // Leave once the page has loaded so analytics counts the visit, or soon anyway if it is blocked.
+  let left = false;
+  const leave = () => {
+    if (left) return;
+    left = true;
+    location.replace(link.href);
+  };
+  window.addEventListener('load', () => setTimeout(leave, 300), { once: true });
+  setTimeout(leave, 2500);
+}
+setupCheckout();
+
+// /download/ starts the installer on a Mac. Phones, tablets and PCs get the link to send instead;
+// iPads ask for desktop pages as a Mac but report touch points.
+function setupDownload() {
+  const get = document.querySelector('#get');
+  const elsewhere = document.querySelector('#elsewhere');
+  if (!get || !elsewhere) return;
+  const mac = /Macintosh/.test(navigator.userAgent) && !(navigator.maxTouchPoints > 1);
+  if (mac) {
+    const status = get.querySelector('#get-status');
+    status.textContent = status.dataset.started;
+    setTimeout(() => { location.href = get.querySelector('#dmg').href; }, 800);
+    return;
+  }
+  get.hidden = true;
+  elsewhere.hidden = false;
+  const send = elsewhere.querySelector('#send');
+  const target = new URL(send.dataset.url);
+  for (const [key, value] of Object.entries(carry)) target.searchParams.set(key, value);
+  send.addEventListener('click', async () => {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: send.dataset.subject, url: target.href });
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+      }
+    }
+    location.href = `mailto:?subject=${encodeURIComponent(send.dataset.subject)}&body=${encodeURIComponent(target.href)}`;
+  });
+}
+setupDownload();
+
+// /thanks/ says so when Dodo reports a failed or cancelled payment (read in the page's head).
+function setupThanks() {
+  const unpaid = document.querySelector('#unpaid');
+  if (!unpaid || !['failed', 'cancelled'].includes(document.documentElement.dataset.payment)) return;
+  document.querySelector('#paid').hidden = true;
+  unpaid.hidden = false;
+}
+setupThanks();
+
 const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 // The desk drawing: Sideby's gallery opens, a workspace is picked, and every display

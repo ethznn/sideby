@@ -38,7 +38,7 @@ $og_alternates
     <a class="brand" href="$home_path" aria-label="Sideby"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="32" height="32" alt="">sideby</a>
     <nav class="nav" aria-label="$nav_how"><a href="#demo">$nav_demo</a><a href="#how">$nav_how</a><a href="#compare">$nav_compare</a><a href="#questions">$nav_faq</a><a href="#pricing">$nav_pricing</a></nav>
     $language_picker
-    <a class="btn primary" href="https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg">$header_cta</a>
+    <a class="btn primary" href="$download_url" data-carry>$header_cta</a>
   </div>
 </header>
 <main id="main">
@@ -49,7 +49,7 @@ $og_alternates
       <p class="lede"><b>$lede_strong</b> $lede_rest</p>
       <div>
         <div class="ctas">
-          <a class="btn primary" href="https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg">$download_icon$hero_trial</a>
+          <a class="btn primary" href="$download_url" data-carry>$download_icon$hero_trial</a>
           <a class="btn ghost" href="#pricing">$hero_buy</a>
         </div>
         <ul class="facts">$hero_fact_items</ul>
@@ -152,8 +152,8 @@ $og_alternates
       <h2 id="pricing-title">$end_title</h2>
       <p class="lede">$pricing_intro</p>
       <div class="ctas">
-        <a class="btn primary" href="https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg">$download_icon$hero_trial</a>
-        <a class="btn ghost" href="$checkout_url">$buy_button</a>
+        <a class="btn primary" href="$download_url" data-carry>$download_icon$hero_trial</a>
+        <a class="btn ghost" href="$buy_url" rel="nofollow" data-carry>$buy_button</a>
       </div>
       <p class="price-links"><a href="$terms_url">$pricing_terms</a><a href="mailto:support@sidebymac.app">$contact_label</a></p>
       <p class="availability"><strong>$availability_title</strong><br>$availability_text</p>
@@ -169,7 +169,7 @@ $og_alternates
 
 <footer class="site-foot">
   <div class="wrap">
-    <div><a class="brand" href="$home_path"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="26" height="26" alt="">sideby</a><p>$footer</p><p>$publisher</p><p><a href="mailto:support@sidebymac.app?subject=Sideby%20feedback">$feedback_label</a><br>support@sidebymac.app</p><p><a href="https://buymeacoffee.com/ethznn">$support_label</a><br>$donation_note</p></div>
+    <div><a class="brand" href="$home_path"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="26" height="26" alt="">sideby</a><p>$footer</p><p>$publisher</p><p><a href="mailto:support@sidebymac.app?subject=Sideby%20feedback">$feedback_label</a><br>support@sidebymac.app</p></div>
     <nav aria-label="$legal_nav"><a href="$docs_url">$docs</a><a href="#edit">$nav_editor</a><a href="#pricing">$nav_pricing</a><a href="$terms_url">$terms_label</a><a href="$privacy_url">$privacy</a><a href="$refunds_url">$refunds_label</a><a href="$support_url">$support_page_label</a></nav>
   </div>
 </footer>

@@ -8,7 +8,7 @@ import shutil
 from functools import lru_cache
 from pathlib import Path
 from string import Template
-from urllib.parse import urlparse
+from urllib.parse import urlencode, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
@@ -27,9 +27,14 @@ template = Template((ROOT / 'site/template.html').read_text())
 esc = html.escape
 repo = 'https://github.com/ethznn/sideby'
 checkout_url = 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
-def checkout_link(source):
-    # One page with express pay and no coupon box; the source shows which page started each checkout.
-    return f'{checkout_url}&singlePage=true&showDiscounts=false&metadata_source={source}'
+dmg_url = 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg'
+def checkout_link(language):
+    # One page with express pay and no coupon box. The source and language show which page started
+    # each checkout, and Dodo sends the buyer to that language's thank-you page afterwards. The /buy/
+    # page adds a channel's ref and discount code in the browser; this is the link without them.
+    query = urlencode({'metadata_source': 'site-' + language.lower(), 'metadata_lang': language,
+                       'redirect_url': base + locale_path(language) + 'thanks/'})
+    return f'{checkout_url}&singlePage=true&showDiscounts=false&{query}'
 script_version = hashlib.sha256((ROOT / 'site/site.js').read_bytes()).hexdigest()[:12]
 style_version = hashlib.sha256((ROOT / 'site/style.css').read_bytes()).hexdigest()[:12]
 screenshots = ['gallery', 'editor', 'spaces']
@@ -48,6 +53,8 @@ detail_icons = [
     '<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/>',
 ]
 shortcut_keys = '<kbd>⌥</kbd><kbd>⇧</kbd><kbd>Space</kbd>'
+# Download, checkout and thank-you pages: one per language, kept out of search and the sitemap.
+utility_pages = ['download', 'buy', 'thanks']
 
 @lru_cache(maxsize=None)
 def media(name, extension):
@@ -106,7 +113,8 @@ for language in languages:
     canonical = base + path
     values = {k: esc(v, quote=True) for k, v in content.items() if isinstance(v, str)}
     values.update(base_url=base, base_path=parsed.path, canonical=canonical, script_version=script_version, style_version=style_version,
-                  home_path=parsed.path + path, repo_url=repo, checkout_url=esc(checkout_link('site-' + language.lower()), quote=True),
+                  home_path=parsed.path + path, repo_url=repo,
+                  download_url=parsed.path + path + 'download/', buy_url=parsed.path + path + 'buy/',
                   docs_url='#how',
                   privacy_url=parsed.path + path + 'privacy/',
                   terms_url=parsed.path + path + 'terms/', refunds_url=parsed.path + path + 'refunds/',
@@ -172,7 +180,7 @@ for language in languages:
         {'@type': 'SoftwareApplication', '@id': base + '#app', 'name': 'Sideby',
          'url': base, 'description': content['description'], 'operatingSystem': 'macOS 14 or later',
          'applicationCategory': 'UtilitiesApplication', 'processorRequirements': 'Apple silicon',
-         'downloadUrl': 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg',
+         'downloadUrl': dmg_url,
          'inLanguage': list(languages),
          'offers': {'@type': 'Offer', 'price': '12.99', 'priceCurrency': 'USD', 'url': checkout_url}}
     ]}
@@ -217,6 +225,70 @@ for language in languages:
         target = output / path
         target.mkdir(parents=True, exist_ok=True)
         (target / 'index.html').write_text(policy_template.substitute(values))
+page_template = Template((ROOT / 'site/page.html').read_text())
+# Dodo returns buyers to the thank-you page with the payment status, their email and license key in
+# the query. This runs before any other script, keeps only the status and clears the address.
+thanks_head = ('<meta name="referrer" content="no-referrer">\n<script>(function(){var q=new URLSearchParams(location.search);'
+               "document.documentElement.dataset.payment=q.get('status')||'';"
+               "if(location.search)history.replaceState(null,'',location.pathname+location.hash)})();</script>")
+def steps_list(steps):
+    return ''.join(f'<li><h3>{esc(title)}</h3><p>{esc(text)}</p></li>' for title, text in steps)
+def paragraphs(texts):
+    return ''.join(f'<p>{esc(text)}</p>' for text in texts)
+for language in languages:
+    content = json.loads((ROOT / f'site/content/{language}.json').read_text())
+    policies = json.loads((ROOT / f'site/policies/{language}.json').read_text())
+    prefix = locale_path(language)
+    home = parsed.path + prefix
+    support = home + 'support/'
+    download_path, buy_path = home + 'download/', home + 'buy/'
+    links = ''.join(f'<a href="{home}{key}/">{esc(value["title"])}</a>' for key, value in policies['pages'].items())
+    d, b, t = content['download_page'], content['buy_page'], content['thanks_page']
+    bodies = {
+        # Macs start the download; other devices are offered the link to send to a Mac instead.
+        'download': (
+            f'<h1>{esc(d["heading"])}</h1><p class="page-lede">{esc(d["summary"])}</p>'
+            f'<div class="get" id="get"><p id="get-status" data-started="{esc(d["started"], quote=True)}">{esc(d["manual"])}</p>'
+            f'<a class="btn primary" id="dmg" href="{dmg_url}">{download_icon}{esc(d["button"])}</a></div>'
+            f'<div class="get" id="elsewhere" hidden><h2>{esc(d["other_title"])}</h2><p>{esc(d["other_text"])}</p>'
+            f'<div class="ctas"><button class="btn primary" type="button" id="send" data-url="{esc(base + prefix + "download/", quote=True)}" '
+            f'data-subject="{esc(d["send_subject"], quote=True)}">{esc(d["send"])}</button></div>'
+            f'<p class="price-links"><a href="{dmg_url}">{esc(d["anyway"])}</a></p></div>'
+            f'<ol class="steps">{steps_list(d["steps"])}</ol>'
+            f'<section class="page-note" aria-labelledby="warning-title"><h2 id="warning-title">{esc(d["warning_title"])}</h2>{paragraphs(d["warning"])}</section>'
+            f'<section class="page-next" aria-labelledby="next-title"><h2 id="next-title">{esc(d["buy_title"])}</h2><p>{esc(d["buy_text"])}</p>'
+            f'<div class="ctas"><a class="btn ghost" href="{buy_path}" rel="nofollow" data-carry>{esc(content["buy_button"])}</a></div>'
+            f'<p class="price-links"><a href="{support}#installation">{esc(content["install_help"])}</a>'
+            f'<a href="mailto:support@sidebymac.app">{esc(content["contact_label"])}</a></p></section>'),
+        # site.js adds the visitor's ref and discount code, then opens checkout.
+        'buy': (
+            f'<h1>{esc(b["heading"])}</h1><p class="page-lede">{esc(b["text"])}</p>'
+            f'<div class="ctas"><a class="btn primary" id="checkout" href="{esc(checkout_link(language), quote=True)}" rel="nofollow">{esc(b["button"])}</a></div>'
+            f'<p class="price-links"><a href="{home}">{esc(b["back"])}</a></p>'),
+        'thanks': (
+            f'<div id="paid"><h1>{esc(t["heading"])}</h1><p class="page-lede">{esc(t["lede"])}</p>'
+            f'<ol class="steps">{steps_list(t["steps"])}</ol>'
+            f'<section class="page-next" aria-labelledby="install-title"><h2 id="install-title">{esc(t["install_title"])}</h2><p>{esc(t["install_text"])}</p>'
+            f'<div class="ctas"><a class="btn primary" href="{download_path}">{download_icon}{esc(t["install_button"])}</a></div></section>'
+            f'<section class="page-note" aria-labelledby="lost-title"><h2 id="lost-title">{esc(t["lost_title"])}</h2><p>{esc(t["lost_text"])}</p>'
+            f'<p class="price-links"><a href="{support}#license">{esc(content["license_help"])}</a>'
+            f'<a href="mailto:support@sidebymac.app?subject=Sideby%20license">{esc(content["contact_label"])}</a></p></section></div>'
+            f'<div id="unpaid" hidden><h1>{esc(t["failed_title"])}</h1><p class="page-lede">{esc(t["failed_text"])}</p>'
+            f'<div class="ctas"><a class="btn primary" href="{buy_path}" rel="nofollow">{esc(t["retry"])}</a></div></div>'),
+    }
+    copy = {'download': d, 'buy': b, 'thanks': t}
+    for slug in utility_pages:
+        title = copy[slug]['title']
+        values = dict(lang=language, page=slug, robots='noindex, nofollow' if slug == 'buy' else 'noindex',
+                      head_extra=thanks_head if slug == 'thanks' else '',
+                      title=esc(title if 'Sideby' in title else f'{title} — Sideby'),
+                      description=esc(copy[slug].get('description', copy[slug]['heading']), quote=True),
+                      base_path=parsed.path, home_path=home, style_version=style_version, script_version=script_version,
+                      icon_version=media('icon', 'png'), skip=esc(content['skip']), nav_pricing=esc(content['nav_pricing']),
+                      legal_nav=esc(content['legal_nav']), policy_links=links, publisher=esc(content['publisher']), body=bodies[slug])
+        target = output / prefix / slug
+        target.mkdir(parents=True, exist_ok=True)
+        (target / 'index.html').write_text(page_template.substitute(values))
 for filename in ['style.css', 'site.js']:
     shutil.copyfile(ROOT / 'site' / filename, assets / filename)
 (output / '.nojekyll').write_text('')

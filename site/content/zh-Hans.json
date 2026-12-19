@@ -1,8 +1,8 @@
 {
   "feedback_label": "报告问题或提出建议",
   "lang": "zh-Hans",
-  "title": "Sideby — 看着屏幕挑选你的 Mac 工作区",
-  "description": "从开发切换到规划时，让 Mac 的各个显示器一起切换。在同一个桌面上保存多套窗口布局，在大尺寸的可视化图库中挑选工作区，还能直接从菜单栏编辑空间连接。",
+  "title": "Sideby — 用保存的配置，一次切换 Mac 所有显示器的空间",
+  "description": "为每项任务保存配置，从预览中选择，就能一次切换 Mac 所有显示器的空间，已打开的窗口也会回到原位。只有一台大显示器时，也能保存多套窗口布局。",
   "skip": "跳到主要内容",
   "nav_how": "使用方法",
   "nav_faq": "常见问题",
@@ -75,9 +75,8 @@
   "table_alt": "可编辑的连接表格上方，按显示器分组展开的空间预览",
   "table_note": "在同一台显示器的行内拖动即可连接。编辑或拖动单元格不会切换实际屏幕。",
   "video_download": "下载视频",
-  "support_label": "☕ 请我喝杯咖啡",
   "availability_title": "Sideby for Mac",
-  "availability_text": "需要搭载 Apple 芯片并运行 macOS 14 或更高版本的 Mac。此版本已在运行 macOS 27.3 的 M1 Pro 上测试，尚未在 Sonoma 14 上运行过。App 语言：英语、韩语、日语、繁体中文、简体中文、拉丁美洲西班牙语、巴西葡萄牙语、德语、法语和意大利语。",
+  "availability_text": "已在 macOS 27.3（M1 Pro）上测试。需要搭载 Apple 芯片并运行 macOS 14 或更高版本的 Mac。App 语言：英语、韩语、日语、繁体中文、简体中文、拉丁美洲西班牙语、巴西葡萄牙语、德语、法语和意大利语。",
   "nav_pricing": "价格",
   "pricing_intro": "首次启动后 7 天内可试用全部功能。无需银行卡，不会自动扣费。",
   "price": "US$12.99",
@@ -90,7 +89,6 @@
   "terms_label": "使用条款",
   "refunds_label": "退款政策",
   "support_page_label": "支持",
-  "donation_note": "自愿赞助并不是购买 Sideby 许可证。",
   "pricing_facts": [
     [
       "7 天全功能试用",
@@ -146,8 +144,8 @@
   "transfer_help": "更换 Mac",
   "buy_button": "购买 Sideby",
   "demo_title": "保存工作区，切走，再切回来。",
-  "lede_strong": "把窗口的排列方式保存为工作区：位置、大小，以及哪个窗口在最前面。",
-  "lede_rest": "选择一个工作区，已打开的窗口就会回到原位，无论是跨多台显示器，还是在一台大屏幕上。",
+  "lede_strong": "选一个保存的配置，所有显示器的空间就一起切换，已打开的窗口也回到原位。",
+  "lede_rest": "按住 ⌥⇧Space，看着预览选择即可。只有一台大显示器也适用。",
   "hero_trial": "下载免费试用版",
   "hero_buy": "一次购买，US$12.99",
   "hero_facts": [
@@ -265,5 +263,75 @@
       "一个图库涵盖所有显示器"
     ]
   ],
-  "compare_note": "* macOS 默认设置：每台显示器各有自己的桌面。"
+  "compare_note": "* macOS 默认设置：每台显示器各有自己的桌面。",
+  "download_page": {
+    "title": "下载 Sideby",
+    "description": "下载 Mac 版 Sideby 试用版，三步完成安装，并在允许访问前先了解 macOS 27.3 会询问什么。",
+    "heading": "三步完成安装。",
+    "summary": "需要搭载 Apple 芯片并运行 macOS 14 或更高版本的 Mac。已在 macOS 27.3（M1 Pro）上测试。",
+    "manual": "下载安装程序，开始 7 天试用。",
+    "started": "正在下载 Sideby.dmg。如果没有开始，请点按按钮。",
+    "button": "下载 Sideby.dmg",
+    "other_title": "Sideby 是 Mac App。",
+    "other_text": "它无法在这台设备上运行。把链接发给自己，再在 Mac 上打开。",
+    "send": "把链接发到我的 Mac",
+    "send_subject": "Mac 版 Sideby",
+    "anyway": "仍然下载 Sideby.dmg",
+    "steps": [
+      [
+        "移到“应用程序”。",
+        "打开 Sideby.dmg，将 Sideby 拖到“应用程序”文件夹。"
+      ],
+      [
+        "打开 Sideby。",
+        "从“应用程序”中打开。如果 macOS 询问是否打开从互联网下载的 App，请选择“打开”。菜单栏中会出现 Sideby 图标。"
+      ],
+      [
+        "允许访问。",
+        "按照引导允许“辅助功能”（macOS 27.3 及更高版本为“系统与App保护覆盖”）和“屏幕切换”访问权限。如需屏幕缩略图，请选择“允许预览”。"
+      ]
+    ],
+    "warning_title": "在 macOS 27.3 上允许访问之前",
+    "warning": [
+      "在 macOS 27.3 及更高版本中，控制权限位于“系统设置”→“隐私与安全”→“系统与App保护覆盖”。请在这里添加 Sideby，并为整台 Mac 允许，而不是选择 App。同一列表在 macOS 27.0–27.2 中称为“设备控制和数据访问”，更早的版本中称为“辅助功能”。",
+      "macOS 会警告此类 App 可以控制你的 Mac 并看到你的按键操作。Sideby 仅将此权限用于其快捷键、切换空间以及将窗口放回你保存的位置。",
+      "它不会记录或发送你输入的内容。“录屏”是另一项可选权限，仅用于预览，图像会留在你的 Mac 上。"
+    ],
+    "buy_title": "先试用 7 天再决定。",
+    "buy_text": "试用从首次启动开始，无需银行卡，不会自动扣费。喜欢的话，一次购买 US$12.99，一人最多可在两台 Mac 上使用。"
+  },
+  "buy_page": {
+    "title": "结账",
+    "heading": "正在打开结账页面…",
+    "text": "Sideby 的结账由 Dodo Payments 处理。如果稍后仍未打开，请从这里继续。",
+    "button": "继续结账",
+    "back": "返回 Sideby"
+  },
+  "thanks_page": {
+    "title": "感谢购买",
+    "heading": "感谢你购买 Sideby。",
+    "lede": "许可证密钥即将送达。三步即可激活。",
+    "steps": [
+      [
+        "查看电子邮件。",
+        "Dodo Payments 会通过电子邮件发送许可证密钥，通常几分钟内就会收到。也请检查垃圾邮件文件夹。"
+      ],
+      [
+        "打开“设置”→“许可证”。",
+        "点按菜单栏中的 Sideby 打开“设置”，然后选择“许可证”。"
+      ],
+      [
+        "粘贴密钥并选择“激活”。",
+        "激活需要联网。验证成功后，最多可离线使用 30 天。"
+      ]
+    ],
+    "install_title": "还没有安装？",
+    "install_text": "下载 Sideby 并拖到“应用程序”文件夹。一个密钥最多可在两台 Mac 上使用。",
+    "install_button": "下载 Sideby",
+    "lost_title": "没有收到邮件？",
+    "lost_text": "请用购买时的电子邮件在客户门户中找回密钥，或用该地址联系我们。",
+    "failed_title": "付款未完成。",
+    "failed_text": "请重试。如果你认为已被扣款，请发送邮件至 support@sidebymac.app。",
+    "retry": "重新结账"
+  }
 }

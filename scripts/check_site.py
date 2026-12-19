@@ -5,7 +5,7 @@ import hashlib
 import json
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlparse, unquote, parse_qs
+from urllib.parse import urlencode, urlparse, unquote, parse_qs
 import xml.etree.ElementTree as ET
 
 class Page(HTMLParser):
@@ -61,12 +61,47 @@ for language in ['en', 'ko']:
     expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces'])
     expected.update(f'assets/sideby-{stem}-{language}.{ext}' for stem in ['switch'] for ext in ['png', 'mp4'])
 policy_slugs = ['terms', 'refunds', 'privacy', 'support']
+# Download, checkout and thank-you pages exist in every language but stay out of search and the sitemap.
+utility_slugs = ['download', 'buy', 'thanks']
 expected.add('assets/sideby-review-demo-ko.mp4')
-expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs)
+expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs + utility_slugs)
 actual = {str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
 assert actual == expected, f'Unexpected deployment files: {actual ^ expected}'
 assert not any(p.is_symlink() for p in root.rglob('*')), 'Symlinks are not deployable'
 analytics_script = 'https://static.cloudflareinsights.com/beacon.min.js'
+dmg = 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg'
+product_checkout = 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
+def checkout_link(language):
+    # The link /buy/ opens before the browser adds a ref or discount code: no coupon box, the page
+    # language as source and metadata, and that language's thank-you page after paying.
+    query = urlencode({'metadata_source': 'site-' + language.lower(), 'metadata_lang': language,
+                       'redirect_url': base + prefixes[language] + 'thanks/'})
+    return f'{product_checkout}&singlePage=true&showDiscounts=false&{query}'
+def check_resources(page):
+    # Every same-site link and resource resolves to a deployed file, with fresh media versions.
+    for tag, attrs in page.tags:
+        for attribute in ['href', 'src', 'poster']:
+            path = attrs.get(attribute)
+            if not path: continue
+            parsed = urlparse(path)
+            if parsed.scheme == 'mailto':
+                assert parsed.path == 'support@sidebymac.app', f'Unexpected mail link: {path}'
+                continue
+            if parsed.scheme:
+                assert parsed.scheme == 'https'
+                if parsed.netloc != parsed_base.netloc: continue
+            elif path.startswith('#'):
+                assert any(a.get('id') == parsed.fragment for _, a in page.tags), f'Broken anchor: {path}'
+                continue
+            assert parsed.path.startswith(parsed_base.path), f'Link escapes project site: {path}'
+            target = root / unquote(parsed.path[len(parsed_base.path):])
+            if parsed.path.endswith('/'): target = target / 'index.html'
+            assert target.is_file(), f'Broken resource: {path}'
+            if target.suffix in ['.png', '.gif', '.mp4']:
+                version = hashlib.sha256(target.read_bytes()).hexdigest()[:12]
+                assert parse_qs(parsed.query).get('v') == [version], f'Stale media URL: {path}'
+            if parsed.fragment and target.suffix == '.html':
+                assert any(a.get('id') == parsed.fragment for _, a in Page(target.read_text()).tags), f'Broken anchor: {path}'
 titles = []; descriptions = []
 def check_language_links(page, language, suffix):
     # English pages send visitors to their language, so the English choice carries ?lang=en
@@ -118,17 +153,25 @@ for language, prefix in prefixes.items():
     assert next(item for item in data['@graph'] if item['@type'] == 'WebPage')['inLanguage'] == language
     assert len(page.find('meta', property='og:locale:alternate')) == len(languages) - 1
     assert app['offers']['price'] == '12.99' and app['offers']['priceCurrency'] == 'USD'
-    product_checkout = 'https://checkout.dodopayments.com/buy/pdt_0NsE1BI1QjY6sK2EF51FN?quantity=1'
-    page_checkout = f'{product_checkout}&singlePage=true&showDiscounts=false&metadata_source=site-{language.lower()}'
-    assert len(page.find('a', href=page_checkout)) == 1 and app['offers']['url'] == product_checkout
-    assert '&amp;singlePage=true&amp;showDiscounts=false&amp;metadata_source=' in text, 'Escape ampersands in the buy link'
-    assert page.find('a', href='https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg') and app['downloadUrl'] == 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg'
+    # Buying goes through this language's /buy/ page; trying goes through its /download/ page.
+    # Both carry an incoming ?ref= (site.js); crawlers are asked not to follow the buy link.
+    assert app['offers']['url'] == product_checkout and app['downloadUrl'] == dmg
+    [buy] = page.find('a', href=parsed_base.path + prefix + 'buy/')
+    assert buy.get('rel') == 'nofollow' and 'data-carry' in buy
+    downloads = page.find('a', href=parsed_base.path + prefix + 'download/')
+    assert len(downloads) == 3 and all('data-carry' in link for link in downloads)
+    assert not [a for a in page.find('a') if urlparse(a.get('href', '')).netloc in ['checkout.dodopayments.com', 'github.com']], 'Home pages link to /buy/ and /download/'
     assert page.find('details', id='privacy')
     assert page.find('p', **{'class': 'availability'})
     assert app_simplified_chinese[language] in text, 'List Simplified Chinese among the app languages'
     visible = ''.join(page.text)
     assert all(name in visible for name in control_lists[language]), 'Name the control list macOS 27 shows'
     assert visible.count(control_lists[language][1]) >= 2, 'The setup step and the permissions answer name the macOS 27.3 list'
+    # The purchase block says where the release was tested; only the supported-Macs answer says
+    # it has not been run on Sonoma 14.
+    assert visible.count('Sonoma 14') == 1, 'Only the supported-Macs answer mentions Sonoma 14'
+    [availability] = [chunk for chunk in text.split('<p class="availability">')[1:2]]
+    assert 'Sonoma' not in availability.split('</p>')[0] and '27.3' in availability.split('</p>')[0]
     assert page.find('section', **{'class': 'hero'}), 'site.js sends English home visitors to their language by .hero'
     assert all(claim not in text.lower() for claim in ['free &amp; open source', 'free, open-source', '무료 오픈소스', 'mit license'])
     assert 'aggregateRating' not in app and 'review' not in app, 'Only publish actual reviews'
@@ -163,7 +206,7 @@ for language, prefix in prefixes.items():
     for stem in ['gallery', 'editor', 'spaces']:
         version = hashlib.sha256((root / f'assets/sideby-{stem}-{media_lang}.png').read_bytes()).hexdigest()[:12]
         assert page.find('img', src=f'{parsed_base.path}assets/sideby-{stem}-{media_lang}.png?v={version}', width='2880', height='1800')
-    assert page.find('a', href='https://buymeacoffee.com/ethznn')
+    assert 'buymeacoffee' not in text, 'A paid app does not ask for donations'
     assert page.find('section', id='pricing')
     assert 'US$12.99' in text
     assert page.find('a', href='mailto:support@sidebymac.app')
@@ -184,30 +227,7 @@ for language, prefix in prefixes.items():
             assert attrs.get('width') and attrs.get('height')
             assert attrs.get('alt') or (attrs.get('alt') == '' and attrs.get('class') == 'brand-icon'), 'Only the logo beside the brand name is decorative'
             assert not attrs['src'].endswith('.gif'), 'Start with a poster so JavaScript can respect reduced motion'
-        for attribute in ['href', 'src', 'poster']:
-            path = attrs.get(attribute)
-            if not path: continue
-            parsed = urlparse(path)
-            if parsed.scheme == 'mailto':
-                assert parsed.path == 'support@sidebymac.app'
-                continue
-            if parsed.scheme:
-                assert parsed.scheme == 'https'
-                if parsed.netloc != parsed_base.netloc: continue
-            elif path.startswith('#'):
-                assert any(a.get('id') == parsed.fragment for _, a in page.tags), f'Broken anchor: {path}'
-                continue
-            assert parsed.path.startswith(parsed_base.path), f'Link escapes project site: {path}'
-            local = unquote(parsed.path[len(parsed_base.path):])
-            target = root / local
-            if parsed.path.endswith('/'): target = target / 'index.html'
-            assert target.is_file(), f'Broken resource: {path}'
-            if target.suffix in ['.png', '.gif', '.mp4']:
-                version = hashlib.sha256(target.read_bytes()).hexdigest()[:12]
-                assert parse_qs(parsed.query).get('v') == [version], f'Stale media URL: {path}'
-            if parsed.fragment and target.suffix == '.html':
-                target_page = Page(target.read_text())
-                assert any(a.get('id') == parsed.fragment for _, a in target_page.tags), f'Broken anchor: {path}'
+    check_resources(page)
     title = text.split('<title>')[1].split('</title>')[0]; titles.append(title)
     assert 'Mac' in title and 'Sideby' in title
     print(f'PASS {language}: canonical, language links, social metadata, JSON-LD, content, assets, project paths')
@@ -261,6 +281,60 @@ for language, prefix in prefixes.items():
             assert all(name in visible for name in control_lists[language]), 'Installation help names the control list macOS 27 shows'
         assert not any('/releases' in a.get('href','') or urlparse(a.get('href','')).path.lower().endswith(('.dmg','.pkg','.zip')) for a in page.find('a'))
         print(f'PASS {language}/{slug}: readable policy, canonical, language switching, navigation and support')
+# Download, checkout and thank-you pages: one per language, never indexed.
+for language, prefix in prefixes.items():
+    for slug in utility_slugs:
+        text = (root / prefix / slug / 'index.html').read_text(); page = Page(text)
+        visible = ''.join(page.text)
+        assert page.find('html', lang=language)
+        robots = 'noindex, nofollow' if slug == 'buy' else 'noindex'
+        assert page.find('meta', name='robots', content=robots), f'{prefix}{slug}/ stays out of search'
+        assert not page.find('link', rel='canonical') and not page.find('link', rel='alternate')
+        scripts = [tag.get('src') for tag in page.find('script')]
+        assert f'{parsed_base.path}assets/site.js?v={script_version}' in scripts and analytics_script in scripts, 'Count visits by path'
+        assert page.find('main', **{'class': 'page wrap'}) and page.find('a', href='mailto:support@sidebymac.app')
+        for destination in policy_slugs:
+            assert page.find('a', href=parsed_base.path + prefix + destination + '/')
+        assert '${' not in text and '/Users/' not in text and '127.0.0.1' not in text
+        check_english_links(page, language)
+        check_resources(page)
+        if slug == 'download':
+            # A Mac starts the download; anything else is offered the link to send to a Mac.
+            assert len(page.find('h1')) == 1
+            [button] = page.find('a', id='dmg', href=dmg)
+            assert page.find('div', id='get') and 'hidden' in page.find('div', id='elsewhere')[0]
+            [send] = page.find('button', id='send')
+            assert send['data-url'] == base + prefix + 'download/' and send['data-subject']
+            assert page.find('p', id='get-status')[0]['data-started']
+            assert len(page.find('li')) >= 3, 'Three install steps'
+            assert all(name in visible for name in control_lists[language]), 'Explain the macOS 27 lists before the warning appears'
+            [buy] = page.find('a', href=parsed_base.path + prefix + 'buy/')
+            assert buy.get('rel') == 'nofollow' and 'data-carry' in buy
+            assert page.find('a', href=parsed_base.path + prefix + 'support/#installation')
+        elif slug == 'buy':
+            [checkout] = page.find('a', id='checkout')
+            assert checkout['href'] == checkout_link(language) and checkout.get('rel') == 'nofollow'
+            assert '&amp;singlePage=true&amp;showDiscounts=false&amp;metadata_source=' in text, 'Escape ampersands in the buy link'
+            assert page.find('a', href=parsed_base.path + prefix), 'Offer a way back'
+        else:
+            # Dodo puts the buyer's email and license key in this address. The head drops them before
+            # anything else runs, and no request from the page sends the address on.
+            head = text.split('</head>')[0]
+            assert '<meta name="referrer" content="no-referrer">' in head
+            assert head.index('history.replaceState') < head.index('assets/site.js'), 'Clear the address before other scripts'
+            assert analytics_script not in head
+            assert len(page.find('h1')) == 2 and 'hidden' in page.find('div', id='unpaid')[0] and 'hidden' not in page.find('div', id='paid')[0]
+            assert page.find('a', href=parsed_base.path + prefix + 'download/')
+            assert page.find('a', href=parsed_base.path + prefix + 'support/#license')
+            [retry] = page.find('a', href=parsed_base.path + prefix + 'buy/')
+            assert retry.get('rel') == 'nofollow'
+        print(f'PASS {language}/{slug}: noindex, analytics path, links and behaviour hooks')
+for path in root.rglob('*.html'):
+    text = path.read_text()
+    # Not verified on a Mac: never say Screen Switching access is picked up after Touch ID.
+    assert 'Touch ID' not in text, f'{path.relative_to(root)} mentions Touch ID'
+    # Channel codes stay off the page: no sale banner and no code in any static link.
+    assert 'discountCode' not in text and '9.74' not in text, f'{path.relative_to(root)} shows a discount'
 urls = [node.text for node in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert urls == [base + prefix for prefix in prefixes.values()] + [base + prefix + slug + '/' for prefix in prefixes.values() for slug in policy_slugs]
 assert (root / 'robots.txt').read_text().splitlines() == ['User-agent: *', 'Allow: /', '', f'Sitemap: {base}sitemap.xml']

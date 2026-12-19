@@ -1,8 +1,8 @@
 {
   "feedback_label": "回報問題或提供建議",
   "lang": "zh-Hant",
-  "title": "Sideby — 看畫面選擇你的 Mac 工作空間",
-  "description": "從開發切換到規劃時，讓 Mac 的多台顯示器一起切換。在同一個桌面儲存多組視窗配置，從大型預覽挑選工作空間，還可直接從選單列編輯空間組合。",
+  "title": "Sideby — 用儲存的配置，一次切換 Mac 所有顯示器的空間",
+  "description": "為每項工作儲存配置，從預覽挑選，就能一次切換 Mac 所有顯示器的空間，已開啟的視窗也會回到原位。只有一台大型顯示器時，也能儲存多組視窗佈局。",
   "skip": "跳至主要內容",
   "nav_how": "使用方式",
   "nav_faq": "常見問題",
@@ -75,9 +75,8 @@
   "table_alt": "可編輯的連結表格上方，依顯示器分組列出展開的空間預覽",
   "table_note": "在同一台顯示器的列內拖曳即可連結。編輯或拖曳儲存格不會切換實際畫面。",
   "video_download": "下載影片",
-  "support_label": "☕ 請我喝杯咖啡",
   "availability_title": "Sideby for Mac",
-  "availability_text": "需搭載 Apple 晶片的 Mac 與 macOS 14 或以上版本。已在執行 macOS 27.3 的 M1 Pro 上測試，尚未在 Sonoma 14 上執行。支援英文、韓文、日文、繁體中文、簡體中文、拉丁美洲西班牙文、巴西葡萄牙文、德文、法文與義大利文。",
+  "availability_text": "已在 macOS 27.3（M1 Pro）上測試。需搭載 Apple 晶片的 Mac 與 macOS 14 或以上版本。支援英文、韓文、日文、繁體中文、簡體中文、拉丁美洲西班牙文、巴西葡萄牙文、德文、法文與義大利文。",
   "nav_pricing": "價格",
   "pricing_intro": "首次開啟後可試用所有功能 7 天。無須信用卡，不會自動扣款。",
   "price": "US$12.99",
@@ -90,7 +89,6 @@
   "terms_label": "使用條款",
   "refunds_label": "退款政策",
   "support_page_label": "支援",
-  "donation_note": "自願贊助不含 Sideby 授權。",
   "pricing_facts": [
     [
       "全功能試用 7 天",
@@ -146,8 +144,8 @@
   "transfer_help": "更換 Mac",
   "buy_button": "購買 Sideby",
   "demo_title": "儲存畫面組合、切換工作，再回到原處",
-  "lede_strong": "把視窗配置存成工作空間：位置、大小，以及哪個視窗在最上層。",
-  "lede_rest": "選一個工作空間，已開啟的視窗就會回到原位，多台顯示器或一台大型顯示器都適用。",
+  "lede_strong": "選一個儲存的配置，所有顯示器的空間就一起切換，已開啟的視窗也回到原位。",
+  "lede_rest": "按住 ⌥⇧Space，看預覽挑選即可。只有一台大型顯示器也適用。",
   "hero_trial": "下載免費試用版",
   "hero_buy": "一次購買，US$12.99",
   "hero_facts": [
@@ -265,5 +263,75 @@
       "所有顯示器共用一個圖庫"
     ]
   ],
-  "compare_note": "* macOS 預設：每台顯示器各有自己的桌面。"
+  "compare_note": "* macOS 預設：每台顯示器各有自己的桌面。",
+  "download_page": {
+    "title": "下載 Sideby",
+    "description": "下載 Mac 版 Sideby 試用版，三個步驟完成安裝，並在允許取用前先了解 macOS 27.3 會詢問什麼。",
+    "heading": "三個步驟完成安裝。",
+    "summary": "需搭載 Apple 晶片的 Mac 與 macOS 14 或以上版本。已在 macOS 27.3（M1 Pro）上測試。",
+    "manual": "下載安裝檔，開始 7 天試用。",
+    "started": "正在下載 Sideby.dmg。如果沒有開始，請按下按鈕。",
+    "button": "下載 Sideby.dmg",
+    "other_title": "Sideby 是 Mac App。",
+    "other_text": "無法在這部裝置上執行。把連結傳給自己，再到 Mac 上打開。",
+    "send": "把連結傳到我的 Mac",
+    "send_subject": "Mac 版 Sideby",
+    "anyway": "仍要下載 Sideby.dmg",
+    "steps": [
+      [
+        "移到「應用程式」",
+        "打開 Sideby.dmg，將 Sideby 拖到「應用程式」檔案夾。"
+      ],
+      [
+        "打開 Sideby",
+        "從「應用程式」打開。如果 macOS 詢問是否要打開從網路下載的 App，請選擇「打開」。選單列會出現 Sideby 圖示。"
+      ],
+      [
+        "允許取用權限",
+        "依照指引允許「輔助使用」（macOS 27.3 或以上版本為「覆蓋系統與App防護」）及畫面切換。想看到縮圖時，再允許預覽。"
+      ]
+    ],
+    "warning_title": "在 macOS 27.3 允許取用之前",
+    "warning": [
+      "在 macOS 27.3 或以上版本，控制權限位於「系統設定」→「隱私權與安全性」→「覆蓋系統與App防護」。請在這裡加入 Sideby，並在整台 Mac 上允許，而不是選擇 App。同一個列表在 macOS 27.0 至 27.2 稱為「裝置控制和資料取用」，更早的版本則是「輔助使用」。",
+      "macOS 會警告此類 App 可以控制你的 Mac 並看到按鍵輸入。Sideby 只會將此權限用於快速鍵、切換空間，以及將視窗放回你儲存的位置。",
+      "Sideby 不會記錄或傳送你輸入的內容。「螢幕錄影」是另一項選用權限，只用於預覽，影像會留在你的 Mac 上。"
+    ],
+    "buy_title": "先試用 7 天再決定。",
+    "buy_text": "試用從首次開啟開始，無須信用卡，不會自動扣款。喜歡的話，US$12.99 一次購買，一人最多可在兩台 Mac 上使用。"
+  },
+  "buy_page": {
+    "title": "結帳",
+    "heading": "正在開啟結帳頁面⋯",
+    "text": "Sideby 的結帳由 Dodo Payments 處理。如果稍後仍未開啟，請從這裡繼續。",
+    "button": "繼續結帳",
+    "back": "返回 Sideby"
+  },
+  "thanks_page": {
+    "title": "感謝購買",
+    "heading": "感謝你購買 Sideby。",
+    "lede": "授權金鑰即將寄達。三個步驟即可啟用。",
+    "steps": [
+      [
+        "查看電子郵件",
+        "Dodo Payments 會以電子郵件寄送授權金鑰，通常幾分鐘內就會收到。也請查看垃圾郵件匣。"
+      ],
+      [
+        "打開「設定」→「授權」",
+        "點選選單列的 Sideby 開啟「設定」，再選擇「授權」。"
+      ],
+      [
+        "貼上金鑰並按「啟用」",
+        "啟用時需要連上網路。驗證完成後，最多可離線使用 30 天。"
+      ]
+    ],
+    "install_title": "還沒安裝嗎？",
+    "install_text": "下載 Sideby 並拖到「應用程式」。一組金鑰最多可在兩台 Mac 上使用。",
+    "install_button": "下載 Sideby",
+    "lost_title": "沒收到電子郵件？",
+    "lost_text": "請用購買時的電子郵件在客戶入口網站找回金鑰，或從該地址與我們聯絡。",
+    "failed_title": "付款未完成。",
+    "failed_text": "請再試一次。如果你認為已被扣款，請寄信至 support@sidebymac.app。",
+    "retry": "重新結帳"
+  }
 }

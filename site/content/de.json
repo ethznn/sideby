@@ -1,8 +1,8 @@
 {
   "feedback_label": "Problem melden oder Idee vorschlagen",
   "lang": "de",
-  "title": "Sideby — Mac-Arbeitsbereiche per Bildschirmvorschau wählen",
-  "description": "Wechsle auf allen Displays deines Mac gemeinsam von der Entwicklung zur Planung. Speichere verschiedene Fensterlayouts auf demselben Schreibtisch, wähle Arbeitsbereiche in einer großen Galerie mit Vorschaubildern und bearbeite Space-Verbindungen direkt in der Menüleiste.",
+  "title": "Sideby — Spaces aller Mac-Displays per gesicherter Konfiguration wechseln",
+  "description": "Sichere für jede Aufgabe eine Konfiguration, wähle sie per Vorschau und wechsle die Spaces aller Displays deines Mac gleichzeitig – deine offenen Fenster kehren an ihren Platz zurück. Auf einem großen Display sicherst du mehrere Fensterlayouts.",
   "skip": "Zum Inhalt springen",
   "nav_how": "So geht’s",
   "nav_faq": "Fragen",
@@ -75,9 +75,8 @@
   "table_alt": "Aufgeklappte Space-Vorschauen, nach Display gruppiert, über der bearbeitbaren Verbindungstabelle",
   "table_note": "Ziehe innerhalb der Zeile desselben Displays, um zu verbinden. Das Bearbeiten oder Ziehen von Zellen wechselt nicht die echten Bildschirme.",
   "video_download": "Video herunterladen",
-  "support_label": "☕ Lad mich auf einen Kaffee ein",
   "availability_title": "Sideby für Mac",
-  "availability_text": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.3 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, vereinfachtes Chinesisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch und Italienisch.",
+  "availability_text": "Getestet mit macOS 27.3 (M1 Pro). Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, vereinfachtes Chinesisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch und Italienisch.",
   "nav_pricing": "Preis",
   "pricing_intro": "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung.",
   "price": "US$12.99",
@@ -90,7 +89,6 @@
   "terms_label": "Nutzungsbedingungen",
   "refunds_label": "Rückerstattung",
   "support_page_label": "Support",
-  "donation_note": "Freiwillige Unterstützung ist kein Kauf einer Sideby-Lizenz.",
   "pricing_facts": [
     [
       "7 Tage alle Funktionen testen",
@@ -146,8 +144,8 @@
   "transfer_help": "Mac ersetzen",
   "buy_button": "Sideby kaufen",
   "demo_title": "Arbeitsbereich speichern. Wechseln. Zurückkommen.",
-  "lede_strong": "Speichere die Anordnung deiner Fenster als Arbeitsbereich: Position, Größe und welches Fenster oben liegt.",
-  "lede_rest": "Wähle einen Arbeitsbereich, und deine offenen Fenster kehren an ihren Platz zurück – über mehrere Displays oder auf einem großen Bildschirm.",
+  "lede_strong": "Gesicherte Konfigurationen, die alle Displays gleichzeitig wechseln und deine offenen Fenster an ihren Platz zurückbringen.",
+  "lede_rest": "Halte ⌥⇧Space gedrückt und wähle eine per Vorschau. Funktioniert auch mit einem einzigen großen Display.",
   "hero_trial": "Testversion laden",
   "hero_buy": "Einmal kaufen, US$12.99",
   "hero_facts": [
@@ -265,5 +263,75 @@
       "Eine Galerie für alle Displays"
     ]
   ],
-  "compare_note": "* Standard in macOS: Jedes Display hat eigene Schreibtische."
+  "compare_note": "* Standard in macOS: Jedes Display hat eigene Schreibtische.",
+  "download_page": {
+    "title": "Sideby laden",
+    "description": "Lade die Testversion von Sideby für den Mac, installiere sie in drei Schritten und erfahre vorab, was macOS 27.3 fragt, bevor du Zugriff erlaubst.",
+    "heading": "Sideby in drei Schritten installieren.",
+    "summary": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Getestet mit macOS 27.3 (M1 Pro).",
+    "manual": "Lade das Installationsprogramm und starte deine siebentägige Testphase.",
+    "started": "Sideby.dmg wird geladen. Falls der Download nicht startet, nutze den Button.",
+    "button": "Sideby.dmg laden",
+    "other_title": "Sideby ist eine Mac-App.",
+    "other_text": "Auf diesem Gerät läuft sie nicht. Schick dir den Link und öffne ihn auf deinem Mac.",
+    "send": "Link an meinen Mac senden",
+    "send_subject": "Sideby für Mac",
+    "anyway": "Sideby.dmg trotzdem laden",
+    "steps": [
+      [
+        "In „Programme“ ziehen.",
+        "Öffne Sideby.dmg und ziehe Sideby in den Ordner „Programme“."
+      ],
+      [
+        "Sideby öffnen.",
+        "Öffne die App aus „Programme“. Fragt macOS nach einer aus dem Internet geladenen App, wähle „Öffnen“. Das Symbol von Sideby erscheint in der Menüleiste."
+      ],
+      [
+        "Zugriff erlauben.",
+        "Folge der Anleitung, um den Zugriff auf Bedienungshilfen (ab macOS 27.3 „Umgehen von Schutzfunktionen für System und Apps“) und „Bildschirmwechsel“ zu erlauben. Wähle „Vorschauen erlauben“, wenn du Miniaturen deiner Bildschirme sehen möchtest."
+      ]
+    ],
+    "warning_title": "Bevor du unter macOS 27.3 Zugriff erlaubst",
+    "warning": [
+      "Ab macOS 27.3 steht die Steuerungsberechtigung unter Systemeinstellungen → Datenschutz & Sicherheit → „Umgehen von Schutzfunktionen für System und Apps“. Füge Sideby dort hinzu und erlaube den Zugriff für deinen ganzen Mac, statt Apps auszuwählen. Unter macOS 27.0–27.2 heißt dieselbe Liste „Gerätesteuerung und Datenzugriff“, in älteren Versionen „Bedienungshilfen“.",
+      "macOS warnt, dass eine solche App deinen Mac steuern und Tastatureingaben sehen kann. Sideby nutzt diesen Zugriff nur für seine Kurzbefehle, zum Wechseln von Spaces und um Fenster an ihre gesicherte Position zurückzubringen.",
+      "Was du tippst, wird weder aufgezeichnet noch gesendet. Die Bildschirmaufnahme ist eine eigene, optionale Berechtigung nur für Vorschauen, und die Bilder bleiben auf deinem Mac."
+    ],
+    "buy_title": "Sieben Tage testen, dann entscheiden.",
+    "buy_text": "Die Testphase beginnt beim ersten Start, ohne Karte und ohne automatische Abbuchung. Danach kostet Sideby einmalig US$12.99 – für eine Person auf bis zu zwei Macs."
+  },
+  "buy_page": {
+    "title": "Kasse",
+    "heading": "Kasse wird geöffnet …",
+    "text": "Dodo Payments wickelt den Kauf von Sideby ab. Falls sich die Kasse nicht gleich öffnet, geht es hier weiter.",
+    "button": "Weiter zur Kasse",
+    "back": "Zurück zu Sideby"
+  },
+  "thanks_page": {
+    "title": "Danke für deinen Kauf",
+    "heading": "Danke, dass du Sideby gekauft hast.",
+    "lede": "Dein Lizenzschlüssel ist unterwegs. So aktivierst du ihn in drei Schritten.",
+    "steps": [
+      [
+        "E-Mail prüfen.",
+        "Dodo Payments sendet dir den Lizenzschlüssel per E-Mail, meist innerhalb weniger Minuten. Sieh auch im Spam-Ordner nach."
+      ],
+      [
+        "„Einstellungen → Lizenz“ öffnen.",
+        "Klicke in der Menüleiste auf Sideby, um die Einstellungen zu öffnen, und wähle „Lizenz“."
+      ],
+      [
+        "Schlüssel einfügen und „Aktivieren“ wählen.",
+        "Zum Aktivieren brauchst du eine Internetverbindung. Danach funktioniert Sideby bis zu 30 Tage offline."
+      ]
+    ],
+    "install_title": "Noch nicht installiert?",
+    "install_text": "Lade Sideby und ziehe die App in „Programme“. Dein Schlüssel gilt auf bis zu zwei Macs.",
+    "install_button": "Sideby laden",
+    "lost_title": "Keine E-Mail erhalten?",
+    "lost_text": "Finde deinen Schlüssel im Kundenportal mit deiner Kauf-E-Mail oder schreib uns von dieser Adresse.",
+    "failed_title": "Die Zahlung wurde nicht abgeschlossen.",
+    "failed_text": "Du kannst es erneut versuchen. Falls du glaubst, dass dir etwas berechnet wurde, schreib an support@sidebymac.app.",
+    "retry": "Erneut zur Kasse"
+  }
 }
