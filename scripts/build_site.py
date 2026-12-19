@@ -56,19 +56,22 @@ def media(name, extension):
     shutil.copyfile(source, assets / source.name)
     return version
 
-# Tags match the app's language tags; German, French, Simplified Chinese and Italian have a
-# site before the app. Paths stay lowercase for shareable URLs.
+# Tags match the app's language tags. Paths stay lowercase for shareable URLs.
 languages = {
     'en': ('English', 'en_US'),
     'ko': ('한국어', 'ko_KR'),
     'ja': ('日本語', 'ja_JP'),
     'zh-Hant': ('繁體中文', 'zh_TW'),
-    'zh-Hans': ('简体中文', 'zh_CN'),
     'es-419': ('Español (Latinoamérica)', 'es_LA'),
     'pt-BR': ('Português (Brasil)', 'pt_BR'),
     'de': ('Deutsch', 'de_DE'),
     'fr': ('Français', 'fr_FR'),
     'it': ('Italiano', 'it_IT'),
+}
+# Translated in site/content and site/policies but not published yet. Moving an entry into
+# `languages` here and in check_site.py builds its pages, links and redirect again.
+unpublished = {
+    'zh-Hans': ('简体中文', 'zh_CN'),
 }
 
 def locale_path(code):
@@ -83,7 +86,8 @@ def language_picker(language, label, suffix=''):
     links = []
     for code, (name, _) in languages.items():
         href = parsed.path + locale_path(code) + suffix
-        if code == 'en' and not suffix:
+        if code == 'en':
+            # English pages follow the visitor's language; this keeps the choice without storage.
             href += '?lang=en'
         selected = ' aria-current="page"' if code == language else ''
         links.append(f'<a href="{esc(href)}" lang="{code}" hreflang="{code}"{selected}>{esc(name)}</a>')
@@ -175,11 +179,12 @@ for language in languages:
     (target / 'index.html').write_text(template.substitute(values))
 policy_template = Template((ROOT / 'site/policy.html').read_text())
 def translation_note(policies, slug):
-    # Some translated policies say up front that the English text governs.
+    # Some translated policies say up front that the English text governs. The link opts out of
+    # language detection so the English page does not send the reader back here.
     if 'translation_note' not in policies:
         return ''
     return (f'<p class="policy-translation">{esc(policies["translation_note"])} '
-            f'<a href="{parsed.path}{slug}/" hreflang="en">{esc(policies["translation_link"])}</a></p>')
+            f'<a href="{parsed.path}{slug}/?lang=en" hreflang="en">{esc(policies["translation_link"])}</a></p>')
 project_prefix = '/sideby/'
 site_paths = [locale_path(code) for code in languages]
 for language in languages:

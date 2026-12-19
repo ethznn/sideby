@@ -29,8 +29,10 @@ function setupLanguagePicker() {
   window.addEventListener('hashchange', syncLinks);
   for (const link of links) link.addEventListener('click', () => remember(link.lang));
 
+  // The English home page and policy pages follow the visitor's language to the same page in it.
+  // Localized pages never redirect.
   const current = new URL(location.href);
-  if (!document.querySelector('.hero') || document.documentElement.lang !== 'en') return;
+  if (document.documentElement.lang !== 'en' || !document.querySelector('.hero, main.policy')) return;
   if (current.searchParams.get('lang') === 'en') {
     remember('en');
     return;
@@ -42,7 +44,8 @@ function setupLanguagePicker() {
     for (const tag of navigator.languages || [navigator.language]) {
       let locale;
       try { locale = new Intl.Locale(tag); } catch { continue; }
-      // Chinese pages differ by script: zh-TW and zh-HK read zh-Hant, zh-CN and zh-SG read zh-Hans.
+      // Chinese pages differ by script: zh-TW and zh-HK read zh-Hant. Simplified Chinese (zh-CN, zh-SG)
+      // has no pages yet, so those browsers try their next language and otherwise stay in English.
       const code = locale.language === 'zh' ? `zh-${locale.maximize().script}` : locale.language;
       preference = links.find(link => link.lang === code || link.lang.split('-')[0] === code)?.lang;
       if (preference) break;

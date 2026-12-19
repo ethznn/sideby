@@ -8,7 +8,6 @@ The public product site is separate from the owner's portfolio:
 - Traditional Chinese: <https://sidebymac.app/zh-hant/>
 - Latin American Spanish: <https://sidebymac.app/es-419/>
 - Brazilian Portuguese: <https://sidebymac.app/pt-br/>
-- Simplified Chinese: <https://sidebymac.app/zh-hans/>
 - German: <https://sidebymac.app/de/>
 - French: <https://sidebymac.app/fr/>
 - Italian: <https://sidebymac.app/it/>
@@ -21,15 +20,30 @@ Do not change that repository or its Pages settings when publishing Sideby.
 ## Edit and preview
 
 Each site language has a matching JSON file in `site/content/` and `site/policies/`.
-The ten languages share the HTML templates, styles and script. The upper-right
+The nine languages share the HTML templates, styles and script. The upper-right
 language menu links to the same page in each language. Korean pages use Korean
 demo media. All other pages use the English recordings and screenshots.
+
+Simplified Chinese is translated in `site/content/zh-Hans.json` and
+`site/policies/zh-Hans.json` but not published yet. The builder lists it under
+`unpublished`, so it gets no pages, menu entry, `hreflang` or sitemap entry, and
+Simplified Chinese browsers stay on English. To publish it, move it from
+`unpublished` into `languages` in both `scripts/build_site.py` and
+`scripts/check_site.py`. The app itself ships Simplified Chinese, so every page
+still lists it among the app languages.
+
+The English home page and policy pages follow the visitor's language. A visitor
+whose browser prefers a site language is sent to the same page in that language,
+keeping the query and fragment. A language picked in the menu is remembered and
+wins over the browser. `?lang=en` keeps the English page and is remembered too;
+the menu's English entry and every link from a translated page to an English page
+carry it. Translated pages never redirect.
 
 Pages quote the app's controls with the exact strings the app shows in that
 language and name macOS features the way macOS does in that language. German,
 French, Simplified Chinese and Italian policies carry a `translation_note`
 saying the English text governs; the build puts it at the top of each policy
-page with a link to the English page.
+page with a link to the English page that opts out of the redirect.
 
 ```sh
 python3 scripts/build_site.py
@@ -40,7 +54,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory .build/website/sideby
 ```
 
 Open `http://127.0.0.1:8765/` or `/ko/`. The local preview keeps the
-production canonical URLs. Review the ten languages at narrow and wide widths,
+production canonical URLs. Review the nine languages at narrow and wide widths,
 keyboard navigation, and with reduced motion.
 
 The site is light only: a white page with light grey panels, black ink and blue

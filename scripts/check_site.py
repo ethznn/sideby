@@ -29,9 +29,17 @@ parser.add_argument('directory', nargs='?', type=Path, default=Path('.build/webs
 parser.add_argument('--base-url', default='https://sidebymac.app/')
 args = parser.parse_args(); root = args.directory.resolve()
 base = args.base_url.rstrip('/') + '/'; parsed_base = urlparse(base)
-languages = ['en', 'ko', 'ja', 'zh-Hant', 'zh-Hans', 'es-419', 'pt-BR', 'de', 'fr', 'it']
+languages = ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR', 'de', 'fr', 'it']
+# Translated but not published yet: no page, link, alternate or sitemap entry may name them.
+unpublished = {'zh-Hans': 'zh_CN'}
 # Policies translated without a native legal review say the English text governs.
 english_prevails = {'zh-Hans', 'de', 'fr', 'it'}
+# Every page still lists the app's languages, Simplified Chinese included, in its own words.
+app_simplified_chinese = {
+    'en': 'Simplified Chinese', 'ko': '중국어 간체', 'ja': '簡体字中国語', 'zh-Hant': '簡體中文',
+    'es-419': 'chino simplificado', 'pt-BR': 'chinês simplificado', 'zh-Hans': '简体中文',
+    'de': 'vereinfachtes Chinesisch', 'fr': 'chinois simplifié', 'it': 'cinese semplificato',
+}
 prefixes = {code: ('' if code == 'en' else code.lower() + '/') for code in languages}
 expected = {'404.html', '.nojekyll', 'sitemap.xml', 'robots.txt','assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
 expected.update(prefix + 'index.html' for prefix in prefixes.values())
@@ -47,13 +55,26 @@ assert not any(p.is_symlink() for p in root.rglob('*')), 'Symlinks are not deplo
 analytics_script = 'https://static.cloudflareinsights.com/beacon.min.js'
 titles = []; descriptions = []
 def check_language_links(page, language, suffix):
+    # English pages send visitors to their language, so the English choice carries ?lang=en
+    # to stay put even where the remembered choice cannot be stored.
     for code, prefix in prefixes.items():
         path = prefix + suffix
         assert page.find('link', rel='alternate', hreflang=code, href=base + path)
-        href = parsed_base.path + path + ('?lang=en' if not path else '')
+        href = parsed_base.path + path + ('?lang=en' if code == 'en' else '')
         [link] = page.find('a', lang=code, hreflang=code, href=href)
         assert link.get('aria-current') == ('page' if code == language else None)
     assert page.find('link', rel='alternate', hreflang='x-default', href=base + suffix)
+    assert len(page.find('link', rel='alternate')) == len(languages) + 1, 'Only published languages are alternates'
+    picker = [a for name, a in page.tags if name == 'a' and 'lang' in a]
+    assert sorted(a['lang'] for a in picker) == sorted(languages), 'The picker lists exactly the published languages'
+english_pages = {parsed_base.path} | {parsed_base.path + slug + '/' for slug in policy_slugs}
+def check_english_links(page, language):
+    # From a localized page, a link to an English page opts out, or that page sends the reader back.
+    if language == 'en': return
+    for link in page.find('a'):
+        url = urlparse(link.get('href', ''))
+        if not url.scheme and url.path in english_pages:
+            assert parse_qs(url.query).get('lang') == ['en'], f'English link without ?lang=en: {link["href"]}'
 
 for language, prefix in prefixes.items():
     relative = prefix + 'index.html'
@@ -64,6 +85,7 @@ for language, prefix in prefixes.items():
     assert len(page.find('h1')) == 1
     assert page.find('link', rel='canonical', href=canonical)
     check_language_links(page, language, '')
+    check_english_links(page, language)
     description = page.find('meta', name='description')[0]['content']
     assert len(description) > 50; descriptions.append(description)
     assert page.find('meta', property='og:url', content=canonical)
@@ -89,6 +111,8 @@ for language, prefix in prefixes.items():
     assert page.find('a', href='https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg') and app['downloadUrl'] == 'https://github.com/ethznn/sideby/releases/latest/download/Sideby.dmg'
     assert page.find('details', id='privacy')
     assert page.find('p', **{'class': 'availability'})
+    assert app_simplified_chinese[language] in text, 'List Simplified Chinese among the app languages'
+    assert page.find('section', **{'class': 'hero'}), 'site.js sends English home visitors to their language by .hero'
     assert all(claim not in text.lower() for claim in ['free &amp; open source', 'free, open-source', '무료 오픈소스', 'mit license'])
     assert 'aggregateRating' not in app and 'review' not in app, 'Only publish actual reviews'
     assert len(page.find('a', href='#how')) >= 2
@@ -179,11 +203,13 @@ for language, prefix in prefixes.items():
         assert page.find('html', lang=language) and len(page.find('h1')) == 1
         assert page.find('link', rel='canonical', href=base + prefix + slug + '/')
         check_language_links(page, language, slug + '/')
+        check_english_links(page, language)
         assert page.find('meta', name='description')
         assert page.find('aside', **{'class': 'policy-notice'})
+        assert page.find('main', **{'class': 'policy wrap'}), 'site.js sends English policy visitors to their language by main.policy'
         if language in english_prevails:
             assert len(page.find('p', **{'class': 'policy-translation'})) == 1
-            assert page.find('a', href=parsed_base.path + slug + '/', hreflang='en'), 'Link the English text that governs'
+            assert [a for a in page.find('a', href=parsed_base.path + slug + '/?lang=en', hreflang='en') if 'lang' not in a], 'Link the English text that governs'
         else:
             assert not page.find('p', **{'class': 'policy-translation'})
         assert page.find('a', href='mailto:support@sidebymac.app')
@@ -219,4 +245,9 @@ urls = [node.text for node in ET.parse(root / 'sitemap.xml').findall('.//{http:/
 assert urls == [base + prefix for prefix in prefixes.values()] + [base + prefix + slug + '/' for prefix in prefixes.values() for slug in policy_slugs]
 assert (root / 'robots.txt').read_text().splitlines() == ['User-agent: *', 'Allow: /', '', f'Sitemap: {base}sitemap.xml']
 assert Page((root / '404.html').read_text()).find('meta', name='robots', content='noindex')
+for path in root.rglob('*'):
+    if path.suffix in ['.html', '.xml', '.txt']:
+        text = path.read_text()
+        for code, locale in unpublished.items():
+            assert code.lower() not in text.lower() and locale not in text, f'{path.relative_to(root)} names unpublished {code}'
 print(f'PASS robots, sitemap and deployment allowlist: {len(actual)} public files; no app bundles or local production files')
