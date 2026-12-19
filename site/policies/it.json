@@ -54,7 +54,7 @@
         {
           "title": "Uso supportato",
           "paragraphs": [
-            "Sideby attualmente supporta i Mac con chip Apple e macOS 14 o versione successiva. Richiede i permessi di macOS descritti nella pagina del prodotto. Il ripristino delle finestre dipende da finestre supportate e disponibili e dalle restrizioni delle applicazioni; non riapre app, documenti o schede del browser. Verifica questi limiti prima dell’acquisto. Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14."
+            "Sideby attualmente supporta i Mac con chip Apple e macOS 14 o versione successiva. Richiede i permessi di macOS descritti nella pagina del prodotto. Il ripristino delle finestre dipende da finestre supportate e disponibili e dalle restrizioni delle applicazioni; non riapre app, documenti o schede del browser. Verifica questi limiti prima dell’acquisto. Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.3. Non è stata eseguita su Sonoma 14."
           ],
           "links": []
         },
@@ -247,9 +247,10 @@
           "id": "installation",
           "title": "Installazione e attivazione",
           "paragraphs": [
-            "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14.",
+            "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.3. Non è stata eseguita su Sonoma 14.",
             "Apri il DMG, trascina Sideby nella cartella Applicazioni e aprilo. Dopo l’acquisto, incolla la chiave dall’email di acquisto in “Impostazioni → Licenza” e scegli “Attiva”.",
-            "Quando richiesto, consenti Accessibilità e “Cambio schermata”. Registrazione schermo abilita le anteprime facoltative."
+            "Quando richiesto, consenti Accessibilità e “Cambio schermata”. Su macOS 27.0–27.2 Accessibilità si chiama “Controllo del dispositivo e accesso ai dati”; su macOS 27.3 o versione successiva, aggiungi Sideby in “Ignora protezioni di sistema e app” e consentilo per tutto il Mac. Registrazione schermo abilita le anteprime facoltative.",
+            "macOS avvisa che un’app di questo tipo può controllare il Mac e vedere i tasti premuti. Sideby usa questo accesso solo per le sue scorciatoie, per cambiare spazio e per riportare le finestre dove le hai salvate. Non registra né invia ciò che digiti."
           ],
           "links": []
         },

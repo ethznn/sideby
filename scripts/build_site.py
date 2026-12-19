@@ -153,13 +153,16 @@ for language in languages:
         for feature, macos, sideby in content['compare_rows'])
     values['pricing_fact_items'] = ''.join(f'<div><dt>{esc(title)}</dt><dd>{esc(text)}</dd></div>' for title, text in content['pricing_facts'])
     values['step_items'] = ''.join(f'<li><h3>{esc(title)}</h3><p>{esc(text)}</p></li>' for title, text in content['steps'])
+    def answer(text):
+        # An answer is one paragraph or a list of paragraphs.
+        return ''.join(f'<p>{esc(paragraph)}</p>' for paragraph in ([text] if isinstance(text, str) else text))
     faq_items = []
     for index, (title, text) in enumerate(content['faqs']):
         attributes = ' id="privacy"' if index == len(content['faqs']) - 1 else ''
-        faq_items.append(f'<details{attributes}><summary>{esc(title)}</summary><p>{esc(text)}</p></details>')
+        faq_items.append(f'<details{attributes}><summary>{esc(title)}</summary>{answer(text)}</details>')
     values['faq_items'] = ''.join(faq_items)
     values['purchase_faq_items'] = ''.join(
-        f'<details><summary>{esc(title)}</summary><p>{esc(text)}</p></details>'
+        f'<details><summary>{esc(title)}</summary>{answer(text)}</details>'
         for title, text in content['purchase_faqs'])
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebSite', '@id': base + '#website', 'name': 'Sideby', 'url': base, 'inLanguage': list(languages)},

@@ -15,7 +15,7 @@
   "steps": [
     [
       "Concede los permisos.",
-      "Sigue la guía para permitir Accesibilidad y el cambio de pantallas. Si quieres miniaturas, permite las vistas previas."
+      "Sigue la guía para permitir Accesibilidad («Anular protección del sistema y de las apps» en macOS 27.3 o posterior) y el cambio de pantallas. Si quieres miniaturas, permite las vistas previas."
     ],
     [
       "Guarda la disposición actual.",
@@ -44,11 +44,14 @@
     ],
     [
       "¿Qué modelos de Mac son compatibles?",
-      "Requiere una Mac con chip de Apple y macOS 14 o posterior. Esta versión se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14."
+      "Requiere una Mac con chip de Apple y macOS 14 o posterior. Esta versión se probó en una M1 Pro con macOS 27.3. No se ha ejecutado en Sonoma 14."
     ],
     [
       "¿Qué permisos necesita?",
-      "Accesibilidad permite la entrada global configurada y la restauración de ventanas. El permiso de cambio de pantallas permite pasar de un escritorio a otro. Algunas acciones también requieren automatización de Eventos del Sistema. La grabación de pantalla es opcional y se solicita al permitir vistas previas."
+      [
+        "Accesibilidad («Control de dispositivos y acceso a los datos» en macOS 27.0–27.2, «Anular protección del sistema y de las apps» en macOS 27.3 o posterior) permite la entrada global configurada y la restauración de ventanas. El permiso de cambio de pantallas permite pasar de un escritorio a otro. Algunas acciones también requieren automatización de Eventos del Sistema. La grabación de pantalla es opcional y se solicita al permitir vistas previas.",
+        "En macOS 27.3 o posterior, agrega Sideby en «Anular protección del sistema y de las apps» y permítelo en toda la Mac en lugar de elegir apps. macOS advierte que una app así puede controlar tu Mac y ver lo que escribes. Sideby usa este acceso solo para sus atajos, para cambiar de Space y para devolver las ventanas a donde las guardaste. No registra ni envía lo que escribes."
+      ]
     ],
     [
       "¿Dónde se guardan las vistas previas?",
@@ -74,7 +77,7 @@
   "video_download": "Descargar video",
   "support_label": "☕ Invítame un café",
   "availability_title": "Sideby for Mac",
-  "availability_text": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14. Disponible en inglés, coreano, japonés, chino tradicional, chino simplificado, español de Latinoamérica, portugués de Brasil, alemán, francés e italiano.",
+  "availability_text": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Se probó en una M1 Pro con macOS 27.3. No se ha ejecutado en Sonoma 14. Disponible en inglés, coreano, japonés, chino tradicional, chino simplificado, español de Latinoamérica, portugués de Brasil, alemán, francés e italiano.",
   "nav_pricing": "Precio",
   "pricing_intro": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
   "price": "US$12.99",

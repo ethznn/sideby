@@ -54,7 +54,7 @@
         {
           "title": "Unterstützte Nutzung",
           "paragraphs": [
-            "Sideby unterstützt derzeit Macs mit Apple Chip und macOS 14 oder neuer. Die App benötigt die macOS-Berechtigungen, die auf der Produktseite beschrieben sind. Die Wiederherstellung von Fenstern hängt von unterstützten, verfügbaren Fenstern und von Einschränkungen der Apps ab; Apps, Dokumente oder Browser-Tabs werden nicht erneut geöffnet. Prüfe diese Grenzen vor dem Kauf. Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt."
+            "Sideby unterstützt derzeit Macs mit Apple Chip und macOS 14 oder neuer. Die App benötigt die macOS-Berechtigungen, die auf der Produktseite beschrieben sind. Die Wiederherstellung von Fenstern hängt von unterstützten, verfügbaren Fenstern und von Einschränkungen der Apps ab; Apps, Dokumente oder Browser-Tabs werden nicht erneut geöffnet. Prüfe diese Grenzen vor dem Kauf. Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.3 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt."
           ],
           "links": []
         },
@@ -247,9 +247,10 @@
           "id": "installation",
           "title": "Installieren und aktivieren",
           "paragraphs": [
-            "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt.",
+            "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.3 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt.",
             "Öffne das DMG, ziehe Sideby in den Ordner „Programme“ und öffne die App. Füge nach dem Kauf den Schlüssel aus deiner Kauf-E-Mail unter „Einstellungen → Lizenz“ ein und wähle „Aktivieren“.",
-            "Erlaube Bedienungshilfen und „Bildschirmwechsel“, wenn du dazu aufgefordert wirst. Bildschirmaufnahme ermöglicht optionale Vorschauen."
+            "Erlaube Bedienungshilfen und „Bildschirmwechsel“, wenn du dazu aufgefordert wirst. Unter macOS 27.0–27.2 heißen die Bedienungshilfen „Gerätesteuerung und Datenzugriff“; ab macOS 27.3 fügst du Sideby unter „Umgehen von Schutzfunktionen für System und Apps“ hinzu und erlaubst den Zugriff für deinen ganzen Mac. Bildschirmaufnahme ermöglicht optionale Vorschauen.",
+            "macOS warnt, dass eine solche App deinen Mac steuern und Tastatureingaben sehen kann. Sideby nutzt diesen Zugriff nur für seine Kurzbefehle, zum Wechseln von Spaces und um Fenster an ihre gesicherte Position zurückzubringen. Was du tippst, wird weder aufgezeichnet noch gesendet."
           ],
           "links": []
         },

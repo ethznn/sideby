@@ -54,7 +54,7 @@
         {
           "title": "Utilisation prise en charge",
           "paragraphs": [
-            "Sideby prend actuellement en charge les Mac avec puce Apple sous macOS 14 ou version ultérieure. Il nécessite les autorisations macOS décrites sur la page du produit. La restauration des fenêtres dépend des fenêtres prises en charge et disponibles, ainsi que des restrictions des applications ; elle ne rouvre pas les apps, les documents ni les onglets du navigateur. Consultez ces limites avant d’acheter. Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14."
+            "Sideby prend actuellement en charge les Mac avec puce Apple sous macOS 14 ou version ultérieure. Il nécessite les autorisations macOS décrites sur la page du produit. La restauration des fenêtres dépend des fenêtres prises en charge et disponibles, ainsi que des restrictions des applications ; elle ne rouvre pas les apps, les documents ni les onglets du navigateur. Consultez ces limites avant d’acheter. Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.3. Elle n’a pas été exécutée sous Sonoma 14."
           ],
           "links": []
         },
@@ -247,9 +247,10 @@
           "id": "installation",
           "title": "Installer et activer",
           "paragraphs": [
-            "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14.",
+            "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.3. Elle n’a pas été exécutée sous Sonoma 14.",
             "Ouvrez le DMG, faites glisser Sideby dans le dossier Applications, puis ouvrez-le. Après l’achat, collez la clé reçue dans l’e-mail d’achat dans « Réglages → Licence » et choisissez « Activer ».",
-            "Autorisez l’Accessibilité et « Changement de Space » lorsque cela vous est demandé. L’Enregistrement de l’écran active les aperçus facultatifs."
+            "Autorisez l’Accessibilité et « Changement de Space » lorsque cela vous est demandé. Sous macOS 27.0 à 27.2, l’Accessibilité s’appelle « Contrôle de l’appareil et accès aux données » ; sous macOS 27.3 ou version ultérieure, ajoutez Sideby dans « Ignorer les protections du système et des apps » et autorisez-le pour tout votre Mac. L’Enregistrement de l’écran active les aperçus facultatifs.",
+            "macOS avertit qu’une telle app peut contrôler votre Mac et voir les touches que vous tapez. Sideby n’utilise cet accès que pour ses raccourcis, le changement de Space et la remise en place des fenêtres là où vous les avez enregistrées. Il n’enregistre ni n’envoie ce que vous tapez."
           ],
           "links": []
         },

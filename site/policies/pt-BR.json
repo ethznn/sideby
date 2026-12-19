@@ -52,7 +52,7 @@
         {
           "title": "Uso compatível",
           "paragraphs": [
-            "O Sideby requer um Mac com Apple silicon e macOS 14 ou posterior, além das permissões indicadas na página do produto. A restauração depende das janelas compatíveis disponíveis e das restrições de cada app. Não reabre apps, documentos nem abas. Confira esses limites antes de comprar. Esta versão foi testada em um M1 Pro com macOS 27.2.1. Não foi executada no Sonoma 14."
+            "O Sideby requer um Mac com Apple silicon e macOS 14 ou posterior, além das permissões indicadas na página do produto. A restauração depende das janelas compatíveis disponíveis e das restrições de cada app. Não reabre apps, documentos nem abas. Confira esses limites antes de comprar. Esta versão foi testada em um M1 Pro com macOS 27.3. Não foi executada no Sonoma 14."
           ],
           "links": []
         },
@@ -245,9 +245,10 @@
           "id": "installation",
           "title": "Instalar e ativar",
           "paragraphs": [
-            "Requer um Mac com Apple silicon e macOS 14 ou posterior. Esta versão foi testada em um M1 Pro com macOS 27.2.1. Não foi executada no Sonoma 14.",
+            "Requer um Mac com Apple silicon e macOS 14 ou posterior. Esta versão foi testada em um M1 Pro com macOS 27.3. Não foi executada no Sonoma 14.",
             "Abra o DMG, arraste o Sideby para Aplicativos e abra o app. Após comprar, cole a chave do e-mail em Ajustes → Licença e selecione Ativar.",
-            "Quando solicitado, permita Acessibilidade e troca de telas. A gravação de tela permite usar as prévias opcionais."
+            "Quando solicitado, permita Acessibilidade e troca de telas. No macOS 27.0–27.2, Acessibilidade aparece como “Controle do Dispositivo e Acesso a Dados”; no macOS 27.3 ou posterior, adicione o Sideby em “Ignorar Proteção do Sistema e dos Apps” e permita-o no Mac inteiro. A gravação de tela permite usar as prévias opcionais.",
+            "O macOS avisa que um app assim pode controlar o Mac e ver o que você digita. O Sideby usa esse acesso apenas para seus atalhos, para trocar de Space e para devolver as janelas aos lugares salvos. Ele não registra nem envia o que você digita."
           ],
           "links": []
         },

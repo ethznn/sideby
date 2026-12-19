@@ -23,7 +23,9 @@ Sideby supports Apple silicon Macs running macOS 14 or later. Layout restoration
 
 ## Privacy and permissions
 
-Accessibility supports configured global input and window-layout restoration. Screen Switching access permits desktop transitions; some paths also need System Events Automation. Screen Recording is optional and is requested when you allow previews.
+Accessibility (Device Control and Data Access on macOS 27.0–27.2, System & App Protection Override on macOS 27.3 and later) supports configured global input and window-layout restoration. Screen Switching access permits desktop transitions; some paths also need System Events Automation. Screen Recording is optional and is requested when you allow previews.
+
+On macOS 27.3 and later, add Sideby to System & App Protection Override and allow it for your whole Mac, not only for chosen apps. macOS warns that such an app can control your Mac and see keystrokes. Sideby uses this access only for its shortcuts, switching Spaces and putting windows back where you saved them. It doesn't record or send what you type.
 
 Ordinary previews stay in memory. Explicitly saved setup images and window information stay on your Mac. Disabling previews does not remove saved setup images. Images and typed input are not uploaded.
 

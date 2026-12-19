@@ -52,7 +52,7 @@
         {
           "title": "Uso compatible",
           "paragraphs": [
-            "Sideby requiere una Mac con chip de Apple y macOS 14 o posterior, además de los permisos indicados en la página del producto. La restauración depende de las ventanas compatibles disponibles y de las restricciones de cada app. No reabre apps, documentos ni pestañas. Revisa estas limitaciones antes de comprar. Esta versión se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14."
+            "Sideby requiere una Mac con chip de Apple y macOS 14 o posterior, además de los permisos indicados en la página del producto. La restauración depende de las ventanas compatibles disponibles y de las restricciones de cada app. No reabre apps, documentos ni pestañas. Revisa estas limitaciones antes de comprar. Esta versión se probó en una M1 Pro con macOS 27.3. No se ha ejecutado en Sonoma 14."
           ],
           "links": []
         },
@@ -245,9 +245,10 @@
           "id": "installation",
           "title": "Instalar y activar",
           "paragraphs": [
-            "Requiere una Mac con chip de Apple y macOS 14 o posterior. Esta versión se probó en una M1 Pro con macOS 27.2.1. No se ha ejecutado en Sonoma 14.",
+            "Requiere una Mac con chip de Apple y macOS 14 o posterior. Esta versión se probó en una M1 Pro con macOS 27.3. No se ha ejecutado en Sonoma 14.",
             "Abre el DMG, arrastra Sideby a Aplicaciones y ábrelo. Tras comprar, pega la clave del correo en Configuración → Licencia y selecciona Activar.",
-            "Cuando se te pida, permite Accesibilidad y el cambio de pantallas. La grabación de pantalla habilita las vistas previas opcionales."
+            "Cuando se te pida, permite Accesibilidad y el cambio de pantallas. En macOS 27.0–27.2, Accesibilidad aparece como «Control de dispositivos y acceso a los datos»; en macOS 27.3 o posterior, agrega Sideby en «Anular protección del sistema y de las apps» y permítelo en toda la Mac. La grabación de pantalla habilita las vistas previas opcionales.",
+            "macOS advierte que una app así puede controlar tu Mac y ver lo que escribes. Sideby usa este acceso solo para sus atajos, para cambiar de Space y para devolver las ventanas a donde las guardaste. No registra ni envía lo que escribes."
           ],
           "links": []
         },

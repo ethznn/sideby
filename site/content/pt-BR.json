@@ -15,7 +15,7 @@
   "steps": [
     [
       "Conceda as permissões.",
-      "Siga o guia para permitir Acessibilidade e troca de telas. Se quiser miniaturas, permita as prévias."
+      "Siga o guia para permitir Acessibilidade (“Ignorar Proteção do Sistema e dos Apps” no macOS 27.3 ou posterior) e troca de telas. Se quiser miniaturas, permita as prévias."
     ],
     [
       "Salve a disposição atual.",
@@ -44,11 +44,14 @@
     ],
     [
       "Quais modelos de Mac são compatíveis?",
-      "Requer um Mac com Apple silicon e macOS 14 ou posterior. Esta versão foi testada em um M1 Pro com macOS 27.2.1. Não foi executada no Sonoma 14."
+      "Requer um Mac com Apple silicon e macOS 14 ou posterior. Esta versão foi testada em um M1 Pro com macOS 27.3. Não foi executada no Sonoma 14."
     ],
     [
       "Quais permissões são necessárias?",
-      "Acessibilidade permite os comandos globais configurados e a restauração das janelas. A permissão de troca de telas permite alternar mesas. Algumas ações também exigem automação de Eventos do Sistema. A gravação de tela é opcional e só é solicitada ao permitir prévias."
+      [
+        "Acessibilidade (“Controle do Dispositivo e Acesso a Dados” no macOS 27.0–27.2, “Ignorar Proteção do Sistema e dos Apps” no macOS 27.3 ou posterior) permite os comandos globais configurados e a restauração das janelas. A permissão de troca de telas permite alternar mesas. Algumas ações também exigem automação de Eventos do Sistema. A gravação de tela é opcional e só é solicitada ao permitir prévias.",
+        "No macOS 27.3 ou posterior, adicione o Sideby em “Ignorar Proteção do Sistema e dos Apps” e permita-o no Mac inteiro em vez de escolher apps. O macOS avisa que um app assim pode controlar o Mac e ver o que você digita. O Sideby usa esse acesso apenas para seus atalhos, para trocar de Space e para devolver as janelas aos lugares salvos. Ele não registra nem envia o que você digita."
+      ]
     ],
     [
       "Onde ficam as prévias das telas?",
@@ -74,7 +77,7 @@
   "video_download": "Baixar vídeo",
   "support_label": "☕ Me pague um café",
   "availability_title": "Sideby for Mac",
-  "availability_text": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado em um M1 Pro com macOS 27.2.1. Não foi executado no Sonoma 14. Disponível em inglês, coreano, japonês, chinês tradicional, chinês simplificado, espanhol da América Latina, português do Brasil, alemão, francês e italiano.",
+  "availability_text": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado em um M1 Pro com macOS 27.3. Não foi executado no Sonoma 14. Disponível em inglês, coreano, japonês, chinês tradicional, chinês simplificado, espanhol da América Latina, português do Brasil, alemão, francês e italiano.",
   "nav_pricing": "Preço",
   "pricing_intro": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
   "price": "US$12.99",

@@ -40,7 +40,12 @@ the menu's English entry and every link from a translated page to an English pag
 carry it. Translated pages never redirect.
 
 Pages quote the app's controls with the exact strings the app shows in that
-language and name macOS features the way macOS does in that language. German,
+language and name macOS features the way macOS does in that language. The
+control permission is Accessibility, but macOS 27.0–27.2 lists it as Device
+Control and Data Access and macOS 27.3 and later as System & App Protection
+Override, where Sideby must be allowed for the whole Mac. The setup step, the
+permissions answer and the support page name both lists, and `check_site.py`
+requires them. A FAQ answer can be a list of paragraphs. German,
 French, Simplified Chinese and Italian policies carry a `translation_note`
 saying the English text governs; the build puts it at the top of each policy
 page with a link to the English page that opts out of the redirect.

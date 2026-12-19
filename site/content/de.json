@@ -15,7 +15,7 @@
   "steps": [
     [
       "Zugriff erlauben.",
-      "Folge der Anleitung, um den Zugriff auf Bedienungshilfen und „Bildschirmwechsel“ zu erlauben. Wähle „Vorschauen erlauben“, wenn du Miniaturen deiner Bildschirme sehen möchtest."
+      "Folge der Anleitung, um den Zugriff auf Bedienungshilfen (ab macOS 27.3 „Umgehen von Schutzfunktionen für System und Apps“) und „Bildschirmwechsel“ zu erlauben. Wähle „Vorschauen erlauben“, wenn du Miniaturen deiner Bildschirme sehen möchtest."
     ],
     [
       "Aktuelle Konfiguration sichern.",
@@ -44,11 +44,14 @@
     ],
     [
       "Welche Macs werden unterstützt?",
-      "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt."
+      "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.3 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt."
     ],
     [
       "Welche Berechtigungen sind nötig?",
-      "Bedienungshilfen werden für konfigurierte globale Eingaben und die Wiederherstellung von Fensterlayouts verwendet. Der Zugriff für „Bildschirmwechsel“ erlaubt Wechsel zwischen Schreibtischen; manche Wege benötigen zusätzlich die Automation für „System-Events“. Bildschirmaufnahme ist optional und wird über „Vorschauen erlauben“ angefragt."
+      [
+        "Bedienungshilfen (unter macOS 27.0–27.2 „Gerätesteuerung und Datenzugriff“, ab macOS 27.3 „Umgehen von Schutzfunktionen für System und Apps“) werden für konfigurierte globale Eingaben und die Wiederherstellung von Fensterlayouts verwendet. Der Zugriff für „Bildschirmwechsel“ erlaubt Wechsel zwischen Schreibtischen; manche Wege benötigen zusätzlich die Automation für „System-Events“. Bildschirmaufnahme ist optional und wird über „Vorschauen erlauben“ angefragt.",
+        "Füge Sideby ab macOS 27.3 unter „Umgehen von Schutzfunktionen für System und Apps“ hinzu und erlaube den Zugriff für deinen ganzen Mac, statt Apps auszuwählen. macOS warnt, dass eine solche App deinen Mac steuern und Tastatureingaben sehen kann. Sideby nutzt diesen Zugriff nur für seine Kurzbefehle, zum Wechseln von Spaces und um Fenster an ihre gesicherte Position zurückzubringen. Was du tippst, wird weder aufgezeichnet noch gesendet."
+      ]
     ],
     [
       "Wo werden Bildschirmvorschauen gespeichert?",
@@ -74,7 +77,7 @@
   "video_download": "Video herunterladen",
   "support_label": "☕ Lad mich auf einen Kaffee ein",
   "availability_title": "Sideby für Mac",
-  "availability_text": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.2.1 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, vereinfachtes Chinesisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch und Italienisch.",
+  "availability_text": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Diese Version wurde auf einem M1 Pro mit macOS 27.3 getestet. Unter Sonoma 14 wurde sie noch nicht ausgeführt. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, vereinfachtes Chinesisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch und Italienisch.",
   "nav_pricing": "Preis",
   "pricing_intro": "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung.",
   "price": "US$12.99",

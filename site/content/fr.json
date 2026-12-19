@@ -15,7 +15,7 @@
   "steps": [
     [
       "Autoriser l’accès.",
-      "Suivez le guide pour accorder l’accès Accessibilité et « Changement de Space ». Choisissez « Autoriser les aperçus » si vous voulez des vignettes des écrans."
+      "Suivez le guide pour accorder l’accès Accessibilité (« Ignorer les protections du système et des apps » sous macOS 27.3 ou version ultérieure) et « Changement de Space ». Choisissez « Autoriser les aperçus » si vous voulez des vignettes des écrans."
     ],
     [
       "Enregistrer la configuration actuelle.",
@@ -44,11 +44,14 @@
     ],
     [
       "Quels Mac sont pris en charge ?",
-      "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14."
+      "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.3. Elle n’a pas été exécutée sous Sonoma 14."
     ],
     [
       "Quelles autorisations sont nécessaires ?",
-      "L’Accessibilité permet la saisie globale configurée et la restauration des dispositions de fenêtres. L’accès « Changement de Space » permet les transitions entre bureaux ; certains chemins nécessitent aussi l’Automatisation d’Évènements système. L’Enregistrement de l’écran est facultatif et demandé via « Autoriser les aperçus »."
+      [
+        "L’Accessibilité (« Contrôle de l’appareil et accès aux données » sous macOS 27.0 à 27.2, « Ignorer les protections du système et des apps » sous macOS 27.3 ou version ultérieure) permet la saisie globale configurée et la restauration des dispositions de fenêtres. L’accès « Changement de Space » permet les transitions entre bureaux ; certains chemins nécessitent aussi l’Automatisation d’Évènements système. L’Enregistrement de l’écran est facultatif et demandé via « Autoriser les aperçus ».",
+        "Sous macOS 27.3 ou version ultérieure, ajoutez Sideby dans « Ignorer les protections du système et des apps » et autorisez-le pour tout votre Mac au lieu de choisir des apps. macOS avertit qu’une telle app peut contrôler votre Mac et voir les touches que vous tapez. Sideby n’utilise cet accès que pour ses raccourcis, le changement de Space et la remise en place des fenêtres là où vous les avez enregistrées. Il n’enregistre ni n’envoie ce que vous tapez."
+      ]
     ],
     [
       "Où sont stockés les aperçus d’écran ?",
@@ -74,7 +77,7 @@
   "video_download": "Télécharger la vidéo",
   "support_label": "☕ Offrez-moi un café",
   "availability_title": "Sideby pour Mac",
-  "availability_text": "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.2.1. Elle n’a pas été exécutée sous Sonoma 14. Langues de l’app : anglais, coréen, japonais, chinois traditionnel, chinois simplifié, espagnol d’Amérique latine, portugais du Brésil, allemand, français et italien.",
+  "availability_text": "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Cette version a été testée sur un M1 Pro sous macOS 27.3. Elle n’a pas été exécutée sous Sonoma 14. Langues de l’app : anglais, coréen, japonais, chinois traditionnel, chinois simplifié, espagnol d’Amérique latine, portugais du Brésil, allemand, français et italien.",
   "nav_pricing": "Tarifs",
   "pricing_intro": "Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement. Sans carte ni prélèvement automatique.",
   "price": "US$12.99",

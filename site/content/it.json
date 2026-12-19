@@ -15,7 +15,7 @@
   "steps": [
     [
       "Consenti l’accesso.",
-      "Segui la guida per Accessibilità e per l’accesso “Cambio schermata”. Scegli “Consenti anteprime” se vuoi le miniature degli schermi."
+      "Segui la guida per Accessibilità (“Ignora protezioni di sistema e app” su macOS 27.3 o versione successiva) e per l’accesso “Cambio schermata”. Scegli “Consenti anteprime” se vuoi le miniature degli schermi."
     ],
     [
       "Salva configurazione attuale.",
@@ -44,11 +44,14 @@
     ],
     [
       "Quali Mac sono supportati?",
-      "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14."
+      "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.3. Non è stata eseguita su Sonoma 14."
     ],
     [
       "Quali permessi servono?",
-      "Accessibilità serve per l’input globale configurato e per il ripristino del layout delle finestre. L’accesso “Cambio schermata” consente le transizioni tra scrivanie; alcuni percorsi richiedono anche l’Automazione per Eventi di sistema. Registrazione schermo è facoltativa e viene richiesta tramite “Consenti anteprime”."
+      [
+        "Accessibilità (“Controllo del dispositivo e accesso ai dati” su macOS 27.0–27.2, “Ignora protezioni di sistema e app” su macOS 27.3 o versione successiva) serve per l’input globale configurato e per il ripristino del layout delle finestre. L’accesso “Cambio schermata” consente le transizioni tra scrivanie; alcuni percorsi richiedono anche l’Automazione per Eventi di sistema. Registrazione schermo è facoltativa e viene richiesta tramite “Consenti anteprime”.",
+        "Su macOS 27.3 o versione successiva, aggiungi Sideby in “Ignora protezioni di sistema e app” e consentilo per tutto il Mac invece di scegliere le app. macOS avvisa che un’app di questo tipo può controllare il Mac e vedere i tasti premuti. Sideby usa questo accesso solo per le sue scorciatoie, per cambiare spazio e per riportare le finestre dove le hai salvate. Non registra né invia ciò che digiti."
+      ]
     ],
     [
       "Dove vengono salvate le anteprime degli schermi?",
@@ -74,7 +77,7 @@
   "video_download": "Scarica il video",
   "support_label": "☕ Offrimi un caffè",
   "availability_title": "Sideby per Mac",
-  "availability_text": "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.2.1. Non è stata eseguita su Sonoma 14. Lingue dell’app: inglese, coreano, giapponese, cinese tradizionale, cinese semplificato, spagnolo latinoamericano, portoghese brasiliano, tedesco, francese e italiano.",
+  "availability_text": "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Questa versione è stata testata su un M1 Pro con macOS 27.3. Non è stata eseguita su Sonoma 14. Lingue dell’app: inglese, coreano, giapponese, cinese tradizionale, cinese semplificato, spagnolo latinoamericano, portoghese brasiliano, tedesco, francese e italiano.",
   "nav_pricing": "Prezzo",
   "pricing_intro": "Prova tutte le funzioni per sette giorni dal primo avvio. Nessuna carta, nessun addebito automatico.",
   "price": "US$12.99",

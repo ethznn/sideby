@@ -40,6 +40,20 @@ app_simplified_chinese = {
     'es-419': 'chino simplificado', 'pt-BR': 'chinês simplificado', 'zh-Hans': '简体中文',
     'de': 'vereinfachtes Chinesisch', 'fr': 'chinois simplifié', 'it': 'cinese semplificato',
 }
+# The control permission's list names on macOS 27.0–27.2 and 27.3 or later (docs/l10n/glossary.md
+# in the app repository). Accessibility alone sends 27.3 users to the assistive-technology list.
+control_lists = {
+    'en': ('Device Control and Data Access', 'System & App Protection Override'),
+    'ko': ('기기 제어 및 데이터 접근', '시스템 및 앱 보호 기능 오버라이드'),
+    'ja': ('デバイスの制御とデータへのアクセス', 'システムとアプリの保護の上書き'),
+    'zh-Hant': ('裝置控制和資料取用', '覆蓋系統與App防護'),
+    'zh-Hans': ('设备控制和数据访问', '系统与App保护覆盖'),
+    'es-419': ('Control de dispositivos y acceso a los datos', 'Anular protección del sistema y de las apps'),
+    'pt-BR': ('Controle do Dispositivo e Acesso a Dados', 'Ignorar Proteção do Sistema e dos Apps'),
+    'de': ('Gerätesteuerung und Datenzugriff', 'Umgehen von Schutzfunktionen für System und Apps'),
+    'fr': ('Contrôle de l’appareil et accès aux données', 'Ignorer les protections du système et des apps'),
+    'it': ('Controllo del dispositivo e accesso ai dati', 'Ignora protezioni di sistema e app'),
+}
 prefixes = {code: ('' if code == 'en' else code.lower() + '/') for code in languages}
 expected = {'404.html', '.nojekyll', 'sitemap.xml', 'robots.txt','assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
 expected.update(prefix + 'index.html' for prefix in prefixes.values())
@@ -112,6 +126,9 @@ for language, prefix in prefixes.items():
     assert page.find('details', id='privacy')
     assert page.find('p', **{'class': 'availability'})
     assert app_simplified_chinese[language] in text, 'List Simplified Chinese among the app languages'
+    visible = ''.join(page.text)
+    assert all(name in visible for name in control_lists[language]), 'Name the control list macOS 27 shows'
+    assert visible.count(control_lists[language][1]) >= 2, 'The setup step and the permissions answer name the macOS 27.3 list'
     assert page.find('section', **{'class': 'hero'}), 'site.js sends English home visitors to their language by .hero'
     assert all(claim not in text.lower() for claim in ['free &amp; open source', 'free, open-source', '무료 오픈소스', 'mit license'])
     assert 'aggregateRating' not in app and 'review' not in app, 'Only publish actual reviews'
@@ -239,6 +256,9 @@ for language, prefix in prefixes.items():
                     assert any(a.get('id') == parsed.fragment for _, a in Page(target.read_text()).tags)
         for destination in policy_slugs:
             assert page.find('a', href=parsed_base.path + prefix + destination + '/')
+        if slug == 'support':
+            visible = ''.join(page.text)
+            assert all(name in visible for name in control_lists[language]), 'Installation help names the control list macOS 27 shows'
         assert not any('/releases' in a.get('href','') or urlparse(a.get('href','')).path.lower().endswith(('.dmg','.pkg','.zip')) for a in page.find('a'))
         print(f'PASS {language}/{slug}: readable policy, canonical, language switching, navigation and support')
 urls = [node.text for node in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]

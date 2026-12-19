@@ -15,7 +15,7 @@
   "steps": [
     [
       "Allow access.",
-      "Follow the guide for Accessibility and Screen Switching access. Choose Allow previews if you want screen thumbnails."
+      "Follow the guide for Accessibility (System & App Protection Override on macOS 27.3 and later) and Screen Switching access. Choose Allow previews if you want screen thumbnails."
     ],
     [
       "Save current setup.",
@@ -44,11 +44,14 @@
     ],
     [
       "Which Macs are supported?",
-      "Requires an Apple silicon Mac running macOS 14 or later. This release was tested on an M1 Pro running macOS 27.2.1. It has not been run on Sonoma 14."
+      "Requires an Apple silicon Mac running macOS 14 or later. This release was tested on an M1 Pro running macOS 27.3. It has not been run on Sonoma 14."
     ],
     [
       "Which permissions are needed?",
-      "Accessibility supports configured global input and window-layout restoration. Screen Switching access permits desktop transitions; some paths also need System Events Automation. Screen Recording is optional and requested through Allow previews."
+      [
+        "Accessibility (Device Control and Data Access on macOS 27.0–27.2, System & App Protection Override on macOS 27.3 and later) supports configured global input and window-layout restoration. Screen Switching access permits desktop transitions; some paths also need System Events Automation. Screen Recording is optional and requested through Allow previews.",
+        "On macOS 27.3 and later, add Sideby to System & App Protection Override and allow it for your whole Mac, not only for chosen apps. macOS warns that such an app can control your Mac and see keystrokes. Sideby uses this access only for its shortcuts, switching Spaces and putting windows back where you saved them. It doesn't record or send what you type."
+      ]
     ],
     [
       "Where are screen previews stored?",
@@ -74,7 +77,7 @@
   "video_download": "Download video",
   "support_label": "☕ Buy me a coffee",
   "availability_title": "Sideby for Mac",
-  "availability_text": "Requires an Apple silicon Mac running macOS 14 or later. This release was tested on an M1 Pro running macOS 27.2.1. It has not been run on Sonoma 14. App languages: English, Korean, Japanese, Traditional Chinese, Simplified Chinese, Latin American Spanish, Brazilian Portuguese, German, French and Italian.",
+  "availability_text": "Requires an Apple silicon Mac running macOS 14 or later. This release was tested on an M1 Pro running macOS 27.3. It has not been run on Sonoma 14. App languages: English, Korean, Japanese, Traditional Chinese, Simplified Chinese, Latin American Spanish, Brazilian Portuguese, German, French and Italian.",
   "nav_pricing": "Pricing",
   "pricing_intro": "Try all features for seven days from first launch. No card or automatic charge.",
   "price": "US$12.99",
