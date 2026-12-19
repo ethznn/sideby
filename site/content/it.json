@@ -264,6 +264,8 @@
     ]
   ],
   "compare_note": "* Il comportamento predefinito di macOS: ogni schermo ha le sue scrivanie.",
+  "og_line": "Configurazioni salvate che cambiano tutti gli schermi insieme e rimettono a posto le finestre.",
+  "og_alt": "Sideby: configurazioni salvate che cambiano tutti gli schermi insieme e rimettono a posto le finestre. Accanto, la galleria di Sideby con configurazioni di esempio.",
   "download_page": {
     "title": "Scarica Sideby",
     "description": "Scarica la prova di Sideby per Mac, installala in tre passaggi e scopri cosa chiede macOS 27.3 prima di consentire l’accesso.",

@@ -128,6 +128,9 @@ for language in languages:
     for extension in ['png', 'mp4']:
         values[f'switch_{extension}_version'] = media(f'switch-{media_lang}', extension)
     values['icon_version'] = media('icon', 'png')
+    # The link preview: product name, one line and the gallery, drawn for each language.
+    og_name = 'og-' + language.lower()
+    values['og_image'] = f'{base}assets/sideby-{og_name}.png?v={media(og_name, "png")}'
     values['download_icon'] = download_icon
     values['review_demo_link'] = ''
     if 'review_demo_label' in content:

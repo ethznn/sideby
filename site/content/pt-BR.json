@@ -264,6 +264,8 @@
     ]
   ],
   "compare_note": "* Padrão do macOS: cada monitor mantém suas próprias mesas.",
+  "og_line": "Disposições salvas que trocam todas as telas de uma vez e devolvem as janelas ao lugar.",
+  "og_alt": "Sideby: disposições salvas que trocam todas as telas de uma vez e devolvem as janelas ao lugar. Ao lado, a galeria do Sideby com disposições de exemplo.",
   "download_page": {
     "title": "Baixar o Sideby",
     "description": "Baixe o teste do Sideby para Mac, instale em três passos e veja o que o macOS 27.3 pergunta antes de você permitir o acesso.",

@@ -264,6 +264,8 @@
     ]
   ],
   "compare_note": "* macOS 默认设置：每台显示器各有自己的桌面。",
+  "og_line": "保存的配置，\n让所有显示器\n一起切换，\n窗口也回到原位。",
+  "og_alt": "Sideby：保存的配置，让所有显示器一起切换，窗口也回到原位。旁边是显示示例配置的 Sideby 图库。",
   "download_page": {
     "title": "下载 Sideby",
     "description": "下载 Mac 版 Sideby 试用版，三步完成安装，并在允许访问前先了解 macOS 27.3 会询问什么。",

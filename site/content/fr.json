@@ -264,6 +264,8 @@
     ]
   ],
   "compare_note": "* Comportement par défaut de macOS : chaque écran garde ses propres bureaux.",
+  "og_line": "Des configurations enregistrées qui changent tous vos écrans à la fois et remettent vos fenêtres en place.",
+  "og_alt": "Sideby : des configurations enregistrées qui changent tous vos écrans à la fois et remettent vos fenêtres en place. À côté, la galerie de Sideby avec des configurations d’exemple.",
   "download_page": {
     "title": "Télécharger Sideby",
     "description": "Téléchargez l’essai de Sideby pour Mac, installez-le en trois étapes et découvrez ce que demande macOS 27.3 avant d’autoriser l’accès.",

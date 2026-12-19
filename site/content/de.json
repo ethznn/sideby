@@ -264,6 +264,8 @@
     ]
   ],
   "compare_note": "* Standard in macOS: Jedes Display hat eigene Schreibtische.",
+  "og_line": "Gesicherte Konfigurationen wechseln alle Displays gleichzeitig – und deine Fenster kehren zurück.",
+  "og_alt": "Sideby: Gesicherte Konfigurationen wechseln alle Displays gleichzeitig – und deine Fenster kehren zurück. Daneben die Galerie von Sideby mit Beispielkonfigurationen.",
   "download_page": {
     "title": "Sideby laden",
     "description": "Lade die Testversion von Sideby für den Mac, installiere sie in drei Schritten und erfahre vorab, was macOS 27.3 fragt, bevor du Zugriff erlaubst.",

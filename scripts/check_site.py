@@ -64,6 +64,7 @@ policy_slugs = ['terms', 'refunds', 'privacy', 'support']
 # Download, checkout and thank-you pages exist in every language but stay out of search and the sitemap.
 utility_slugs = ['download', 'buy', 'thanks']
 expected.add('assets/sideby-review-demo-ko.mp4')
+expected.update(f'assets/sideby-og-{code.lower()}.png' for code in languages)
 expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs + utility_slugs)
 actual = {str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
 assert actual == expected, f'Unexpected deployment files: {actual ^ expected}'
@@ -138,8 +139,14 @@ for language, prefix in prefixes.items():
     description = page.find('meta', name='description')[0]['content']
     assert len(description) > 50; descriptions.append(description)
     assert page.find('meta', property='og:url', content=canonical)
-    film_hash = hashlib.sha256((root / f'assets/sideby-switch-{media_lang}.png').read_bytes()).hexdigest()[:12]
-    assert page.find('meta', property='og:image', content=base + f'assets/sideby-switch-{media_lang}.png?v={film_hash}')
+    # The link preview is the 1200×630 image drawn for this language.
+    og_asset = f'assets/sideby-og-{language.lower()}.png'
+    og_hash = hashlib.sha256((root / og_asset).read_bytes()).hexdigest()[:12]
+    og_image = base + f'{og_asset}?v={og_hash}'
+    assert page.find('meta', property='og:image', content=og_image) and page.find('meta', name='twitter:image', content=og_image)
+    assert (root / og_asset).read_bytes()[16:24] == (1200).to_bytes(4, 'big') + (630).to_bytes(4, 'big'), 'The preview image is 1200×630'
+    assert page.find('meta', property='og:image:width', content='1200') and page.find('meta', property='og:image:height', content='630')
+    assert page.find('meta', property='og:image:alt')[0]['content'] and page.find('meta', name='twitter:image:alt')
     assert page.find('meta', name='twitter:card', content='summary_large_image')
     assert not page.find('meta', name='robots', content='noindex')
     assert 'noindex' not in text.lower()

@@ -265,6 +265,8 @@
     ]
   ],
   "compare_note": "* macOS 기본 설정에서는 모니터마다 데스크탑이 따로 있습니다.",
+  "og_line": "저장한 구성 하나로 모든 디스플레이가 한 번에, 창도 제자리로.",
+  "og_alt": "Sideby: 저장한 구성 하나로 모든 디스플레이가 한 번에, 창도 제자리로. 옆에 예시 구성이 담긴 Sideby 갤러리.",
   "download_page": {
     "title": "Sideby 다운로드",
     "description": "Mac용 Sideby 체험판을 내려받아 세 단계로 설치하고, 접근을 허용하기 전에 macOS 27.3이 무엇을 묻는지 확인하세요.",

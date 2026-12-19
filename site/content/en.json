@@ -264,6 +264,8 @@
     ]
   ],
   "compare_note": "* The macOS default: each display keeps its own desktops.",
+  "og_line": "Saved setups that switch every display at once and put your windows back.",
+  "og_alt": "Sideby: saved setups that switch every display at once and put your windows back. Beside it, Sideby’s gallery with sample setups.",
   "download_page": {
     "title": "Download Sideby",
     "description": "Download the Sideby trial for Mac, install it in three steps and see what macOS 27.3 asks before you allow access.",

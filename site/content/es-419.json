@@ -264,6 +264,8 @@
     ]
   ],
   "compare_note": "* Ajuste predeterminado de macOS: cada pantalla mantiene sus propios escritorios.",
+  "og_line": "Disposiciones guardadas que cambian todas tus pantallas a la vez y devuelven tus ventanas a su lugar.",
+  "og_alt": "Sideby: disposiciones guardadas que cambian todas tus pantallas a la vez y devuelven tus ventanas a su lugar. Al lado, la galería de Sideby con disposiciones de ejemplo.",
   "download_page": {
     "title": "Descargar Sideby",
     "description": "Descarga la prueba de Sideby para Mac, instálala en tres pasos y conoce lo que pregunta macOS 27.3 antes de permitir el acceso.",
