@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import html
 import json
+import re
 import shutil
 from functools import lru_cache
 from pathlib import Path
@@ -84,6 +85,13 @@ unpublished = {
 def locale_path(code):
     return '' if code == 'en' else code.lower() + '/'
 
+def guides(code):
+    # Guides answer one search question each. They are written in English first; a translation goes
+    # in site/guides/<language>/ under the same name. Each one is indexed and listed in the sitemap.
+    folder = ROOT / 'site/guides' / code
+    return [(locale_path(code) + 'guides/' + source.stem + '/', json.loads(source.read_text()))
+            for source in sorted(folder.glob('*.json'))] if folder.is_dir() else []
+
 def alternates(suffix=''):
     return '\n'.join(
         f'<link rel="alternate" hreflang="{code}" href="{esc(base + prefix + suffix)}">'
@@ -122,7 +130,9 @@ for language in languages:
                   media_lang=media_lang, og_locale=languages[language][1], alternates=alternates(),
                   og_alternates='\n'.join(f'<meta property="og:locale:alternate" content="{locale}">'
                                           for code, (_, locale) in languages.items() if code != language),
-                  language_picker=language_picker(language, content['language_label']))
+                  language_picker=language_picker(language, content['language_label']),
+                  guide_links=''.join(f'<a href="{parsed.path}{guide_path}">{esc(guide["link_label"])}</a>'
+                                      for guide_path, guide in guides(language)))
     for stem in screenshots:
         values[f'{stem}_image_version'] = media(f'{stem}-{media_lang}', 'png')
     for extension in ['png', 'mp4']:
@@ -292,6 +302,69 @@ for language in languages:
         target = output / prefix / slug
         target.mkdir(parents=True, exist_ok=True)
         (target / 'index.html').write_text(page_template.substitute(values))
+guide_template = Template((ROOT / 'site/guide.html').read_text())
+def inline(text):
+    # Guide text is escaped, then may use **bold** and [^n] for numbered source n.
+    text = esc(text, quote=False)
+    text = re.sub(r'\[\^(\d+)\]', r'<sup class="ref"><a href="#source-\1" aria-label="Source \1">\1</a></sup>', text)
+    text = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
+    return text
+def plain(text):
+    return re.sub(r'\[\^\d+\]', '', text).replace('**', '')
+def guide_block(block):
+    if isinstance(block, str):
+        return f'<p>{inline(block)}</p>'
+    if 'list' in block:
+        return '<ul>' + ''.join(f'<li>{inline(item)}</li>' for item in block['list']) + '</ul>'
+    return '<ol class="guide-steps">' + ''.join(f'<li>{inline(item)}</li>' for item in block['steps']) + '</ol>'
+guide_paths = []
+for language in languages:
+    content = json.loads((ROOT / f'site/content/{language}.json').read_text())
+    policies = json.loads((ROOT / f'site/policies/{language}.json').read_text())
+    prefix = locale_path(language)
+    home = parsed.path + prefix
+    for path, guide in guides(language):
+        guide_paths.append(path)
+        sections = ''.join(f'<section id="{esc(section["id"], quote=True)}"><h2>{esc(section["title"])}</h2>'
+                           + ''.join(guide_block(block) for block in section['blocks']) + '</section>'
+                           for section in guide['sections'])
+        cta = guide['cta']
+        body = (''.join(f'<p class="guide-lede">{inline(text)}</p>' for text in guide['intro']) + sections
+                + f'<aside class="guide-cta" aria-labelledby="try-title"><h2 id="try-title">{esc(cta["title"])}</h2><p>{esc(cta["text"])}</p>'
+                f'<div class="ctas"><a class="btn primary" href="{home}download/" data-carry>{download_icon}{esc(cta["download"])}</a>'
+                f'<a class="btn ghost" href="{home}#pricing">{esc(cta["pricing"])}</a></div></aside>'
+                + f'<section id="questions"><h2>{esc(guide["faq_title"])}</h2>'
+                + ''.join(f'<h3>{esc(question)}</h3><p>{inline(answer)}</p>' for question, answer in guide['faqs']) + '</section>'
+                + f'<section id="sources" class="guide-sources"><h2>{esc(guide["sources_title"])}</h2><ol>'
+                + ''.join(f'<li id="source-{number}">{esc(label)} <a href="{esc(url, quote=True)}">{esc(url)}</a></li>'
+                          for number, (label, url) in enumerate(guide['sources'], 1)) + '</ol></section>')
+        canonical = base + path
+        og_name = 'og-' + language.lower()
+        og_image = f'{base}assets/sideby-{og_name}.png?v={media(og_name, "png")}'
+        graph = {'@context': 'https://schema.org', '@graph': [
+            {'@type': 'Article', '@id': canonical + '#article', 'headline': guide['heading'], 'description': guide['description'],
+             'inLanguage': language, 'datePublished': guide['published'], 'dateModified': guide['published'],
+             'mainEntityOfPage': canonical, 'image': og_image,
+             'author': {'@type': 'Organization', 'name': 'Sideby', 'url': base},
+             'publisher': {'@type': 'Organization', 'name': 'A GROVE'}, 'about': {'@id': base + '#app'}},
+            {'@type': 'FAQPage', '@id': canonical + '#questions', 'inLanguage': language,
+             'mainEntity': [{'@type': 'Question', 'name': question,
+                             'acceptedAnswer': {'@type': 'Answer', 'text': plain(answer)}} for question, answer in guide['faqs']]},
+        ]}
+        values = dict(lang=language, title=esc(guide['title']), heading=esc(guide['heading'], quote=True),
+                      description=esc(guide['description'], quote=True), canonical=canonical,
+                      og_locale=languages[language][1], og_image=og_image, og_alt=esc(content['og_alt'], quote=True),
+                      structured_data=json.dumps(graph, ensure_ascii=False).replace('<', '\\u003c'),
+                      base_path=parsed.path, home_path=home, download_url=home + 'download/',
+                      style_version=style_version, script_version=script_version, icon_version=media('icon', 'png'),
+                      skip=esc(content['skip']), nav_pricing=esc(content['nav_pricing']), header_cta=esc(content['header_cta']),
+                      eyebrow=esc(guide['eyebrow']), updated=esc(guide['updated']), disclosure=esc(guide['disclosure']),
+                      body=body, legal_nav=esc(content['legal_nav']), publisher=esc(content['publisher']),
+                      policy_links=''.join(f'<a href="{home}{key}/">{esc(value["title"])}</a>' for key, value in policies['pages'].items()))
+        target = output / path
+        target.mkdir(parents=True, exist_ok=True)
+        (target / 'index.html').write_text(guide_template.substitute(values))
+site_paths += guide_paths
 for filename in ['style.css', 'site.js']:
     shutil.copyfile(ROOT / 'site' / filename, assets / filename)
 (output / '.nojekyll').write_text('')

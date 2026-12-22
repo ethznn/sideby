@@ -1,0 +1,100 @@
+{
+  "title": "Switch Spaces on All Displays at Once on a Mac — Sideby",
+  "heading": "How to switch Spaces on all displays at once on a Mac",
+  "description": "macOS switches each display's Spaces on its own. What the built-in settings can do, what they cost, and when an app like Sideby helps.",
+  "link_label": "Guide: switch Spaces on all displays",
+  "eyebrow": "GUIDE",
+  "published": "2026-12-22",
+  "updated": "Updated 22 December 2026",
+  "disclosure": "This page is published by Sideby, which makes one of the apps mentioned below. The built-in options come first.",
+  "intro": [
+    "With more than one display, macOS changes Spaces one display at a time. Press Control–Right Arrow and one screen moves; the others stay put. That gets tedious when one task spans your displays and you want all of it to change together. Here is what macOS can do on its own, what it costs, and where an app comes in."
+  ],
+  "sections": [
+    {
+      "id": "default",
+      "title": "What macOS does by default",
+      "blocks": [
+        "Each display keeps its own set of Spaces while **Displays have separate Spaces** is turned on in System Settings > Desktop & Dock, under Mission Control.[^1] The usual ways to change Spaces then act on one display at a time:",
+        {"list": [
+          "**Control–Left Arrow or Control–Right Arrow**, or a swipe left or right with three or four fingers on a trackpad.[^3]",
+          "**Mission Control**: move the pointer to the top edge of the screen and click a Space in the Spaces bar.[^3]"
+        ]}
+      ]
+    },
+    {
+      "id": "turn-off",
+      "title": "Option 1: Turn off “Displays have separate Spaces”",
+      "blocks": [
+        "With the setting off, all displays share one set of Spaces, so switching changes every display at once.[^2] It is the only built-in way to get that, and it changes more than switching:",
+        {"list": [
+          "The menu bar and Dock appear only on the main display.[^1][^2]",
+          "A full-screen app blanks the other displays.[^2]",
+          "Split View on other displays and Stage Manager are no longer available.[^1][^2]",
+          "A window can sit across two displays, which some people want.[^2]",
+          "You have to log out and back in for the change to take effect.[^2]"
+        ]}
+      ]
+    },
+    {
+      "id": "pin",
+      "title": "Option 2: Keep separate Spaces, pin what should stay",
+      "blocks": [
+        "Sometimes the real wish is narrower: one app, such as chat or music, should be there in every Space. Leave the setting on, Control-click that app's icon in the Dock, choose Options, then under Assign To choose **All Desktops**.[^3] Displays still switch separately, but you may not need more."
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "When an app is needed",
+      "blocks": [
+        "If you want to keep separate Spaces and still switch several displays together, macOS has no setting for it. Apps take one of two approaches.",
+        "**Apps that work with macOS Spaces** switch the Spaces you already have, one per display, as a group. Deskspace saves a group with one Space on each display and switches them with one click; this needs macOS 26.6 or later.[^4] Scopo links one Space per display, so when one comes up the others follow.[^5] SpacesSync was an invite-only beta when we checked.[^6] Sideby, described below, works this way too.",
+        "**Apps that replace Spaces with their own workspaces** are free and open source. FlashSpace is “designed to enhance and replace native macOS Spaces”: switching to a workspace shows its apps and hides the others, and each display switches on its own.[^7] AeroSpace is a tiling window manager, in public beta, that “employs its own emulation of virtual workspaces”.[^8] If you want keyboard-driven or tiling workspaces, look at these first."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "How Sideby does it",
+      "blocks": [
+        "Sideby is a menu bar app for Apple silicon Macs with macOS 14 or later. A saved setup remembers which Space each display is on and where your open windows are, and brings both back.",
+        {"steps": [
+          "Arrange your displays for a task. Hold **⌥⇧Space** and choose **Save current setup**. Sideby records the Space on each display and the position, size and front-to-back order of open windows.",
+          "Later, hold ⌥⇧Space and click that setup's picture, or press its shortcut (⌥⇧1 to ⌥⇧9, then ⌥⇧0). Every display in the setup switches, then the saved windows go back where they were."
+        ]},
+        "You can also connect Spaces by hand in Settings → Space connections, opened from the menu bar.",
+        "It helps on a single display too. On one large monitor, setups can hold different window layouts, so the same desktop can switch between a wide design canvas and documents side by side.",
+        "What it does not do:",
+        {"list": [
+          "Reopen apps, documents or browser tabs, or pull windows out of another Space.",
+          "Restore layouts with Stage Manager on. Layouts restore on ordinary desktops; full-screen app Spaces switch without window restore."
+        ]},
+        "Sideby uses a private macOS API (SkyLight) to read and switch Spaces, with no changes to System Integrity Protection. This release was tested on macOS 27.3 (M1 Pro); it has not been run on macOS 14 Sonoma. The app is available in 10 languages."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Try Sideby",
+    "text": "US$12.99 once, no subscription. Try every feature for seven days from first launch, with no card or automatic charge.",
+    "download": "Download free trial",
+    "pricing": "See pricing"
+  },
+  "faq_title": "Questions",
+  "faqs": [
+    ["Can a Mac switch Spaces on all displays at once without extra software?", "Only by turning off “Displays have separate Spaces”. Then the menu bar and Dock show only on the main display, a full-screen app blanks the other displays, and Stage Manager is unavailable.[^1][^2]"],
+    ["Do I need to turn off System Integrity Protection?", "Not for Sideby. Some older Spaces tools needed a system change: TotalSpaces2 is listed for Intel Macs with macOS 10.9–11.0 and requires a system tweak on 10.11–11.0.[^9]"],
+    ["Does Sideby reopen my apps when I switch?", "No. It switches Spaces and moves windows that are already open. If you closed a window, Sideby puts the rest back and tells you what it restored."],
+    ["Which permissions does Sideby ask for?", "Accessibility (Device Control and Data Access on macOS 27.0–27.2, System & App Protection Override on macOS 27.3 and later) for its shortcuts and for putting windows back, and Screen Switching access to change Spaces. Screen Recording is optional and only used for previews. On macOS 27.3 and later, macOS warns that such an app can control your Mac and see keystrokes; Sideby doesn't record or send what you type."]
+  ],
+  "sources_title": "Sources (checked 22 December 2026)",
+  "sources": [
+    ["Apple, “Change Desktop & Dock settings on Mac”: Mission Control, “Displays have separate Spaces”.", "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac"],
+    ["MacMost, “Macs With Two+ Displays: Choose Windows Across Displays or Separate Spaces” (28 May 2025).", "https://macmost.com/macs-with-two-displays-choose-windows-across-displays-or-separate-spaces.html"],
+    ["Apple, “Work in multiple spaces on Mac”.", "https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/mac"],
+    ["Deskspace home page, “Groups and multiple displays”.", "https://deskspaceapp.com/"],
+    ["Scopo, “Linked Spaces across displays” (4 September 2026).", "https://scopo.app/blog/linked-spaces-across-displays"],
+    ["SpacesSync home page: “Beta · invite only”.", "https://spacessync.app/"],
+    ["FlashSpace README (GPL-3.0).", "https://github.com/wojciech-kulik/FlashSpace"],
+    ["AeroSpace README (MIT).", "https://github.com/nikitabobko/AeroSpace"],
+    ["TotalSpaces2 home page.", "https://totalspaces.binaryage.com/"]
+  ]
+}

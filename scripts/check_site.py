@@ -66,6 +66,10 @@ utility_slugs = ['download', 'buy', 'thanks']
 expected.add('assets/sideby-review-demo-ko.mp4')
 expected.update(f'assets/sideby-og-{code.lower()}.png' for code in languages)
 expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs + utility_slugs)
+# Guides, by language: indexed articles that each answer one search question.
+guides = {'en': ['switch-spaces-all-displays']}
+guide_paths = [prefixes[code] + 'guides/' + slug + '/' for code in languages for slug in guides.get(code, [])]
+expected.update(path + 'index.html' for path in guide_paths)
 actual = {str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
 assert actual == expected, f'Unexpected deployment files: {actual ^ expected}'
 assert not any(p.is_symlink() for p in root.rglob('*')), 'Symlinks are not deployable'
@@ -219,6 +223,8 @@ for language, prefix in prefixes.items():
     assert page.find('a', href='mailto:support@sidebymac.app')
     for slug in policy_slugs:
         assert page.find('a', href=parsed_base.path + prefix + slug + '/')
+    for slug in guides.get(language, []):
+        assert page.find('a', href=parsed_base.path + prefix + 'guides/' + slug + '/'), 'The footer links the guides in this language'
     gallery_caption = {
         'en': 'fictional connections and synthetic screens', 'ko': '가상 연결과 합성 화면',
         'ja': '架空の接続と合成画面', 'zh-Hant': '虛構的組合與合成畫面',
@@ -336,6 +342,52 @@ for language, prefix in prefixes.items():
             [retry] = page.find('a', href=parsed_base.path + prefix + 'buy/')
             assert retry.get('rel') == 'nofollow'
         print(f'PASS {language}/{slug}: noindex, analytics path, links and behaviour hooks')
+# Guides: indexed, English-first, every source cited and every claim's source listed.
+en_og = 'assets/sideby-og-en.png'
+for language in languages:
+    for slug in guides.get(language, []):
+        path = prefixes[language] + 'guides/' + slug + '/'
+        text = (root / path / 'index.html').read_text(); page = Page(text)
+        visible = ''.join(page.text)
+        assert page.find('html', lang=language) and len(page.find('h1')) == 1
+        assert page.find('link', rel='canonical', href=base + path)
+        assert not page.find('link', rel='alternate'), 'A guide lists alternates only once it is translated'
+        assert not page.find('meta', name='robots') and 'noindex' not in text.lower()
+        title = text.split('<title>')[1].split('</title>')[0]
+        assert 'Mac' in title and 'Sideby' in title and len(title) <= 65
+        description = page.find('meta', name='description')[0]['content']
+        assert 50 < len(description) <= 160
+        og_name = f'assets/sideby-og-{language.lower()}.png'
+        og_image = base + og_name + '?v=' + hashlib.sha256((root / og_name).read_bytes()).hexdigest()[:12]
+        assert page.find('meta', property='og:type', content='article') and page.find('meta', property='og:url', content=base + path)
+        assert page.find('meta', property='og:image', content=og_image) and page.find('meta', name='twitter:image', content=og_image)
+        assert [tag['src'] for tag in page.find('script') if urlparse(tag.get('src', '')).netloc] == [analytics_script]
+        assert page.find('script', src=f'{parsed_base.path}assets/site.js?v={script_version}')
+        assert page.find('meta', name='color-scheme', content='light')
+        data = json.loads(page.json_text)
+        [article] = [item for item in data['@graph'] if item['@type'] == 'Article']
+        [faq] = [item for item in data['@graph'] if item['@type'] == 'FAQPage']
+        assert article['inLanguage'] == language and article['mainEntityOfPage'] == base + path
+        questions = text.split('<section id="questions">')[1].split('</section>')[0]
+        assert len(faq['mainEntity']) == questions.count('<h3>') >= 3, 'Structured questions match the visible ones'
+        assert all('[^' not in item['acceptedAnswer']['text'] and '**' not in item['acceptedAnswer']['text'] for item in faq['mainEntity'])
+        sources = [a for a in page.tags if a[0] == 'li' and a[1].get('id', '').startswith('source-')]
+        assert sources, 'A guide lists its sources'
+        for number in range(1, len(sources) + 1):
+            assert page.find('a', href=f'#source-{number}'), f'Source {number} is cited in the text'
+        assert '[^' not in visible and '**' not in visible, 'Guide markup is rendered'
+        assert all(name in visible for name in control_lists[language]), 'Name the control list macOS 27 shows'
+        assert all(phrase not in visible.lower() for phrase in ['both screens', 'both displays', 'three displays', 'three screens', 'only app'])
+        downloads = page.find('a', href=parsed_base.path + prefixes[language] + 'download/')
+        assert len(downloads) == 2 and all('data-carry' in link for link in downloads), 'Try the app through /download/'
+        assert not [a for a in page.find('a') if urlparse(a.get('href', '')).netloc in ['checkout.dodopayments.com']
+                    or a.get('href', '').endswith('.dmg')], 'Guides link to /download/, not to checkout or the DMG'
+        assert page.find('a', href='mailto:support@sidebymac.app')
+        for destination in policy_slugs:
+            assert page.find('a', href=parsed_base.path + prefixes[language] + destination + '/')
+        assert '${' not in text and '/Users/' not in text and '127.0.0.1' not in text
+        check_resources(page)
+        print(f'PASS {path}: indexed guide, sources, structured questions, links')
 for path in root.rglob('*.html'):
     text = path.read_text()
     # Not verified on a Mac: never say Screen Switching access is picked up after Touch ID.
@@ -343,7 +395,7 @@ for path in root.rglob('*.html'):
     # Channel codes stay off the page: no sale banner and no code in any static link.
     assert 'discountCode' not in text and '9.74' not in text, f'{path.relative_to(root)} shows a discount'
 urls = [node.text for node in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-assert urls == [base + prefix for prefix in prefixes.values()] + [base + prefix + slug + '/' for prefix in prefixes.values() for slug in policy_slugs]
+assert urls == [base + prefix for prefix in prefixes.values()] + [base + prefix + slug + '/' for prefix in prefixes.values() for slug in policy_slugs] + [base + path for path in guide_paths]
 assert (root / 'robots.txt').read_text().splitlines() == ['User-agent: *', 'Allow: /', '', f'Sitemap: {base}sitemap.xml']
 assert Page((root / '404.html').read_text()).find('meta', name='robots', content='noindex')
 for path in root.rglob('*'):

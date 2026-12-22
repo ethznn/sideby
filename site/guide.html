@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$title</title><meta name="description" content="$description">
+<meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="${base_path}assets/sideby-icon.png?v=$icon_version">
+<link rel="apple-touch-icon" href="${base_path}assets/sideby-icon.png?v=$icon_version">
+<link rel="canonical" href="$canonical">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sideby">
+<meta property="og:title" content="$heading">
+<meta property="og:description" content="$description">
+<meta property="og:url" content="$canonical">
+<meta property="og:locale" content="$og_locale">
+<meta property="og:image" content="$og_image">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="$og_alt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="$heading">
+<meta name="twitter:description" content="$description">
+<meta name="twitter:image" content="$og_image">
+<meta name="twitter:image:alt" content="$og_alt">
+<link rel="stylesheet" href="${base_path}assets/style.css?v=$style_version">
+<script type="application/ld+json">$structured_data</script>
+<script src="${base_path}assets/site.js?v=$script_version" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">$skip</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="$home_path" aria-label="Sideby"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="32" height="32" alt="">sideby</a>
+    <nav class="nav always" aria-label="$nav_pricing"><a href="${home_path}#pricing">$nav_pricing</a></nav>
+    <a class="btn primary" href="$download_url" data-carry>$header_cta</a>
+  </div>
+</header>
+<main class="guide wrap" id="main">
+<article>
+<p class="eyebrow">$eyebrow</p>
+<h1>$heading</h1>
+<p class="guide-meta">$updated</p>
+<p class="guide-disclosure">$disclosure</p>
+$body
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap"><div><a class="brand" href="$home_path"><img class="brand-icon" src="${base_path}assets/sideby-icon.png?v=$icon_version" width="26" height="26" alt="">sideby</a><p>$publisher</p><p><a href="mailto:support@sidebymac.app">support@sidebymac.app</a></p></div><nav aria-label="$legal_nav">$policy_links</nav></div>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a0e23e50320149459455213c860bbe17"}'></script>
+</body></html>
