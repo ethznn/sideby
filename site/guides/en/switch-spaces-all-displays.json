@@ -4,9 +4,9 @@
   "description": "macOS switches each display's Spaces on its own. What the built-in settings can do, what they cost, and when an app like Sideby helps.",
   "link_label": "Guide: switch Spaces on all displays",
   "eyebrow": "GUIDE",
-  "published": "2026-12-22",
-  "updated": "Updated 22 December 2026",
-  "disclosure": "This page is published by Sideby, which makes one of the apps mentioned below. The built-in options come first.",
+  "published": "2026-12-23",
+  "updated": "Updated 23 December 2026",
+  "disclosure": "This page is published by Sideby, which makes the app described below. The built-in options come first.",
   "intro": [
     "With more than one display, macOS changes Spaces one display at a time. Press Control–Right Arrow and one screen moves; the others stay put. That gets tedious when one task spans your displays and you want all of it to change together. Here is what macOS can do on its own, what it costs, and where an app comes in."
   ],
@@ -47,9 +47,7 @@
       "id": "apps",
       "title": "When an app is needed",
       "blocks": [
-        "If you want to keep separate Spaces and still switch several displays together, macOS has no setting for it. Apps take one of two approaches.",
-        "**Apps that work with macOS Spaces** switch the Spaces you already have, one per display, as a group. Deskspace saves a group with one Space on each display and switches them with one click; this needs macOS 26.6 or later.[^4] Scopo links one Space per display, so when one comes up the others follow.[^5] SpacesSync was an invite-only beta when we checked.[^6] Sideby, described below, works this way too.",
-        "**Apps that replace Spaces with their own workspaces** are free and open source. FlashSpace is “designed to enhance and replace native macOS Spaces”: switching to a workspace shows its apps and hides the others, and each display switches on its own.[^7] AeroSpace is a tiling window manager, in public beta, that “employs its own emulation of virtual workspaces”.[^8] If you want keyboard-driven or tiling workspaces, look at these first."
+        "If you want to keep separate Spaces and still switch several displays together, macOS has no setting for it. That is what Sideby is for: it switches the Space on every display in a saved setup together."
       ]
     },
     {
@@ -81,7 +79,7 @@
   "faq_title": "Questions",
   "faqs": [
     ["Can a Mac switch Spaces on all displays at once without extra software?", "Only by turning off “Displays have separate Spaces”. Then the menu bar and Dock show only on the main display, a full-screen app blanks the other displays, and Stage Manager is unavailable.[^1][^2]"],
-    ["Do I need to turn off System Integrity Protection?", "Not for Sideby. Some older Spaces tools needed a system change: TotalSpaces2 is listed for Intel Macs with macOS 10.9–11.0 and requires a system tweak on 10.11–11.0.[^9]"],
+    ["Do I need to turn off System Integrity Protection?", "No. Sideby reads and switches Spaces with System Integrity Protection left on."],
     ["Does Sideby reopen my apps when I switch?", "No. It switches Spaces and moves windows that are already open. If you closed a window, Sideby puts the rest back and tells you what it restored."],
     ["Which permissions does Sideby ask for?", "Accessibility (Device Control and Data Access on macOS 27.0–27.2, System & App Protection Override on macOS 27.3 and later) for its shortcuts and for putting windows back, and Screen Switching access to change Spaces. Screen Recording is optional and only used for previews. On macOS 27.3 and later, macOS warns that such an app can control your Mac and see keystrokes; Sideby doesn't record or send what you type."]
   ],
@@ -89,12 +87,6 @@
   "sources": [
     ["Apple, “Change Desktop & Dock settings on Mac”: Mission Control, “Displays have separate Spaces”.", "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac"],
     ["MacMost, “Macs With Two+ Displays: Choose Windows Across Displays or Separate Spaces” (28 May 2025).", "https://macmost.com/macs-with-two-displays-choose-windows-across-displays-or-separate-spaces.html"],
-    ["Apple, “Work in multiple spaces on Mac”.", "https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/mac"],
-    ["Deskspace home page, “Groups and multiple displays”.", "https://deskspaceapp.com/"],
-    ["Scopo, “Linked Spaces across displays” (4 September 2026).", "https://scopo.app/blog/linked-spaces-across-displays"],
-    ["SpacesSync home page: “Beta · invite only”.", "https://spacessync.app/"],
-    ["FlashSpace README (GPL-3.0).", "https://github.com/wojciech-kulik/FlashSpace"],
-    ["AeroSpace README (MIT).", "https://github.com/nikitabobko/AeroSpace"],
-    ["TotalSpaces2 home page.", "https://totalspaces.binaryage.com/"]
+    ["Apple, “Work in multiple spaces on Mac”.", "https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/mac"]
   ]
 }
