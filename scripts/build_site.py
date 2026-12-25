@@ -92,6 +92,13 @@ def guides(code):
     return [(locale_path(code) + 'guides/' + source.stem + '/', json.loads(source.read_text()))
             for source in sorted(folder.glob('*.json'))] if folder.is_dir() else []
 
+def guide_alternates(slug):
+    # A guide lists its translations; x-default is the English original.
+    codes = [code for code in languages if (ROOT / f'site/guides/{code}/{slug}.json').is_file()]
+    links = [(code, locale_path(code)) for code in codes] + ([('x-default', '')] if len(codes) > 1 else [])
+    return '\n'.join(f'<link rel="alternate" hreflang="{code}" href="{esc(base + prefix)}guides/{slug}/">'
+                     for code, prefix in links if len(codes) > 1)
+
 def alternates(suffix=''):
     return '\n'.join(
         f'<link rel="alternate" hreflang="{code}" href="{esc(base + prefix + suffix)}">'
@@ -311,6 +318,11 @@ def inline(text):
     return text
 def plain(text):
     return re.sub(r'\[\^\d+\]', '', text).replace('**', '')
+def phrases(text):
+    # Japanese has no spaces: "|" in a guide heading marks where a line may break.
+    parts = text.split('|')
+    return esc(text) if len(parts) == 1 else ''.join(f'<span>{esc(part)}</span>' for part in parts)
+
 def guide_block(block):
     if isinstance(block, str):
         return f'<p>{inline(block)}</p>'
@@ -325,7 +337,8 @@ for language in languages:
     home = parsed.path + prefix
     for path, guide in guides(language):
         guide_paths.append(path)
-        sections = ''.join(f'<section id="{esc(section["id"], quote=True)}"><h2>{esc(section["title"])}</h2>'
+        heading_html, guide['heading'] = phrases(guide['heading']), guide['heading'].replace('|', '')
+        sections = ''.join(f'<section id="{esc(section["id"], quote=True)}"><h2>{phrases(section["title"])}</h2>'
                            + ''.join(guide_block(block) for block in section['blocks']) + '</section>'
                            for section in guide['sections'])
         cta = guide['cta']
@@ -351,8 +364,9 @@ for language in languages:
              'mainEntity': [{'@type': 'Question', 'name': question,
                              'acceptedAnswer': {'@type': 'Answer', 'text': plain(answer)}} for question, answer in guide['faqs']]},
         ]}
-        values = dict(lang=language, title=esc(guide['title']), heading=esc(guide['heading'], quote=True),
+        values = dict(lang=language, title=esc(guide['title']), heading=esc(guide['heading'], quote=True), heading_html=heading_html,
                       description=esc(guide['description'], quote=True), canonical=canonical,
+                      alternates=guide_alternates(path.rstrip('/').rsplit('/', 1)[1]),
                       og_locale=languages[language][1], og_image=og_image, og_alt=esc(content['og_alt'], quote=True),
                       structured_data=json.dumps(graph, ensure_ascii=False).replace('<', '\\u003c'),
                       base_path=parsed.path, home_path=home, download_url=home + 'download/',

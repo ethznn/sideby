@@ -1,0 +1,121 @@
+{
+  "title": "Mac: Spaces auf allen Monitoren gleichzeitig wechseln — Sideby",
+  "heading": "So wechselst du auf dem Mac die Spaces aller Monitore gleichzeitig",
+  "description": "macOS wechselt Spaces auf jedem Monitor einzeln. Was die Systemeinstellungen können, was sich dadurch ändert und wann eine App wie Sideby hilft.",
+  "link_label": "Anleitung: Spaces auf allen Monitoren wechseln",
+  "eyebrow": "ANLEITUNG",
+  "published": "2026-12-25",
+  "updated": "Aktualisiert am 25. Dezember 2026",
+  "disclosure": "Diese Seite stammt von Sideby, dem Anbieter der unten beschriebenen App. Die Bordmittel von macOS stehen zuerst.",
+  "intro": [
+    "Mit mehreren Monitoren wechselt macOS die Spaces (virtuelle Schreibtische) immer nur auf einem Monitor. Drückst du Control-Rechtspfeil, bewegt sich ein Bildschirm, die anderen bleiben stehen. Das wird mühsam, wenn sich eine Aufgabe über mehrere Monitore verteilt und alles gemeinsam wechseln soll. Hier liest du, was macOS selbst kann, was sich dadurch ändert und wann du eine App brauchst."
+  ],
+  "sections": [
+    {
+      "id": "default",
+      "title": "Was macOS standardmäßig macht",
+      "blocks": [
+        "Jeder Monitor hat seine eigenen Spaces, solange **„Monitore verwenden verschiedene Spaces“** eingeschaltet ist. Du findest die Option unter Systemeinstellungen > Schreibtisch & Dock im Bereich „Mission Control“.[^1] Die üblichen Wege wirken dann nur auf einen Monitor:",
+        {
+          "list": [
+            "**Control-Linkspfeil oder Control-Rechtspfeil** oder auf dem Trackpad mit drei oder vier Fingern nach links oder rechts streichen.[^3]",
+            "**Mission Control**: Bewege den Zeiger an den oberen Bildschirmrand und klicke in der Spaces-Leiste auf einen Space.[^3]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn-off",
+      "title": "Möglichkeit 1: „Monitore verwenden verschiedene Spaces“ ausschalten",
+      "blocks": [
+        "Ist die Option ausgeschaltet, teilen sich alle Monitore dieselben Spaces und wechseln gemeinsam.[^2] Das ist der einzige Weg mit Bordmitteln, er ändert aber mehr als nur den Wechsel:",
+        {
+          "list": [
+            "Menüleiste und Dock erscheinen nur auf dem Hauptmonitor.[^1][^2]",
+            "Eine App im Vollbildmodus lässt die anderen Monitore leer.[^2]",
+            "Split View auf den anderen Monitoren und Stage Manager stehen nicht mehr zur Verfügung.[^1][^2]",
+            "Ein Fenster kann sich über zwei Monitore erstrecken, was manche genau so möchten.[^2]",
+            "Die Änderung gilt erst, nachdem du dich ab- und wieder angemeldet hast.[^2]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "title": "Möglichkeit 2: Eigene Spaces behalten und einzelne Apps überall anzeigen",
+      "blocks": [
+        "Manchmal reicht es, wenn eine App wie Chat oder Musik in jedem Space zu sehen ist. Lass die Option eingeschaltet, klicke bei gedrückter Control-Taste auf das Symbol der App im Dock, wähle „Optionen“ und dann unter „Zuweisen zu“ den Eintrag **„Alle Schreibtische“**.[^3] Die Monitore wechseln weiterhin einzeln, aber vielleicht brauchst du gar nicht mehr."
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "Wann du eine App brauchst",
+      "blocks": [
+        "Eine Einstellung, mit der jeder Monitor eigene Spaces behält und trotzdem alle gemeinsam wechseln, gibt es in macOS nicht. Genau dafür ist Sideby da: Die App wechselt den Space auf jedem Monitor einer gesicherten Konfiguration gemeinsam."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "So geht es mit Sideby",
+      "blocks": [
+        "Sideby ist eine App für die Menüleiste auf Macs mit Apple Chip und macOS 14 oder neuer. Eine gesicherte Konfiguration merkt sich, welchen Space jeder Monitor zeigt und wo deine offenen Fenster liegen, und stellt beides wieder her.",
+        {
+          "steps": [
+            "Richte deine Monitore für eine Aufgabe ein. Halte **⌥⇧Space** gedrückt und wähle **„Aktuelle Konfiguration sichern“**. Sideby merkt sich den Space auf jedem Monitor sowie Position, Größe und Reihenfolge der offenen Fenster.",
+            "Halte später ⌥⇧Space gedrückt und klicke auf das Bild der Konfiguration oder drücke ihren Kurzbefehl (⌥⇧1 bis ⌥⇧9, danach ⌥⇧0). Alle Monitore der Konfiguration wechseln, dann kehren die gesicherten Fenster an ihren Platz zurück."
+          ]
+        },
+        "Du kannst Spaces auch von Hand verbinden, und zwar über die Menüleiste unter „Einstellungen → Space-Verbindungen“.",
+        "Sideby hilft auch mit nur einem Monitor. Auf einem großen Bildschirm kann jede Konfiguration ein anderes Fensterlayout enthalten. So wechselt derselbe Schreibtisch zwischen einer breiten Arbeitsfläche für Design und nebeneinanderliegenden Dokumenten.",
+        "Was Sideby nicht macht:",
+        {
+          "list": [
+            "Apps, Dokumente oder Browser-Tabs erneut öffnen oder Fenster aus einem anderen Space holen.",
+            "Layouts bei eingeschaltetem Stage Manager wiederherstellen. Layouts funktionieren auf normalen Schreibtischen; bei Vollbild-Apps wird nur der Space gewechselt."
+          ]
+        },
+        "Zum Lesen und Wechseln der Spaces nutzt Sideby eine private macOS-Schnittstelle (SkyLight). Der Systemintegritätsschutz (SIP) bleibt dabei unverändert. Diese Version wurde unter macOS 27.3 (M1 Pro) getestet, aber noch nicht unter macOS 14 Sonoma ausgeführt. Die App gibt es in 10 Sprachen, darunter Deutsch."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Sideby testen",
+    "text": "Einmalig US$12.99, kein Abo. Teste sieben Tage ab dem ersten Start alle Funktionen, ohne Karte und ohne automatische Abbuchung.",
+    "download": "Testversion laden",
+    "pricing": "Preis ansehen"
+  },
+  "faq_title": "Häufige Fragen",
+  "faqs": [
+    [
+      "Kann der Mac die Spaces aller Monitore ohne Zusatzsoftware gleichzeitig wechseln?",
+      "Nur, wenn du „Monitore verwenden verschiedene Spaces“ ausschaltest. Dann erscheinen Menüleiste und Dock nur auf dem Hauptmonitor, eine App im Vollbildmodus lässt die anderen Monitore leer, und Stage Manager ist nicht verfügbar.[^1][^2]"
+    ],
+    [
+      "Muss ich den Systemintegritätsschutz (SIP) ausschalten?",
+      "Nein. Sideby liest und wechselt Spaces, während SIP eingeschaltet bleibt."
+    ],
+    [
+      "Öffnet Sideby beim Wechseln meine Apps erneut?",
+      "Nein. Es wechselt Spaces und bewegt Fenster, die bereits geöffnet sind. Hast du ein Fenster geschlossen, stellt Sideby die übrigen wieder her und zeigt dir, was wiederhergestellt wurde."
+    ],
+    [
+      "Welche Berechtigungen braucht Sideby?",
+      "Bedienungshilfen (unter macOS 27.0–27.2 „Gerätesteuerung und Datenzugriff“, ab macOS 27.3 „Umgehen von Schutzfunktionen für System und Apps“) für die Kurzbefehle und das Zurücksetzen der Fenster sowie „Bildschirmwechsel“ für den Wechsel der Spaces. Bildschirmaufnahme ist optional und dient nur den Vorschauen. Ab macOS 27.3 warnt macOS, dass eine solche App deinen Mac steuern und Tastatureingaben sehen kann. Sideby zeichnet nicht auf, was du tippst, und sendet es auch nicht."
+    ]
+  ],
+  "sources_title": "Quellen (geprüft am 25. Dezember 2026)",
+  "sources": [
+    [
+      "Apple, „Ändern der Einstellungen ‚Schreibtisch & Dock‘ auf dem Mac“: Mission Control, „Monitore verwenden verschiedene Spaces“.",
+      "https://support.apple.com/de-de/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "MacMost, „Macs With Two+ Displays: Choose Windows Across Displays or Separate Spaces“ (Englisch, 28. Mai 2025).",
+      "https://macmost.com/macs-with-two-displays-choose-windows-across-displays-or-separate-spaces.html"
+    ],
+    [
+      "Apple, „Verwenden mehrerer Spaces auf dem Mac“.",
+      "https://support.apple.com/de-de/guide/mac-help/mh14112/mac"
+    ]
+  ]
+}

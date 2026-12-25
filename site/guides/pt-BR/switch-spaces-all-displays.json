@@ -1,0 +1,121 @@
+{
+  "title": "Mac: trocar de Space em todas as telas de uma vez — Sideby",
+  "heading": "Como trocar de Space em todas as telas do Mac de uma vez",
+  "description": "O macOS troca de Space em uma tela por vez. Veja o que os ajustes do sistema permitem, o que mais eles mudam e quando um app como o Sideby ajuda.",
+  "link_label": "Guia: trocar de Space em todas as telas",
+  "eyebrow": "GUIA",
+  "published": "2026-12-25",
+  "updated": "Atualizado em 25 de dezembro de 2026",
+  "disclosure": "Esta página é publicada pelo Sideby, que desenvolve o app descrito mais abaixo. As opções do próprio macOS vêm primeiro.",
+  "intro": [
+    "Com mais de um monitor, o macOS troca de Space (área de trabalho virtual) em uma tela por vez. Você pressiona Control-Seta para a direita e só uma tela muda; as outras ficam paradas. Isso cansa quando uma tarefa ocupa várias telas e você quer que tudo mude junto. Veja o que o macOS faz sozinho, o que mais muda com isso e quando um app é necessário."
+  ],
+  "sections": [
+    {
+      "id": "default",
+      "title": "O que o macOS faz por padrão",
+      "blocks": [
+        "Cada tela tem seus próprios Spaces enquanto **“As telas têm Spaces separados”** está ativado em Ajustes do Sistema > Mesa e Dock, na seção Mission Control.[^1] Assim, as formas comuns de trocar afetam uma tela por vez:",
+        {
+          "list": [
+            "**Control-Seta para a esquerda ou Control-Seta para a direita**, ou deslizar para a esquerda ou para a direita com três ou quatro dedos no trackpad.[^3]",
+            "**Mission Control**: leve o cursor até a borda superior da tela e clique em um Space na barra de Spaces.[^3]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn-off",
+      "title": "Opção 1: desativar “As telas têm Spaces separados”",
+      "blocks": [
+        "Com a opção desativada, todas as telas compartilham os mesmos Spaces e mudam juntas.[^2] É a única forma nativa do macOS, mas ela muda outras coisas também:",
+        {
+          "list": [
+            "A barra de menus e o Dock aparecem só na tela principal.[^1][^2]",
+            "Um app em tela cheia deixa as outras telas vazias.[^2]",
+            "O Split View nas outras telas e o Organizador Visual deixam de ficar disponíveis.[^1][^2]",
+            "Uma janela pode ficar dividida entre duas telas, o que algumas pessoas preferem.[^2]",
+            "É preciso encerrar a sessão e iniciar de novo para a mudança valer.[^2]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "title": "Opção 2: manter os Spaces separados e fixar os apps necessários",
+      "blocks": [
+        "Às vezes basta que um app, como o de mensagens ou de música, apareça em todos os Spaces. Deixe a opção ativada, clique no ícone do app no Dock com a tecla Control pressionada, escolha Opções e, em “Atribuir a”, selecione **“Todas as Mesas”**.[^3] As telas continuam mudando separadamente, mas talvez isso já resolva."
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "Quando um app é necessário",
+      "blocks": [
+        "O macOS não tem um ajuste para manter Spaces separados e trocar várias telas juntas. É para isso que o Sideby existe: ele troca, ao mesmo tempo, o Space de cada tela de uma disposição salva."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Como fazer com o Sideby",
+      "blocks": [
+        "O Sideby é um app da barra de menus para Macs com Apple silicon e macOS 14 ou posterior. Uma disposição salva guarda qual Space cada tela mostra e onde estão as janelas abertas, e traz as duas coisas de volta.",
+        {
+          "steps": [
+            "Organize as telas para uma tarefa. Segure **⌥⇧Space** e escolha **“Salvar a disposição atual”**. O Sideby guarda o Space de cada tela e a posição, o tamanho e a ordem das janelas abertas.",
+            "Depois, segure ⌥⇧Space e clique na imagem dessa disposição, ou use o atalho dela (de ⌥⇧1 a ⌥⇧9, depois ⌥⇧0). Todas as telas da disposição mudam e as janelas salvas voltam ao lugar."
+          ]
+        },
+        "Você também pode conectar Spaces manualmente em Ajustes → Conexões entre Spaces, pela barra de menus.",
+        "Ele também ajuda com uma única tela. Em um monitor grande, cada disposição pode ter um layout de janelas diferente: a mesma mesa alterna entre uma área ampla de design e documentos lado a lado.",
+        "O que o Sideby não faz:",
+        {
+          "list": [
+            "Reabrir apps, documentos ou abas do navegador, nem trazer janelas de outro Space.",
+            "Restaurar layouts com o Organizador Visual ativado. Os layouts funcionam em mesas comuns; com apps em tela cheia, só o Space muda."
+          ]
+        },
+        "O Sideby usa uma API privada do macOS (SkyLight) para ler e trocar os Spaces, sem alterar a Proteção da Integridade do Sistema (SIP). Esta versão foi testada no macOS 27.3 (M1 Pro) e não foi executada no macOS 14 Sonoma. O app está disponível em 10 idiomas, incluindo português."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Teste o Sideby",
+    "text": "US$12.99 uma única vez, sem assinatura. Teste todos os recursos por sete dias a partir da primeira vez que abrir o app, sem cartão nem cobrança automática.",
+    "download": "Baixar o teste grátis",
+    "pricing": "Ver o preço"
+  },
+  "faq_title": "Dúvidas frequentes",
+  "faqs": [
+    [
+      "O Mac consegue trocar de Space em todas as telas sem outro software?",
+      "Só desativando “As telas têm Spaces separados”. Nesse caso, a barra de menus e o Dock aparecem só na tela principal, um app em tela cheia deixa as outras telas vazias e o Organizador Visual fica indisponível.[^1][^2]"
+    ],
+    [
+      "Preciso desativar a Proteção da Integridade do Sistema (SIP)?",
+      "Não. O Sideby lê e troca os Spaces com a SIP ativada."
+    ],
+    [
+      "O Sideby reabre meus apps quando eu troco?",
+      "Não. Ele troca de Space e move janelas que já estão abertas. Se você fechou uma janela, o Sideby coloca as outras no lugar e informa o que restaurou."
+    ],
+    [
+      "Quais permissões o Sideby pede?",
+      "Acessibilidade (“Controle do Dispositivo e Acesso a Dados” no macOS 27.0–27.2, “Ignorar Proteção do Sistema e dos Apps” no macOS 27.3 ou posterior) para os atalhos e para devolver as janelas ao lugar, e a permissão de troca de telas para trocar de Space. A gravação de tela é opcional e serve só para as prévias. No macOS 27.3 ou posterior, o macOS avisa que um app assim pode controlar o Mac e ver o que você digita. O Sideby não registra nem envia o que você digita."
+    ]
+  ],
+  "sources_title": "Fontes (consultadas em 25 de dezembro de 2026)",
+  "sources": [
+    [
+      "Apple, “Altere os ajustes de Mesa e Dock no Mac”: Mission Control, “As telas têm Spaces separados”.",
+      "https://support.apple.com/pt-br/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "MacMost, “Macs With Two+ Displays: Choose Windows Across Displays or Separate Spaces” (em inglês, 28 de maio de 2025).",
+      "https://macmost.com/macs-with-two-displays-choose-windows-across-displays-or-separate-spaces.html"
+    ],
+    [
+      "Apple, “Trabalhe em diversos espaços no Mac”.",
+      "https://support.apple.com/pt-br/guide/mac-help/mh14112/mac"
+    ]
+  ]
+}

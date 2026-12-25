@@ -265,6 +265,7 @@ html:lang(de) .policy h1{font-size:clamp(32px,5.4vw,58px);-webkit-hyphens:auto;h
 /* Guides: one article per search question, sources at the end */
 .guide{max-width:760px;padding-block:72px 88px}
 .guide h1{font-size:clamp(34px,4.6vw,52px);line-height:1.1}
+.guide h1 span{background:none;color:inherit;-webkit-text-fill-color:currentColor}
 .guide h2{font-size:clamp(24px,2.6vw,30px);line-height:1.25;letter-spacing:-.025em}
 .guide h3{font-size:18px;line-height:1.4;margin-top:28px}
 .guide-meta{margin:18px 0 0;font-size:13px;color:var(--soft)}

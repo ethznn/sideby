@@ -1,0 +1,121 @@
+{
+  "title": "Mac: cambiar de Space en todas las pantallas a la vez — Sideby",
+  "heading": "Cómo cambiar de Space en todas las pantallas de la Mac a la vez",
+  "description": "macOS cambia de Space en una sola pantalla a la vez. Qué permiten los ajustes integrados, qué más modifican y cuándo conviene una app como Sideby.",
+  "link_label": "Guía: cambiar de Space en todas las pantallas",
+  "eyebrow": "GUÍA",
+  "published": "2026-12-25",
+  "updated": "Actualizado el 25 de diciembre de 2026",
+  "disclosure": "Esta página la publica Sideby, que desarrolla la app que se describe más abajo. Primero van las opciones integradas en macOS.",
+  "intro": [
+    "Con varias pantallas, macOS cambia de Space (escritorio virtual) en una a la vez. Presionas Control-Flecha derecha y se mueve una sola; las demás se quedan igual. Resulta incómodo cuando una tarea ocupa varias pantallas y quieres que todo cambie junto. Aquí verás qué puede hacer macOS por sí solo, qué más se modifica y cuándo hace falta una app."
+  ],
+  "sections": [
+    {
+      "id": "default",
+      "title": "Qué hace macOS de forma predeterminada",
+      "blocks": [
+        "Cada pantalla tiene sus propios Spaces mientras la opción **«Las pantallas tienen Spaces separados»** está activada en Configuración del Sistema > Escritorio y Dock, en la sección Mission Control.[^1] Así, las formas habituales de cambiar actúan sobre una sola pantalla:",
+        {
+          "list": [
+            "**Control-Flecha izquierda o Control-Flecha derecha**, o deslizar a la izquierda o a la derecha con tres o cuatro dedos en el trackpad.[^3]",
+            "**Mission Control**: lleva el puntero al borde superior de la pantalla y haz clic en un Space en la barra de Spaces.[^3]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn-off",
+      "title": "Opción 1: desactivar «Las pantallas tienen Spaces separados»",
+      "blocks": [
+        "Con la opción desactivada, todas las pantallas comparten los mismos Spaces y cambian juntas.[^2] Es la única forma integrada en macOS, pero también modifica otras cosas:",
+        {
+          "list": [
+            "La barra de menús y el Dock aparecen solo en la pantalla principal.[^1][^2]",
+            "Una app en pantalla completa deja vacías las demás pantallas.[^2]",
+            "Split View en las otras pantallas y el Organizador visual dejan de estar disponibles.[^1][^2]",
+            "Una ventana puede ocupar parte de dos pantallas, algo que algunas personas prefieren.[^2]",
+            "Para aplicar el cambio, hay que cerrar la sesión y volver a iniciarla.[^2]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "title": "Opción 2: mantener Spaces separados y fijar las apps que necesitas",
+      "blocks": [
+        "A veces basta con que una app, como el chat o la música, se vea en todos los Spaces. Deja la opción activada, mantén presionada la tecla Control y haz clic en el ícono de la app en el Dock, elige Opciones y, debajo de «Asignar a», selecciona **«Todos los escritorios»**.[^3] Las pantallas seguirán cambiando por separado, pero quizá no necesites más."
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "Cuándo hace falta una app",
+      "blocks": [
+        "macOS no tiene un ajuste para mantener Spaces separados y cambiar varias pantallas juntas. Para eso existe Sideby: cambia a la vez el Space de cada pantalla incluida en una disposición guardada."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Cómo se hace con Sideby",
+      "blocks": [
+        "Sideby es una app de la barra de menús para Mac con chip de Apple y macOS 14 o posterior. Una disposición guardada recuerda qué Space muestra cada pantalla y dónde están tus ventanas abiertas, y recupera ambas cosas.",
+        {
+          "steps": [
+            "Organiza tus pantallas para una tarea. Mantén presionado **⌥⇧Space** y elige **«Guardar la disposición actual»**. Sideby guarda el Space de cada pantalla y la posición, el tamaño y el orden de las ventanas abiertas.",
+            "Después, mantén presionado ⌥⇧Space y haz clic en la imagen de esa disposición, o usa su atajo (de ⌥⇧1 a ⌥⇧9, y luego ⌥⇧0). Cambian todas las pantallas de la disposición y las ventanas guardadas vuelven a su lugar."
+          ]
+        },
+        "También puedes conectar Spaces a mano en Configuración → Conexiones entre Spaces, desde la barra de menús.",
+        "También sirve con una sola pantalla. En un monitor grande, cada disposición puede tener un diseño de ventanas distinto: el mismo escritorio pasa de un lienzo amplio de diseño a documentos lado a lado.",
+        "Lo que Sideby no hace:",
+        {
+          "list": [
+            "Volver a abrir apps, documentos o pestañas del navegador, ni traer ventanas de otro Space.",
+            "Restaurar ventanas con el Organizador visual activado. Funciona en escritorios normales; con apps en pantalla completa solo cambia de Space."
+          ]
+        },
+        "Sideby usa una API privada de macOS (SkyLight) para leer y cambiar los Spaces, sin modificar la protección de la integridad del sistema (SIP). Esta versión se probó en macOS 27.3 (M1 Pro); no se ha ejecutado en macOS 14 Sonoma. La app está disponible en 10 idiomas, incluido el español."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Prueba Sideby",
+    "text": "US$12.99 una sola vez, sin suscripción. Prueba todas las funciones por siete días desde la primera vez que abras la app, sin tarjeta ni cobros automáticos.",
+    "download": "Descargar prueba gratis",
+    "pricing": "Ver el precio"
+  },
+  "faq_title": "Preguntas frecuentes",
+  "faqs": [
+    [
+      "¿La Mac puede cambiar de Space en todas las pantallas sin otro software?",
+      "Solo si desactivas «Las pantallas tienen Spaces separados». En ese caso, la barra de menús y el Dock aparecen solo en la pantalla principal, una app en pantalla completa deja vacías las demás y el Organizador visual no está disponible.[^1][^2]"
+    ],
+    [
+      "¿Tengo que desactivar la protección de la integridad del sistema (SIP)?",
+      "No. Sideby lee y cambia los Spaces con SIP activada."
+    ],
+    [
+      "¿Sideby vuelve a abrir mis apps al cambiar?",
+      "No. Cambia de Space y mueve ventanas que ya están abiertas. Si cerraste alguna, Sideby coloca las demás en su lugar y te dice qué restauró."
+    ],
+    [
+      "¿Qué permisos pide Sideby?",
+      "Accesibilidad («Control de dispositivos y acceso a los datos» en macOS 27.0–27.2, «Anular protección del sistema y de las apps» en macOS 27.3 o posterior) para los atajos y para devolver las ventanas a su lugar, y el permiso de cambio de pantallas para cambiar de Space. La grabación de pantalla es opcional y solo se usa para las vistas previas. En macOS 27.3 o posterior, macOS advierte que una app así puede controlar tu Mac y ver lo que escribes. Sideby no registra ni envía lo que escribes."
+    ]
+  ],
+  "sources_title": "Fuentes (consultadas el 25 de diciembre de 2026)",
+  "sources": [
+    [
+      "Apple, «Cambiar la configuración de Escritorio y Dock en la Mac»: Mission Control, «Las pantallas tienen Spaces separados».",
+      "https://support.apple.com/es-lamr/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "MacMost, «Macs With Two+ Displays: Choose Windows Across Displays or Separate Spaces» (en inglés, 28 de mayo de 2025).",
+      "https://macmost.com/macs-with-two-displays-choose-windows-across-displays-or-separate-spaces.html"
+    ],
+    [
+      "Apple, «Trabajar en varios espacios en la Mac».",
+      "https://support.apple.com/es-lamr/guide/mac-help/mh14112/mac"
+    ]
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "title": "Mac: cambiare spazio su tutti gli schermi insieme — Sideby",
+  "heading": "Come cambiare spazio su tutti gli schermi del Mac insieme",
+  "description": "macOS cambia spazio su uno schermo alla volta. Cosa puoi fare con le impostazioni integrate, cosa cambia di conseguenza e quando serve un’app come Sideby.",
+  "link_label": "Guida: cambiare spazio su tutti gli schermi",
+  "eyebrow": "GUIDA",
+  "published": "2026-12-25",
+  "updated": "Aggiornato il 25 dicembre 2026",
+  "disclosure": "Questa pagina è pubblicata da Sideby, che sviluppa l’app descritta più avanti. Prima trovi le soluzioni integrate in macOS.",
+  "intro": [
+    "Con più schermi, macOS cambia spazio (scrivania virtuale) su uno schermo alla volta. Premi Ctrl-Freccia destra e se ne muove uno solo, mentre gli altri restano fermi. Diventa scomodo quando un’attività occupa più schermi e vorresti cambiarli tutti insieme. Ecco cosa può fare macOS da solo, cosa cambia di conseguenza e quando serve un’app."
+  ],
+  "sections": [
+    {
+      "id": "default",
+      "title": "Come si comporta macOS",
+      "blocks": [
+        "Ogni schermo ha i propri spazi finché **“Gli schermi hanno spazi separati”** è attivo in Impostazioni di Sistema > Scrivania e Dock, nella sezione Mission Control.[^1] In questo caso i metodi abituali agiscono su un solo schermo:",
+        {
+          "list": [
+            "**Ctrl-Freccia sinistra o Ctrl-Freccia destra**, oppure uno scorrimento a sinistra o a destra con tre o quattro dita sul trackpad.[^3]",
+            "**Mission Control**: sposta il puntatore sul bordo superiore dello schermo e fai clic su uno spazio nella barra Spaces.[^3]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn-off",
+      "title": "Soluzione 1: disattivare “Gli schermi hanno spazi separati”",
+      "blocks": [
+        "Con l’opzione disattivata, tutti gli schermi condividono gli stessi spazi e cambiano insieme.[^2] È l’unica soluzione integrata in macOS, ma non modifica solo questo:",
+        {
+          "list": [
+            "La barra dei menu e il Dock compaiono solo sullo schermo principale.[^1][^2]",
+            "Un’app a tutto schermo lascia vuoti gli altri schermi.[^2]",
+            "Split View sugli altri schermi e Stage Manager non sono più disponibili.[^1][^2]",
+            "Una finestra può estendersi su due schermi, e c’è chi lo desidera.[^2]",
+            "Per applicare la modifica devi uscire dall’account e accedere di nuovo.[^2]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "title": "Soluzione 2: mantenere gli spazi separati e fissare le app che servono",
+      "blocks": [
+        "A volte basta che un’app, come la chat o la musica, sia visibile in ogni spazio. Lascia attiva l’opzione, fai clic sull’icona dell’app nel Dock tenendo premuto il tasto Ctrl, scegli Opzioni e poi **“Tutte le scrivanie”** sotto “Assegna a”.[^3] Gli schermi continuano a cambiare separatamente, ma potrebbe bastarti."
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "Quando serve un’app",
+      "blocks": [
+        "macOS non ha un’impostazione per mantenere gli spazi separati e cambiare più schermi insieme. Sideby serve proprio a questo: cambia insieme lo spazio di ogni schermo incluso in una configurazione salvata."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Come si fa con Sideby",
+      "blocks": [
+        "Sideby è un’app per la barra dei menu, per i Mac con chip Apple e macOS 14 o versione successiva. Una configurazione salvata ricorda quale spazio mostra ogni schermo e dove si trovano le finestre aperte, e ripristina entrambe le cose.",
+        {
+          "steps": [
+            "Disponi gli schermi per un’attività. Tieni premuto **⌥⇧Space** e scegli **“Salva configurazione attuale”**. Sideby memorizza lo spazio di ogni schermo e la posizione, la dimensione e l’ordine delle finestre aperte.",
+            "In seguito tieni premuto ⌥⇧Space e fai clic sull’immagine della configurazione, oppure usa la sua scorciatoia (da ⌥⇧1 a ⌥⇧9, poi ⌥⇧0). Cambiano tutti gli schermi della configurazione, poi le finestre salvate tornano al loro posto."
+          ]
+        },
+        "Puoi anche collegare gli spazi a mano in “Impostazioni → Collegamenti spazi”, dalla barra dei menu.",
+        "È utile anche con un solo schermo. Su un monitor grande ogni configurazione può avere un layout diverso: la stessa scrivania passa da un’ampia area di progettazione a documenti affiancati.",
+        "Cosa non fa Sideby:",
+        {
+          "list": [
+            "Riaprire app, documenti o schede del browser, né spostare finestre da un altro spazio.",
+            "Ripristinare i layout con Stage Manager attivo. I layout funzionano sulle scrivanie normali; per le app a tutto schermo cambia solo lo spazio."
+          ]
+        },
+        "Sideby usa un’API privata di macOS (SkyLight) per leggere e cambiare gli spazi, senza modificare la protezione dell’integrità del sistema (SIP). Questa versione è stata testata su macOS 27.3 (M1 Pro); non è stata eseguita su macOS 14 Sonoma. L’app è disponibile in 10 lingue, tra cui l’italiano."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Prova Sideby",
+    "text": "US$12.99 una sola volta, senza abbonamento. Prova tutte le funzioni per sette giorni dal primo avvio, senza carta e senza addebiti automatici.",
+    "download": "Scarica la prova gratuita",
+    "pricing": "Vedi il prezzo"
+  },
+  "faq_title": "Domande frequenti",
+  "faqs": [
+    [
+      "Il Mac può cambiare spazio su tutti gli schermi senza altri software?",
+      "Solo disattivando “Gli schermi hanno spazi separati”. In questo caso la barra dei menu e il Dock compaiono solo sullo schermo principale, un’app a tutto schermo lascia vuoti gli altri schermi e Stage Manager non è disponibile.[^1][^2]"
+    ],
+    [
+      "Devo disattivare la protezione dell’integrità del sistema (SIP)?",
+      "No. Sideby legge e cambia gli spazi con SIP attiva."
+    ],
+    [
+      "Sideby riapre le mie app quando cambio configurazione?",
+      "No. Cambia spazio e sposta le finestre già aperte. Se hai chiuso una finestra, Sideby rimette a posto le altre e ti dice cosa ha ripristinato."
+    ],
+    [
+      "Quali permessi chiede Sideby?",
+      "Accessibilità (“Controllo del dispositivo e accesso ai dati” su macOS 27.0–27.2, “Ignora protezioni di sistema e app” su macOS 27.3 o versione successiva) per le scorciatoie e per rimettere a posto le finestre, e “Cambio schermata” per cambiare spazio. Registrazione schermo è facoltativa e serve solo per le anteprime. Su macOS 27.3 o versione successiva, macOS avvisa che un’app di questo tipo può controllare il Mac e vedere i tasti premuti. Sideby non registra né invia ciò che digiti."
+    ]
+  ],
+  "sources_title": "Fonti (verificate il 25 dicembre 2026)",
+  "sources": [
+    [
+      "Apple, impostazioni “Scrivania e Dock” sul Mac: Mission Control, “Gli schermi hanno spazi separati”.",
+      "https://support.apple.com/it-it/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "MacMost, “Macs With Two+ Displays: Choose Windows Across Displays or Separate Spaces” (in inglese, 28 maggio 2025).",
+      "https://macmost.com/macs-with-two-displays-choose-windows-across-displays-or-separate-spaces.html"
+    ],
+    [
+      "Apple, “Lavorare con spazi multipli sul Mac”.",
+      "https://support.apple.com/it-it/guide/mac-help/mh14112/mac"
+    ]
+  ]
+}

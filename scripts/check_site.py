@@ -67,7 +67,7 @@ expected.add('assets/sideby-review-demo-ko.mp4')
 expected.update(f'assets/sideby-og-{code.lower()}.png' for code in languages)
 expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs + utility_slugs)
 # Guides, by language: indexed articles that each answer one search question.
-guides = {'en': ['switch-spaces-all-displays']}
+guides = {code: ['switch-spaces-all-displays'] for code in ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR', 'de', 'fr', 'it']}
 guide_paths = [prefixes[code] + 'guides/' + slug + '/' for code in languages for slug in guides.get(code, [])]
 expected.update(path + 'index.html' for path in guide_paths)
 actual = {str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
@@ -351,7 +351,9 @@ for language in languages:
         visible = ''.join(page.text)
         assert page.find('html', lang=language) and len(page.find('h1')) == 1
         assert page.find('link', rel='canonical', href=base + path)
-        assert not page.find('link', rel='alternate'), 'A guide lists alternates only once it is translated'
+        translated = [code for code in languages if slug in guides.get(code, [])]
+        expected_links = [(code, base + prefixes[code] + 'guides/' + slug + '/') for code in translated] + [('x-default', base + 'guides/' + slug + '/')]
+        assert [(tag['hreflang'], tag['href']) for tag in page.find('link', rel='alternate')] == (expected_links if len(translated) > 1 else []), 'A guide lists its translations'
         assert not page.find('meta', name='robots') and 'noindex' not in text.lower()
         title = text.split('<title>')[1].split('</title>')[0]
         assert 'Mac' in title and 'Sideby' in title and len(title) <= 65
