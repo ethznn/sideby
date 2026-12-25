@@ -1,0 +1,141 @@
+{
+  "title": "Mac: salvare e ripristinare la posizione delle finestre — Sideby",
+  "heading": "Come salvare la disposizione delle finestre sul Mac e ripristinarla",
+  "description": "Mosaico, scrivanie e Comandi Rapidi sistemano le finestre, ma macOS non ha un comando per salvarne la disposizione. Cosa fa ciascuno e quando aiuta Sideby.",
+  "link_label": "Guida: salvare e ripristinare la disposizione delle finestre",
+  "eyebrow": "GUIDA",
+  "published": "2026-12-25",
+  "updated": "Aggiornato il 25 dicembre 2026",
+  "disclosure": "Questa pagina è pubblicata da Sideby, che sviluppa l’app descritta più avanti. Prima trovi le soluzioni integrate in macOS.",
+  "intro": [
+    "Hai messo le finestre proprio dove le vuoi: l’editor bello largo, il browser accanto, la chat in un angolo. Poi passi a un’altra attività, o ricolleghi il monitor dopo una riunione, e finisci per trascinare di nuovo tutto a mano. Ecco cosa può fare macOS da solo, cosa non può fare e quando serve un’app."
+  ],
+  "sections": [
+    {
+      "id": "tile",
+      "title": "Il modo più rapido: disporre di nuovo le finestre a mosaico",
+      "blocks": [
+        "Con macOS 15 o versione successiva puoi spostare una finestra in un punto preciso dello schermo. Posiziona il puntatore sul pulsante verde nell’angolo della finestra, scegli Finestra > Sposta e ridimensiona oppure usa una scorciatoia da tastiera:[^1]",
+        {
+          "list": [
+            "**Fn-Ctrl-Freccia sinistra o Freccia destra** sposta la finestra nella metà sinistra o destra. Con **Fn-Ctrl-F** la finestra riempie tutta la scrivania.[^1]",
+            "**Fn-Ctrl-Maiusc-Freccia sinistra** mette la finestra attiva a sinistra e una seconda finestra a destra.[^1]",
+            "**Fn-Ctrl-R** riporta la finestra alle dimensioni che aveva prima del mosaico.[^1]"
+          ]
+        },
+        "Il mosaico funziona per metà e per quarti e non memorizza la disposizione. La volta successiva dovrai premere di nuovo gli stessi tasti."
+      ]
+    },
+    {
+      "id": "desktops",
+      "title": "La soluzione più vicina a una disposizione salvata: una scrivania per attività",
+      "blocks": [
+        "Puoi creare fino a 16 spazi, chiamati anche scrivanie. In Mission Control aggiungine uno per ogni attività, disponi le finestre una volta e passa dall’uno all’altro con Ctrl-Freccia sinistra e Ctrl-Freccia destra.[^2] Ogni spazio conserva le proprie finestre, quindi al ritorno la disposizione è ancora lì.",
+        "Per far aprire un’app nel posto giusto, fai clic sulla sua icona nel Dock tenendo premuto il tasto Ctrl e scegli Opzioni. Sotto “Assegna a” scegli **“Questa scrivania”** oppure una voce con il numero dello schermo, come **“Scrivania su schermo 1”**.[^2]",
+        "Ci sono due limiti. Finché **“Gli schermi hanno spazi separati”** è attivo, ogni schermo ha i propri spazi[^3] e devi cambiarli uno schermo alla volta. Inoltre una scrivania ha una sola disposizione: non può mostrare le stesse finestre disposte in due modi."
+      ]
+    },
+    {
+      "id": "built-in",
+      "title": "Altri strumenti inclusi in macOS",
+      "blocks": [
+        {
+          "list": [
+            "**Stage Manager** tiene le finestre in gruppi che disponi tu. Quando passi a un gruppo, tutte le sue app si aprono al centro dello schermo.[^4]",
+            "**Comandi Rapidi** ha le azioni “Trova finestre”, “Sposta finestra” e “Ridimensiona finestra”.[^5] Puoi creare un comando rapido che porta determinate finestre nella posizione e alle dimensioni che inserisci. È adatto a una disposizione che cambia di rado, perché si imposta una finestra alla volta.",
+            "**“Riapri le finestre al login”** è un’opzione disponibile quando riavvii o spegni il Mac e riapre le finestre che erano aperte.[^6] Ripristina ciò che era aperto, non una disposizione scelta da te."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "Cosa non fa macOS",
+      "blocks": [
+        "Nessuna di queste funzioni registra la disposizione sullo schermo per poterla richiamare in seguito. Nemmeno le guide di Apple elencate più sotto descrivono un comando per farlo. Se è questo che ti serve, hai bisogno di un’app."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Come si fa con Sideby",
+      "blocks": [
+        "Sideby è un’app per la barra dei menu, per i Mac con chip Apple e macOS 14 o versione successiva. Salva la disposizione attuale come configurazione e la ripristina quando scegli quella configurazione.",
+        {
+          "steps": [
+            "Disponi le finestre. Tieni premuto **⌥⇧Space** e scegli **“Salva configurazione attuale”**. Sideby memorizza la posizione, la dimensione e l’ordine delle finestre visibili, oltre allo spazio di ogni schermo.",
+            "Disponi tutto per un’altra attività e salva di nuovo. La nuova configurazione può usare altri spazi, oppure la stessa scrivania con le finestre disposte in modo diverso.",
+            "Per tornare indietro, tieni premuto ⌥⇧Space e fai clic sull’immagine di una configurazione, oppure usa la sua scorciatoia (da ⌥⇧1 a ⌥⇧9, poi ⌥⇧0). Tutti gli schermi della configurazione passano allo spazio salvato, poi le finestre tornano al loro posto."
+          ]
+        },
+        "Se nel frattempo hai spostato o ridimensionato delle finestre, scegli di nuovo la stessa configurazione e torneranno al loro posto.",
+        "Cosa non fa Sideby:",
+        {
+          "list": [
+            "Recuperare le finestre che hai chiuso, né quelle di un’app da cui sei uscito e che poi hai riaperto, anche dopo un riavvio del Mac. Una finestra riaperta conta come nuova: disponila e salva una nuova configurazione.",
+            "Prendere una finestra da un altro spazio. Se macOS ha spostato una finestra su un’altra scrivania quando hai scollegato un monitor, Sideby la salta e ti dice quante finestre ha saltato.",
+            "Agire da solo quando colleghi un monitor. La configurazione la scegli tu.",
+            "Salvare finestre contratte nel Dock o completamente coperte da altre.",
+            "Ripristinare i layout con Stage Manager attivo o negli spazi delle app a tutto schermo. Alcune app limitano anche quanto le loro finestre possono essere piccole o grandi."
+          ]
+        },
+        "Sideby usa un’API privata di macOS (SkyLight) per leggere in quale spazio si trovano ogni schermo e ogni finestra, senza modificare la protezione dell’integrità del sistema (SIP). Questa versione è stata testata su macOS 27.3 (M1 Pro); non è stata eseguita su macOS 14 Sonoma. L’app è disponibile in 10 lingue, tra cui l’italiano."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Prova Sideby",
+    "text": "US$12.99 una sola volta, senza abbonamento. Prova tutte le funzioni per sette giorni dal primo avvio, senza carta e senza addebiti automatici.",
+    "download": "Scarica la prova gratuita",
+    "pricing": "Vedi il prezzo"
+  },
+  "faq_title": "Domande frequenti",
+  "faqs": [
+    [
+      "Il Mac può ricordare la posizione delle finestre senza altri software?",
+      "In parte. Ogni spazio conserva le finestre dove le hai lasciate, il mosaico le porta in punti fissi e “Riapri le finestre al login” ripristina ciò che era aperto.[^1][^2][^6] macOS non ha un comando che salvi una disposizione e la ripristini quando vuoi."
+    ],
+    [
+      "Sideby rimette a posto le finestre dopo che ho scollegato un monitor?",
+      "Solo quelle che sono ancora sulla scrivania che hai salvato. Ricollega il monitor e scegli la configurazione. Se macOS ha spostato una finestra su un’altra scrivania, vai su quella scrivania, entra in Mission Control e trascina la finestra nello spazio giusto.[^2] Poi scegli la configurazione."
+    ],
+    [
+      "Una disposizione salvata funziona ancora dopo un riavvio?",
+      "La configurazione resta, ma le sue finestre non corrispondono più. Quando un’app viene riaperta, le sue finestre contano come nuove: disponile e salva una nuova configurazione."
+    ],
+    [
+      "Funziona con un solo schermo?",
+      "Sì. Più configurazioni possono condividere una scrivania, ognuna con il proprio layout di finestre."
+    ],
+    [
+      "Quali permessi chiede Sideby?",
+      "Accessibilità (“Controllo del dispositivo e accesso ai dati” su macOS 27.0–27.2, “Ignora protezioni di sistema e app” su macOS 27.3 o versione successiva) per le scorciatoie e per rimettere a posto le finestre, e “Cambio schermata” per cambiare spazio. Registrazione schermo è facoltativa e serve solo per le anteprime. Su macOS 27.3 o versione successiva, macOS avvisa che un’app di questo tipo può controllare il Mac e vedere i tasti premuti. Sideby non registra né invia ciò che digiti."
+    ]
+  ],
+  "sources_title": "Fonti (verificate il 25 dicembre 2026)",
+  "sources": [
+    [
+      "Apple, “Icona della disposizione a mosaico delle finestre e le scorciatoie da tastiera del Mac”.",
+      "https://support.apple.com/it-it/guide/mac-help/mchl9674d0b0/mac"
+    ],
+    [
+      "Apple, “Lavorare con spazi multipli sul Mac”.",
+      "https://support.apple.com/it-it/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, impostazioni “Scrivania e Dock” sul Mac: Mission Control, “Gli schermi hanno spazi separati”.",
+      "https://support.apple.com/it-it/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, “Organizzare la scrivania del Mac con Stage Manager”.",
+      "https://support.apple.com/it-it/guide/mac-help/mchl534ba392/mac"
+    ],
+    [
+      "Apple, “Manuale utente di Comandi Rapidi per Mac”. I nomi delle azioni sono quelli di macOS 27.3.",
+      "https://support.apple.com/it-it/guide/shortcuts-mac/welcome/mac"
+    ],
+    [
+      "Apple, “Spegnere o riavviare il Mac”.",
+      "https://support.apple.com/it-it/guide/mac-help/mchlp2522/mac"
+    ]
+  ]
+}

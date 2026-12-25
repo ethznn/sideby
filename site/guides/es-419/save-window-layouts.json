@@ -1,0 +1,141 @@
+{
+  "title": "Mac: guardar y restaurar la disposición de ventanas — Sideby",
+  "heading": "Cómo guardar la disposición de las ventanas en la Mac y recuperarla",
+  "description": "El mosaico, los escritorios y Atajos colocan las ventanas, pero macOS no tiene un comando para guardar su disposición. Qué hace cada uno y en qué ayuda Sideby.",
+  "link_label": "Guía: guardar y restaurar la disposición de las ventanas",
+  "eyebrow": "GUÍA",
+  "published": "2026-12-25",
+  "updated": "Actualizado el 25 de diciembre de 2026",
+  "disclosure": "Esta página la publica Sideby, que desarrolla la app que se describe más abajo. Primero van las opciones integradas en macOS.",
+  "intro": [
+    "Dejas las ventanas justo donde las quieres: el editor bien ancho, el navegador al lado, el chat en una esquina. Luego pasas a otra tarea, o vuelves a conectar el monitor después de una reunión, y terminas arrastrando todo a mano otra vez. Aquí verás qué puede hacer macOS por sí solo, qué no puede hacer y cuándo hace falta una app."
+  ],
+  "sections": [
+    {
+      "id": "tile",
+      "title": "Lo más rápido: volver a colocar las ventanas en mosaico",
+      "blocks": [
+        "En macOS 15 o posterior puedes enviar una ventana a una parte fija de la pantalla. Coloca el puntero sobre el botón verde de la esquina de la ventana, elige Ventana > Desplazar y redimensionar o usa un atajo:[^1]",
+        {
+          "list": [
+            "**Fn-Control-Flecha izquierda o Flecha derecha** mueve la ventana a la mitad izquierda o derecha. **Fn-Control-F** hace que ocupe todo el escritorio.[^1]",
+            "**Fn-Control-Mayúsculas-Flecha izquierda** pone la ventana activa a la izquierda y una segunda ventana a la derecha.[^1]",
+            "**Fn-Control-R** devuelve la ventana al tamaño que tenía antes de colocarla en mosaico.[^1]"
+          ]
+        },
+        "El mosaico trabaja con mitades y cuartos, y no recuerda la disposición. La próxima vez tendrás que presionar las mismas teclas."
+      ]
+    },
+    {
+      "id": "desktops",
+      "title": "Lo más parecido a una disposición guardada: un escritorio por tarea",
+      "blocks": [
+        "Puedes crear hasta 16 Spaces, que también se llaman escritorios. Agrega uno para cada tarea en Mission Control, acomoda sus ventanas una vez y pasa de uno a otro con Control-Flecha izquierda y Control-Flecha derecha.[^2] Cada Space conserva sus ventanas, así que la disposición sigue ahí cuando vuelves.",
+        "Para que una app se abra en el lugar correcto, mantén presionada la tecla Control, haz clic en su ícono en el Dock y elige Opciones. Debajo de «Asignar a», selecciona **«Este escritorio»** o una opción con el número de la pantalla, como **«Escritorio en la pantalla 1»**.[^2]",
+        "Esto tiene dos límites. Mientras **«Las pantallas tienen Spaces separados»** está activada, cada pantalla tiene sus propios Spaces[^3] y hay que cambiarlas una por una. Además, un escritorio guarda una sola disposición: no puede mostrar las mismas ventanas acomodadas de dos maneras."
+      ]
+    },
+    {
+      "id": "built-in",
+      "title": "Otras herramientas que ya trae macOS",
+      "blocks": [
+        {
+          "list": [
+            "**Organizador visual**: mantiene las ventanas en grupos que acomodas a tu gusto. Al cambiar de grupo, todas sus apps se abren en el centro de la pantalla.[^4]",
+            "**Atajos**: tiene las acciones «Buscar ventanas», «Desplazar ventana» y «Redimensionar ventana».[^5] Puedes crear un atajo que lleve determinadas ventanas a la posición y el tamaño que escribas. Sirve para una disposición que casi no cambia, porque se configura ventana por ventana.",
+            "**«Volver a abrir ventanas al iniciar la sesión»**: es una opción al reiniciar o apagar la Mac, y vuelve a abrir las ventanas que tenías abiertas.[^6] Recupera lo que estaba abierto, no una disposición que hayas elegido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "Lo que macOS no hace",
+      "blocks": [
+        "Ninguna de estas funciones registra cómo están las ventanas en tu pantalla para que puedas recuperar esa disposición más tarde. Las guías de Apple que aparecen abajo tampoco describen un comando para eso. Si es lo que buscas, necesitas una app."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Cómo se hace con Sideby",
+      "blocks": [
+        "Sideby es una app de la barra de menús para Mac con chip de Apple y macOS 14 o posterior. Guarda la disposición que tienes en ese momento y la recupera cuando la eliges.",
+        {
+          "steps": [
+            "Acomoda tus ventanas. Mantén presionado **⌥⇧Space** y elige **«Guardar la disposición actual»**. Sideby guarda la posición, el tamaño y el orden de las ventanas que están a la vista, y también el Space de cada pantalla.",
+            "Acomoda todo para otra tarea y vuelve a guardar. La nueva disposición puede usar otros Spaces, o el mismo escritorio con las ventanas colocadas de otra manera.",
+            "Para volver, mantén presionado ⌥⇧Space y haz clic en la imagen de una disposición, o usa su atajo (de ⌥⇧1 a ⌥⇧9, y luego ⌥⇧0). Todas las pantallas de la disposición pasan al Space guardado y las ventanas vuelven a su lugar."
+          ]
+        },
+        "Si después moviste ventanas o cambiaste su tamaño, elige otra vez la misma disposición y volverán a su lugar.",
+        "Lo que Sideby no hace:",
+        {
+          "list": [
+            "Recuperar ventanas que cerraste, ni las ventanas de una app de la que saliste y que volviste a abrir, incluso después de reiniciar la Mac. Una ventana que se abre de nuevo cuenta como nueva: acomódala y guarda una disposición nueva.",
+            "Traer ventanas de otro Space. Si macOS movió una ventana a otro escritorio cuando desconectaste un monitor, Sideby la omite y te dice cuántas ventanas omitió.",
+            "Actuar por su cuenta cuando conectas un monitor. La disposición la eliges tú.",
+            "Guardar ventanas minimizadas o completamente tapadas por otras.",
+            "Restaurar ventanas con el Organizador visual activado o en los Spaces de apps en pantalla completa. Además, algunas apps limitan cuánto se pueden achicar o agrandar sus ventanas."
+          ]
+        },
+        "Sideby usa una API privada de macOS (SkyLight) para leer en qué Space está cada pantalla y cada ventana, sin modificar la protección de la integridad del sistema (SIP). Esta versión se probó en macOS 27.3 (M1 Pro); no se ha ejecutado en macOS 14 Sonoma. La app está disponible en 10 idiomas, incluido el español."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Prueba Sideby",
+    "text": "US$12.99 una sola vez, sin suscripción. Prueba todas las funciones por siete días desde la primera vez que abras la app, sin tarjeta ni cobros automáticos.",
+    "download": "Descargar prueba gratis",
+    "pricing": "Ver el precio"
+  },
+  "faq_title": "Preguntas frecuentes",
+  "faqs": [
+    [
+      "¿La Mac puede recordar la posición de las ventanas sin otro software?",
+      "En parte. Cada Space conserva las ventanas donde las dejaste, el mosaico las lleva a lugares fijos y «Volver a abrir ventanas al iniciar la sesión» recupera lo que estaba abierto.[^1][^2][^6] macOS no tiene un comando que guarde una disposición y la recupere cuando se lo pidas."
+    ],
+    [
+      "¿Sideby devuelve mis ventanas a su lugar después de desconectar un monitor?",
+      "Solo las que siguen en el escritorio que guardaste. Vuelve a conectar el monitor y elige la disposición. Si macOS movió una ventana a otro escritorio, ve a ese escritorio, entra a Mission Control y arrastra la ventana al Space correcto.[^2] Después elige la disposición."
+    ],
+    [
+      "¿Puedo usar una disposición guardada después de reiniciar?",
+      "La disposición se conserva, pero sus ventanas ya no coinciden. Cuando una app se vuelve a abrir, sus ventanas cuentan como nuevas, así que acomódalas y guarda una disposición nueva."
+    ],
+    [
+      "¿Funciona con una sola pantalla?",
+      "Sí. Varias disposiciones pueden compartir un escritorio, y en cada una las ventanas se acomodan de otra manera."
+    ],
+    [
+      "¿Qué permisos pide Sideby?",
+      "Accesibilidad («Control de dispositivos y acceso a los datos» en macOS 27.0–27.2, «Anular protección del sistema y de las apps» en macOS 27.3 o posterior) para los atajos y para devolver las ventanas a su lugar, y el permiso de cambio de pantallas para cambiar de Space. La grabación de pantalla es opcional y solo se usa para las vistas previas. En macOS 27.3 o posterior, macOS advierte que una app así puede controlar tu Mac y ver lo que escribes. Sideby no registra ni envía lo que escribes."
+    ]
+  ],
+  "sources_title": "Fuentes (consultadas el 25 de diciembre de 2026)",
+  "sources": [
+    [
+      "Apple, «Íconos y atajos de teclado para colocar las ventanas en mosaico en la Mac».",
+      "https://support.apple.com/es-lamr/guide/mac-help/mchl9674d0b0/mac"
+    ],
+    [
+      "Apple, «Trabajar en varios espacios en la Mac».",
+      "https://support.apple.com/es-lamr/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, «Cambiar la configuración de Escritorio y Dock en la Mac»: Mission Control, «Las pantallas tienen Spaces separados».",
+      "https://support.apple.com/es-lamr/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, «Acomodar el escritorio de la Mac con el organizador visual».",
+      "https://support.apple.com/es-lamr/guide/mac-help/mchl534ba392/mac"
+    ],
+    [
+      "Apple, «Manual de uso de Atajos para Mac». Los nombres de las acciones son los de macOS 27.3.",
+      "https://support.apple.com/es-lamr/guide/shortcuts-mac/welcome/mac"
+    ],
+    [
+      "Apple, «Apagar o reiniciar la Mac».",
+      "https://support.apple.com/es-lamr/guide/mac-help/mchlp2522/mac"
+    ]
+  ]
+}

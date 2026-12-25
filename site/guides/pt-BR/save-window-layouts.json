@@ -1,0 +1,141 @@
+{
+  "title": "Mac: salvar e restaurar a disposição das janelas — Sideby",
+  "heading": "Como salvar a disposição das janelas no Mac e restaurá-la depois",
+  "description": "Mosaico, mesas e o app Atalhos posicionam as janelas, mas o macOS não tem um comando para salvar a disposição. Veja o que cada um faz e onde o Sideby ajuda.",
+  "link_label": "Guia: salvar e restaurar a disposição das janelas",
+  "eyebrow": "GUIA",
+  "published": "2026-12-25",
+  "updated": "Atualizado em 25 de dezembro de 2026",
+  "disclosure": "Esta página é publicada pelo Sideby, que desenvolve o app descrito mais abaixo. As opções do próprio macOS vêm primeiro.",
+  "intro": [
+    "Você deixa as janelas do jeito que quer: o editor bem largo, o navegador ao lado, o chat no canto. Aí passa para outra tarefa, ou reconecta o monitor depois de uma reunião, e acaba arrastando tudo de volta na mão. Veja o que o macOS faz sozinho, o que ele não faz e quando um app é necessário."
+  ],
+  "sections": [
+    {
+      "id": "tile",
+      "title": "O mais rápido: organizar as janelas em mosaico de novo",
+      "blocks": [
+        "No macOS 15 ou posterior, você pode enviar uma janela a uma parte fixa da tela. Deixe o cursor sobre o botão verde no canto da janela, escolha Janela > Mover e Redimensionar ou use um atalho:[^1]",
+        {
+          "list": [
+            "**Fn-Control-Seta para a esquerda ou Seta para a direita** move a janela para a metade esquerda ou direita. **Fn-Control-F** faz a janela preencher a mesa inteira.[^1]",
+            "**Fn-Control-Shift-Seta para a esquerda** coloca a janela ativa à esquerda e uma segunda janela à direita.[^1]",
+            "**Fn-Control-R** devolve à janela o tamanho que ela tinha antes do mosaico.[^1]"
+          ]
+        },
+        "O mosaico trabalha com metades e quartos e não memoriza a disposição. Na próxima vez, você pressiona as mesmas teclas de novo."
+      ]
+    },
+    {
+      "id": "desktops",
+      "title": "O mais próximo de uma disposição salva: uma mesa por tarefa",
+      "blocks": [
+        "Você pode criar até 16 Spaces, também chamados de mesas. No Mission Control, adicione um para cada tarefa, arrume as janelas uma vez e alterne entre eles com Control-Seta para a esquerda e Control-Seta para a direita.[^2] Cada Space mantém suas próprias janelas, então a disposição continua lá quando você volta.",
+        "Para um app abrir no lugar certo, clique no ícone dele no Dock com a tecla Control pressionada e escolha Opções. Em “Atribuir a”, selecione **“Esta Mesa”** ou uma opção com o número da tela, como **“Mesa na Tela 1”**.[^2]",
+        "Há dois limites. Enquanto **“As telas têm Spaces separados”** está ativado, cada tela tem seus próprios Spaces,[^3] e você troca uma tela por vez. Além disso, uma mesa guarda uma só disposição: ela não mostra as mesmas janelas arrumadas de dois jeitos."
+      ]
+    },
+    {
+      "id": "built-in",
+      "title": "Outras ferramentas que já vêm no macOS",
+      "blocks": [
+        {
+          "list": [
+            "**Organizador Visual**: mantém as janelas em grupos que você arruma do seu jeito. Ao mudar de grupo, todos os apps dele abrem no centro da tela.[^4]",
+            "**Atalhos**: tem as ações “Buscar Janelas”, “Mover Janela” e “Redimensionar Janela”.[^5] Você pode criar um atalho que leva determinadas janelas à posição e ao tamanho que digitar. Serve para uma disposição que quase não muda, porque a configuração é feita janela por janela.",
+            "**“Reabrir as janelas ao iniciar a sessão”**: é uma opção ao reiniciar ou desligar o Mac e traz de volta as janelas que estavam abertas.[^6] Ela restaura o que estava aberto, não uma disposição que você escolheu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "O que o macOS não faz",
+      "blocks": [
+        "Nenhum desses recursos registra como as janelas estão na tela para você recuperar essa disposição depois. Os guias da Apple listados abaixo também não descrevem um comando para isso. Se é isso que você quer, vai precisar de um app."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Como fazer com o Sideby",
+      "blocks": [
+        "O Sideby é um app da barra de menus para Macs com Apple silicon e macOS 14 ou posterior. Ele salva a disposição que você tem no momento e a traz de volta quando você a escolhe.",
+        {
+          "steps": [
+            "Arrume as janelas. Segure **⌥⇧Space** e escolha **“Salvar a disposição atual”**. O Sideby guarda a posição, o tamanho e a ordem das janelas visíveis, além do Space de cada tela.",
+            "Arrume tudo para outra tarefa e salve de novo. A nova disposição pode usar outros Spaces ou a mesma mesa com as janelas em outro layout.",
+            "Para voltar, segure ⌥⇧Space e clique na imagem de uma disposição, ou use o atalho dela (de ⌥⇧1 a ⌥⇧9, depois ⌥⇧0). Todas as telas da disposição vão para o Space salvo e as janelas voltam ao lugar."
+          ]
+        },
+        "Se depois disso você moveu ou redimensionou janelas, escolha a mesma disposição de novo e elas voltam ao lugar.",
+        "O que o Sideby não faz:",
+        {
+          "list": [
+            "Trazer de volta janelas que você fechou, nem as janelas de um app que você encerrou e abriu de novo, inclusive depois de reiniciar o Mac. Uma janela reaberta conta como nova: arrume-a e salve uma nova disposição.",
+            "Trazer uma janela de outro Space. Se o macOS levou uma janela para outra mesa quando você desconectou um monitor, o Sideby a ignora e informa quantas janelas ignorou.",
+            "Agir sozinho quando você conecta um monitor. Quem escolhe a disposição é você.",
+            "Salvar janelas minimizadas ou totalmente escondidas atrás de outras.",
+            "Restaurar layouts com o Organizador Visual ativado ou nos Spaces de apps em tela cheia. Alguns apps também limitam o quanto suas janelas podem diminuir ou aumentar."
+          ]
+        },
+        "O Sideby usa uma API privada do macOS (SkyLight) para ler em qual Space está cada tela e cada janela, sem alterar a Proteção da Integridade do Sistema (SIP). Esta versão foi testada no macOS 27.3 (M1 Pro) e não foi executada no macOS 14 Sonoma. O app está disponível em 10 idiomas, incluindo português."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Teste o Sideby",
+    "text": "US$12.99 uma única vez, sem assinatura. Teste todos os recursos por sete dias a partir da primeira vez que abrir o app, sem cartão nem cobrança automática.",
+    "download": "Baixar o teste grátis",
+    "pricing": "Ver o preço"
+  },
+  "faq_title": "Dúvidas frequentes",
+  "faqs": [
+    [
+      "O Mac consegue lembrar a posição das janelas sem outro software?",
+      "Em parte. Cada Space mantém as janelas onde você as deixou, o mosaico leva as janelas a lugares fixos e “Reabrir as janelas ao iniciar a sessão” restaura o que estava aberto.[^1][^2][^6] O macOS não tem um comando que salve uma disposição e a traga de volta quando você quiser."
+    ],
+    [
+      "O Sideby devolve minhas janelas ao lugar depois que eu desconecto um monitor?",
+      "Só as janelas que ainda estão na mesa que você salvou. Reconecte o monitor e escolha a disposição. Se o macOS levou uma janela para outra mesa, vá até essa mesa, entre no Mission Control e arraste a janela para o Space certo.[^2] Depois, escolha a disposição."
+    ],
+    [
+      "Uma disposição salva continua funcionando depois de reiniciar?",
+      "A disposição continua salva, mas as janelas dela não correspondem mais. Quando um app é aberto de novo, as janelas dele contam como novas; arrume-as e salve uma nova disposição."
+    ],
+    [
+      "Funciona com uma única tela?",
+      "Sim. Várias disposições podem usar a mesma mesa, cada uma com seu próprio layout de janelas."
+    ],
+    [
+      "Quais permissões o Sideby pede?",
+      "Acessibilidade (“Controle do Dispositivo e Acesso a Dados” no macOS 27.0–27.2, “Ignorar Proteção do Sistema e dos Apps” no macOS 27.3 ou posterior) para os atalhos e para devolver as janelas ao lugar, e a permissão de troca de telas para trocar de Space. A gravação de tela é opcional e serve só para as prévias. No macOS 27.3 ou posterior, o macOS avisa que um app assim pode controlar o Mac e ver o que você digita. O Sideby não registra nem envia o que você digita."
+    ]
+  ],
+  "sources_title": "Fontes (consultadas em 25 de dezembro de 2026)",
+  "sources": [
+    [
+      "Apple, “Ícones e atalhos de teclado para organização de janelas em mosaico no Mac”.",
+      "https://support.apple.com/pt-br/guide/mac-help/mchl9674d0b0/mac"
+    ],
+    [
+      "Apple, “Trabalhe em diversos espaços no Mac”.",
+      "https://support.apple.com/pt-br/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, “Altere os ajustes de Mesa e Dock no Mac”: Mission Control, “As telas têm Spaces separados”.",
+      "https://support.apple.com/pt-br/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, “Organize a mesa do Mac com o Organizador Visual”.",
+      "https://support.apple.com/pt-br/guide/mac-help/mchl534ba392/mac"
+    ],
+    [
+      "Apple, “Manual do Usuário do app Atalhos do Mac”. Os nomes das ações são os do macOS 27.3.",
+      "https://support.apple.com/pt-br/guide/shortcuts-mac/welcome/mac"
+    ],
+    [
+      "Apple, “Desligue ou reinicie o Mac”.",
+      "https://support.apple.com/pt-br/guide/mac-help/mchlp2522/mac"
+    ]
+  ]
+}

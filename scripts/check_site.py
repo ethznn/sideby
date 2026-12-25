@@ -67,7 +67,7 @@ expected.add('assets/sideby-review-demo-ko.mp4')
 expected.update(f'assets/sideby-og-{code.lower()}.png' for code in languages)
 expected.update(prefix + slug + '/index.html' for prefix in prefixes.values() for slug in policy_slugs + utility_slugs)
 # Guides, by language: indexed articles that each answer one search question.
-guides = {code: ['switch-spaces-all-displays'] for code in ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR', 'de', 'fr', 'it']}
+guides = {code: ['save-window-layouts', 'switch-spaces-all-displays'] for code in ['en', 'ko', 'ja', 'zh-Hant', 'es-419', 'pt-BR', 'de', 'fr', 'it']}
 guide_paths = [prefixes[code] + 'guides/' + slug + '/' for code in languages for slug in guides.get(code, [])]
 expected.update(path + 'index.html' for path in guide_paths)
 actual = {str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}

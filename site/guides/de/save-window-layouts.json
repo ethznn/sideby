@@ -1,0 +1,141 @@
+{
+  "title": "Mac: Fensterpositionen sichern und wiederherstellen — Sideby",
+  "heading": "So sicherst du auf dem Mac eine Fensteranordnung und stellst sie wieder her",
+  "description": "Kacheln, Schreibtische und Kurzbefehle platzieren Fenster, aber macOS hat keinen Befehl, um die Anordnung zu sichern. Was sie können und wann Sideby hilft.",
+  "link_label": "Anleitung: Fensteranordnung sichern und wiederherstellen",
+  "eyebrow": "ANLEITUNG",
+  "published": "2026-12-25",
+  "updated": "Aktualisiert am 25. Dezember 2026",
+  "disclosure": "Diese Seite stammt von Sideby, dem Anbieter der unten beschriebenen App. Die Bordmittel von macOS stehen zuerst.",
+  "intro": [
+    "Deine Fenster liegen genau richtig: der Editor breit, der Browser daneben, der Chat in der Ecke. Dann wechselst du zu einer anderen Aufgabe oder schließt den Monitor nach einer Besprechung wieder an und ziehst am Ende alles von Hand zurück. Hier liest du, was macOS dabei selbst kann, was nicht und wann du eine App brauchst."
+  ],
+  "sections": [
+    {
+      "id": "tile",
+      "title": "Am schnellsten: Fenster wieder als Kacheln anordnen",
+      "blocks": [
+        "Ab macOS 15 kannst du ein Fenster an eine feste Stelle auf dem Bildschirm setzen. Platziere den Zeiger über der grünen Taste in der Ecke des Fensters, wähle „Fenster“ > „Bewegen & Skalieren“ oder drücke einen Tastaturkurzbefehl:[^1]",
+        {
+          "list": [
+            "**Fn-Control-Linkspfeil oder Fn-Control-Rechtspfeil** bewegt das Fenster in die linke oder rechte Hälfte. Mit **Fn-Control-F** füllt es den ganzen Schreibtisch.[^1]",
+            "**Fn-Control-Umschalt-Linkspfeil** setzt das aktive Fenster nach links und ein zweites nach rechts.[^1]",
+            "**Fn-Control-R** gibt dem Fenster die Größe zurück, die es vor der Kachelanordnung hatte.[^1]"
+          ]
+        },
+        "Kacheln gibt es als Hälften und Viertel, und macOS merkt sich die Anordnung nicht. Beim nächsten Mal drückst du dieselben Tasten noch einmal."
+      ]
+    },
+    {
+      "id": "desktops",
+      "title": "Am nächsten an einer gesicherten Anordnung: ein Schreibtisch pro Aufgabe",
+      "blocks": [
+        "Du kannst bis zu 16 Spaces anlegen, die auch Schreibtische heißen. Füge in Mission Control für jede Aufgabe einen hinzu, ordne die Fenster dort einmal an und wechsle mit Control-Linkspfeil und Control-Rechtspfeil hin und her.[^2] Jeder Space behält seine Fenster, deshalb ist die Anordnung noch da, wenn du zurückkommst.",
+        "Damit sich eine App am richtigen Ort öffnet, klicke bei gedrückter Control-Taste auf ihr Symbol im Dock und wähle „Optionen“. Wähle dann unter „Zuweisen zu“ den Eintrag **„Dieser Schreibtisch“** oder einen Eintrag mit der Nummer des Monitors, zum Beispiel **„Schreibtisch auf Display 1“**.[^2]",
+        "Das hat zwei Grenzen. Solange **„Monitore verwenden verschiedene Spaces“** eingeschaltet ist, hat jeder Monitor seine eigenen Spaces,[^3] und du wechselst sie auf jedem Monitor einzeln. Außerdem hat ein Schreibtisch nur eine Anordnung: Dieselben Fenster in zwei verschiedenen Anordnungen kann er nicht zeigen."
+      ]
+    },
+    {
+      "id": "built-in",
+      "title": "Weitere Bordmittel von macOS",
+      "blocks": [
+        {
+          "list": [
+            "**Stage Manager** hält Fenster in Gruppen zusammen, die du selbst anordnest. Wechselst du zu einer Gruppe, öffnen sich alle Apps dieser Gruppe in der Mitte des Bildschirms.[^4]",
+            "**Kurzbefehle** bietet die Aktionen „Fenster suchen“, „Fenster bewegen“ und „Fenstergröße ändern“.[^5] Du kannst einen Kurzbefehl erstellen, der bestimmte Fenster an die Position und auf die Größe bringt, die du eingibst. Das passt zu einer Anordnung, die sich selten ändert, denn du richtest jedes Fenster einzeln ein.",
+            "**„Beim Anmelden alle Fenster wieder öffnen“** ist eine Option beim Neustarten oder Ausschalten. Sie bringt deine offenen Fenster zurück.[^6] Wiederhergestellt wird, was offen war, nicht eine Anordnung, die du ausgewählt hast."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "Was macOS nicht macht",
+      "blocks": [
+        "Keine dieser Funktionen hält die Anordnung auf deinem Bildschirm fest, damit du sie später wieder aufrufen kannst. Auch die unten genannten Anleitungen von Apple beschreiben keinen solchen Befehl. Wenn du genau das möchtest, brauchst du eine App."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "So geht es mit Sideby",
+      "blocks": [
+        "Sideby ist eine App für die Menüleiste auf Macs mit Apple Chip und macOS 14 oder neuer. Sie sichert deine aktuelle Anordnung als Konfiguration und stellt sie wieder her, wenn du diese Konfiguration auswählst.",
+        {
+          "steps": [
+            "Ordne deine Fenster an. Halte **⌥⇧Space** gedrückt und wähle **„Aktuelle Konfiguration sichern“**. Sideby merkt sich Position, Größe und Reihenfolge der sichtbaren Fenster sowie den Space auf jedem Monitor.",
+            "Ordne alles für eine andere Aufgabe an und sichere noch einmal. Die neue Konfiguration kann andere Spaces nutzen oder denselben Schreibtisch mit anders angeordneten Fenstern.",
+            "Wenn du zurückkehren möchtest, halte ⌥⇧Space gedrückt und klicke auf das Bild einer Konfiguration oder drücke ihren Kurzbefehl (⌥⇧1 bis ⌥⇧9, danach ⌥⇧0). Alle Monitore der Konfiguration wechseln zu ihrem gesicherten Space, dann kehren die Fenster an ihren Platz zurück."
+          ]
+        },
+        "Hast du seitdem Fenster bewegt oder ihre Größe geändert, wähle dieselbe Konfiguration noch einmal aus. Dann kehren sie an ihren Platz zurück.",
+        "Was Sideby nicht macht:",
+        {
+          "list": [
+            "Geschlossene Fenster zurückholen. Das gilt ebenso für Fenster einer App, die du beendet und wieder geöffnet hast, auch nach einem Neustart des Mac. Ein erneut geöffnetes Fenster zählt als neu: Ordne es an und sichere eine neue Konfiguration.",
+            "Ein Fenster aus einem anderen Space holen. Hat macOS beim Trennen eines Monitors ein Fenster auf einen anderen Schreibtisch bewegt, überspringt Sideby es und zeigt dir, wie viele Fenster übersprungen wurden.",
+            "Von selbst handeln, wenn du einen Monitor anschließt. Die Konfiguration wählst du aus.",
+            "Minimierte Fenster sichern oder Fenster, die vollständig von anderen verdeckt sind.",
+            "Layouts bei eingeschaltetem Stage Manager oder in den Spaces von Vollbild-Apps wiederherstellen. Manche Apps begrenzen außerdem, wie klein oder groß ihre Fenster werden können."
+          ]
+        },
+        "Sideby nutzt eine private macOS-Schnittstelle (SkyLight), um zu lesen, in welchem Space sich jeder Monitor und jedes Fenster befindet. Der Systemintegritätsschutz (SIP) bleibt dabei unverändert. Diese Version wurde unter macOS 27.3 (M1 Pro) getestet, aber noch nicht unter macOS 14 Sonoma ausgeführt. Die App gibt es in 10 Sprachen, darunter Deutsch."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Sideby testen",
+    "text": "Einmalig US$12.99, kein Abo. Teste sieben Tage ab dem ersten Start alle Funktionen, ohne Karte und ohne automatische Abbuchung.",
+    "download": "Testversion laden",
+    "pricing": "Preis ansehen"
+  },
+  "faq_title": "Häufige Fragen",
+  "faqs": [
+    [
+      "Kann sich der Mac Fensterpositionen ohne Zusatzsoftware merken?",
+      "Teilweise. Jeder Space behält die Fenster dort, wo du sie gelassen hast, die Kachelanordnung setzt Fenster an feste Stellen, und „Beim Anmelden alle Fenster wieder öffnen“ stellt wieder her, was offen war.[^1][^2][^6] Einen Befehl, der eine Anordnung sichert und auf Wunsch zurückbringt, hat macOS nicht."
+    ],
+    [
+      "Bringt Sideby meine Fenster zurück, nachdem ich einen Monitor getrennt habe?",
+      "Nur die Fenster, die noch auf dem gesicherten Schreibtisch liegen. Schließe den Monitor wieder an und wähle die Konfiguration aus. Hat macOS ein Fenster auf einen anderen Schreibtisch bewegt, wechsle zu diesem Schreibtisch, öffne Mission Control und ziehe das Fenster in den richtigen Space.[^2] Wähle danach die Konfiguration aus."
+    ],
+    [
+      "Funktioniert eine gesicherte Anordnung noch nach einem Neustart?",
+      "Die Konfiguration bleibt erhalten, aber ihre Fenster passen nicht mehr dazu. Sobald eine App erneut geöffnet wurde, zählen ihre Fenster als neu. Ordne sie an und sichere eine neue Konfiguration."
+    ],
+    [
+      "Funktioniert das auch mit nur einem Monitor?",
+      "Ja. Mehrere Konfigurationen können denselben Schreibtisch nutzen, jede mit einem eigenen Fensterlayout."
+    ],
+    [
+      "Welche Berechtigungen braucht Sideby?",
+      "Bedienungshilfen (unter macOS 27.0–27.2 „Gerätesteuerung und Datenzugriff“, ab macOS 27.3 „Umgehen von Schutzfunktionen für System und Apps“) für die Kurzbefehle und das Zurücksetzen der Fenster sowie „Bildschirmwechsel“ für den Wechsel der Spaces. Bildschirmaufnahme ist optional und dient nur den Vorschauen. Ab macOS 27.3 warnt macOS, dass eine solche App deinen Mac steuern und Tastatureingaben sehen kann. Sideby zeichnet nicht auf, was du tippst, und sendet es auch nicht."
+    ]
+  ],
+  "sources_title": "Quellen (geprüft am 25. Dezember 2026)",
+  "sources": [
+    [
+      "Apple, „Symbole und Tastaturkurzbefehle für die Kachel-Fensteranordnung auf dem Mac“.",
+      "https://support.apple.com/de-de/guide/mac-help/mchl9674d0b0/mac"
+    ],
+    [
+      "Apple, „Verwenden mehrerer Spaces auf dem Mac“.",
+      "https://support.apple.com/de-de/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, „Ändern der Einstellungen ‚Schreibtisch & Dock‘ auf dem Mac“: Mission Control, „Monitore verwenden verschiedene Spaces“.",
+      "https://support.apple.com/de-de/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, „Verwalten des Mac-Schreibtischs mit Stage Manager“.",
+      "https://support.apple.com/de-de/guide/mac-help/mchl534ba392/mac"
+    ],
+    [
+      "Apple, „Kurzbefehle – Benutzerhandbuch für den Mac“. Die Namen der Aktionen stammen aus macOS 27.3.",
+      "https://support.apple.com/de-de/guide/shortcuts-mac/welcome/mac"
+    ],
+    [
+      "Apple, „Ausschalten oder erneutes Starten des Mac“.",
+      "https://support.apple.com/de-de/guide/mac-help/mchlp2522/mac"
+    ]
+  ]
+}

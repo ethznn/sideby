@@ -1,0 +1,141 @@
+{
+  "title": "Save Window Layouts on a Mac and Bring Them Back — Sideby",
+  "heading": "How to save a window layout on a Mac and bring it back",
+  "description": "Tiling, desktops and Shortcuts can place your windows, but macOS has no command to save an arrangement. What each can do, and where Sideby helps.",
+  "link_label": "Guide: save and restore window layouts",
+  "eyebrow": "GUIDE",
+  "published": "2026-12-25",
+  "updated": "Updated 25 December 2026",
+  "disclosure": "This page is published by Sideby, which makes the app described below. The built-in options come first.",
+  "intro": [
+    "You get your windows where you want them: the editor wide, the browser beside it, chat in the corner. Then you switch to another job, or plug the monitor back in after a meeting, and end up dragging everything back by hand. Here is what macOS can do about that on its own, what it can't, and where an app comes in."
+  ],
+  "sections": [
+    {
+      "id": "tile",
+      "title": "Quickest: tile the windows again",
+      "blocks": [
+        "On macOS 15 and later, you can send a window to a set part of the screen. Hold the pointer over the green button in its corner, choose Window > Move & Resize, or press a shortcut:[^1]",
+        {
+          "list": [
+            "**Fn–Control–Left Arrow or Right Arrow** moves the window to the left or right half. **Fn–Control–F** fills the desktop with it.[^1]",
+            "**Fn–Control–Shift–Left Arrow** puts the active window on the left and a second one on the right.[^1]",
+            "**Fn–Control–R** returns a window to the size it had before you tiled it.[^1]"
+          ]
+        },
+        "Tiling works in halves and quarters, and it doesn't remember an arrangement. Next time, you press the same keys again."
+      ]
+    },
+    {
+      "id": "desktops",
+      "title": "Closest to a saved layout: one desktop per job",
+      "blocks": [
+        "You can create up to 16 spaces, also called desktops. Add one for each job in Mission Control, arrange its windows once, and move between them with Control–Left Arrow and Control–Right Arrow.[^2] Each space keeps its own windows, so the arrangement is still there when you come back.",
+        "To have an app open in the right place, Control-click its icon in the Dock and choose Options. Under Assign To, choose **This Desktop**, or **Desktop on Display** and the display's number.[^2]",
+        "This has two limits. While **Displays have separate Spaces** is on, each display has its own set,[^3] and you switch them one display at a time. And one desktop holds one arrangement: it can't show the same windows laid out two ways."
+      ]
+    },
+    {
+      "id": "built-in",
+      "title": "Other tools that come with macOS",
+      "blocks": [
+        {
+          "list": [
+            "**Stage Manager** keeps windows in groups that you arrange yourself. When you switch to a group, all of its apps open in the center of the screen.[^4]",
+            "**Shortcuts** has Find Windows, Move Window and Resize Window actions.[^5] You can build a shortcut that sends particular windows to positions and sizes you enter. It suits a layout that rarely changes, because you set it up window by window.",
+            "**Reopen windows when logging in**, an option when you restart or shut down, brings your open windows back.[^6] It restores what was open, not a layout you picked."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "What macOS doesn't do",
+      "blocks": [
+        "None of these records the arrangement on your screen so that you can call it back later. The Apple guides listed below don't describe a command for that. If that is what you want, you need an app."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "How Sideby does it",
+      "blocks": [
+        "Sideby is a menu bar app for Apple silicon Macs with macOS 14 or later. It saves the arrangement you have now as a setup, and puts it back when you choose that setup.",
+        {
+          "steps": [
+            "Arrange your windows. Hold **⌥⇧Space** and choose **Save current setup**. Sideby records the position, size and front-to-back order of the windows you can see, and which Space each display is on.",
+            "Arrange things for another job and save again. The new setup can use other Spaces, or the same desktop with its windows laid out differently.",
+            "To go back, hold ⌥⇧Space and click a setup's picture, or press its shortcut (⌥⇧1 to ⌥⇧9, then ⌥⇧0). Every display in the setup goes to its saved Space, then the windows return to their places."
+          ]
+        },
+        "If you have moved or resized windows since, choose the same setup again and they go back.",
+        "What it does not do:",
+        {
+          "list": [
+            "Bring back windows you closed, or windows of an app you quit and reopened, including after you restart your Mac. A reopened window counts as a new one, so arrange it and save a new setup.",
+            "Pull a window out of another Space. If macOS moved a window to a different desktop when you unplugged a monitor, Sideby skips it and tells you how many windows it skipped.",
+            "Act by itself when you plug in a monitor. You choose the setup.",
+            "Save minimized windows, or windows completely hidden behind others.",
+            "Restore layouts with Stage Manager on, or in full-screen app Spaces. Some apps also limit how small or large their windows can be."
+          ]
+        },
+        "Sideby uses a private macOS API (SkyLight) to read which Space each display and window is on, with no changes to System Integrity Protection. This release was tested on macOS 27.3 (M1 Pro); it has not been run on macOS 14 Sonoma. The app is available in 10 languages."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Try Sideby",
+    "text": "US$12.99 once, no subscription. Try every feature for seven days from first launch, with no card or automatic charge.",
+    "download": "Download free trial",
+    "pricing": "See pricing"
+  },
+  "faq_title": "Questions",
+  "faqs": [
+    [
+      "Can a Mac remember window positions without extra software?",
+      "Partly. Each space keeps its windows where you left them, tiling sends windows to set places, and Reopen windows when logging in restores what was open.[^1][^2][^6] macOS has no command that saves an arrangement and brings it back on request."
+    ],
+    [
+      "Will Sideby put my windows back after I unplug a monitor?",
+      "Only the windows that are still on the desktop you saved. Plug the monitor back in and choose the setup. If macOS moved a window to another desktop, go to that desktop, enter Mission Control and drag the window to the right space,[^2] then choose the setup."
+    ],
+    [
+      "Do saved layouts survive a restart?",
+      "The setup stays, but its windows don't match any more. Once an app has been reopened, its windows count as new ones, so arrange them and save a new setup."
+    ],
+    [
+      "Does it work with one display?",
+      "Yes. Several setups can share one desktop, each with its own window layout."
+    ],
+    [
+      "Which permissions does Sideby ask for?",
+      "Accessibility (Device Control and Data Access on macOS 27.0–27.2, System & App Protection Override on macOS 27.3 and later) for its shortcuts and for putting windows back, and Screen Switching access to change Spaces. Screen Recording is optional and only used for previews. On macOS 27.3 and later, macOS warns that such an app can control your Mac and see keystrokes; Sideby doesn't record or send what you type."
+    ]
+  ],
+  "sources_title": "Sources (checked 25 December 2026)",
+  "sources": [
+    [
+      "Apple, “Mac window tiling icons & keyboard shortcuts”.",
+      "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"
+    ],
+    [
+      "Apple, “Work in multiple spaces on Mac”.",
+      "https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/mac"
+    ],
+    [
+      "Apple, “Change Desktop & Dock settings on Mac”: Mission Control, “Displays have separate Spaces”.",
+      "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac"
+    ],
+    [
+      "Apple, “Organize your Mac desktop with Stage Manager”.",
+      "https://support.apple.com/guide/mac-help/use-stage-manager-mchl534ba392/mac"
+    ],
+    [
+      "Apple, “Shortcuts User Guide for Mac”. The action names are the ones in macOS 27.3.",
+      "https://support.apple.com/guide/shortcuts-mac/welcome/mac"
+    ],
+    [
+      "Apple, “Shut down or restart your Mac”.",
+      "https://support.apple.com/guide/mac-help/shut-down-or-restart-your-mac-mchlp2522/mac"
+    ]
+  ]
+}

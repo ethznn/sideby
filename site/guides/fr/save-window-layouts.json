@@ -1,0 +1,141 @@
+{
+  "title": "Mac : mémoriser et restaurer la position des fenêtres — Sideby",
+  "heading": "Comment enregistrer la disposition des fenêtres sur Mac et la rétablir",
+  "description": "Mosaïque, bureaux et Raccourcis placent vos fenêtres, mais macOS n’a pas de commande pour enregistrer leur disposition. Leur rôle, et quand Sideby est utile.",
+  "link_label": "Guide : enregistrer et rétablir la disposition des fenêtres",
+  "eyebrow": "GUIDE",
+  "published": "2026-12-25",
+  "updated": "Mis à jour le 25 décembre 2026",
+  "disclosure": "Cette page est publiée par Sideby, éditeur de l’app présentée plus bas. Les solutions intégrées à macOS viennent en premier.",
+  "intro": [
+    "Vos fenêtres sont exactement là où vous les voulez : l’éditeur en grand, le navigateur à côté, la messagerie dans un coin. Puis vous passez à une autre tâche, ou vous rebranchez l’écran après une réunion, et vous finissez par tout remettre en place à la main. Voici ce que macOS sait faire seul, ce qu’il ne sait pas faire, et dans quels cas une app est nécessaire."
+  ],
+  "sections": [
+    {
+      "id": "tile",
+      "title": "Le plus rapide : remettre les fenêtres en mosaïque",
+      "blocks": [
+        "Sous macOS 15 ou version ultérieure, vous pouvez envoyer une fenêtre à un endroit précis de l’écran. Placez le pointeur sur le bouton vert dans l’angle de la fenêtre, choisissez Fenêtre > Déplacer et redimensionner, ou utilisez un raccourci clavier :[^1]",
+        {
+          "list": [
+            "**Fn-Contrôle-Flèche gauche ou Flèche droite** place la fenêtre sur la moitié gauche ou droite. Avec **Fn-Contrôle-F**, elle remplit tout le bureau.[^1]",
+            "**Fn-Contrôle-Majuscule-Flèche gauche** place la fenêtre active à gauche et une deuxième fenêtre à droite.[^1]",
+            "**Fn-Contrôle-R** redonne à la fenêtre la taille qu’elle avait avant la mosaïque.[^1]"
+          ]
+        },
+        "La mosaïque fonctionne par moitiés et par quarts, et ne retient pas la disposition. La prochaine fois, il faudra appuyer de nouveau sur les mêmes touches."
+      ]
+    },
+    {
+      "id": "desktops",
+      "title": "Le plus proche d’une disposition enregistrée : un bureau par tâche",
+      "blocks": [
+        "Vous pouvez créer jusqu’à 16 Spaces, aussi appelés bureaux. Ajoutez-en un par tâche dans Mission Control, disposez-y vos fenêtres une fois, puis passez de l’un à l’autre avec Contrôle-Flèche gauche et Contrôle-Flèche droite.[^2] Chaque Space garde ses propres fenêtres : la disposition est toujours là quand vous revenez.",
+        "Pour qu’une app s’ouvre au bon endroit, cliquez sur son icône dans le Dock en maintenant la touche Contrôle enfoncée et choisissez Options. Sous « Attribuer à », choisissez **« Ce bureau »** ou une option qui indique le numéro de l’écran, comme **« Bureau sur l’écran 1 »**.[^2]",
+        "Cette méthode a deux limites. Tant que **« Les écrans disposent de Spaces distincts »** est activé, chaque écran a ses propres Spaces[^3] et il faut en changer écran par écran. De plus, un bureau n’a qu’une seule disposition : il ne peut pas présenter les mêmes fenêtres de deux façons."
+      ]
+    },
+    {
+      "id": "built-in",
+      "title": "Les autres outils fournis avec macOS",
+      "blocks": [
+        {
+          "list": [
+            "**Stage Manager** garde vos fenêtres en groupes que vous disposez vous-même. Quand vous passez à un groupe, toutes ses apps s’ouvrent au centre de l’écran.[^4]",
+            "**Raccourcis** propose les actions « Trouver des fenêtres », « Déplacer une fenêtre » et « Redimensionner la fenêtre ».[^5] Vous pouvez créer un raccourci qui place certaines fenêtres à la position et à la taille que vous saisissez. C’est adapté à une disposition qui change rarement, car tout se règle fenêtre par fenêtre.",
+            "**« Rouvrir les fenêtres à l’ouverture de session »** est une option proposée quand vous redémarrez ou éteignez le Mac. Elle rouvre les fenêtres qui étaient ouvertes.[^6] Vous retrouvez ce qui était ouvert, pas une disposition que vous avez choisie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "Ce que macOS ne fait pas",
+      "blocks": [
+        "Aucune de ces fonctions n’enregistre la disposition affichée à l’écran pour que vous puissiez la rappeler plus tard. Les guides d’Apple cités plus bas ne décrivent pas non plus de commande pour cela. Si c’est ce que vous cherchez, il vous faut une app."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Comment faire avec Sideby",
+      "blocks": [
+        "Sideby est une app de barre des menus pour les Mac avec puce Apple sous macOS 14 ou version ultérieure. Elle enregistre votre disposition actuelle sous forme de configuration, puis la rétablit quand vous choisissez cette configuration.",
+        {
+          "steps": [
+            "Disposez vos fenêtres. Maintenez **⌥⇧Space** et choisissez **« Enregistrer la configuration actuelle »**. Sideby retient la position, la taille et l’ordre des fenêtres visibles, ainsi que le Space de chaque écran.",
+            "Disposez tout pour une autre tâche et enregistrez de nouveau. La nouvelle configuration peut utiliser d’autres Spaces, ou le même bureau avec des fenêtres disposées autrement.",
+            "Pour revenir, maintenez ⌥⇧Space et cliquez sur l’image d’une configuration, ou utilisez son raccourci (⌥⇧1 à ⌥⇧9, puis ⌥⇧0). Tous les écrans de la configuration passent au Space enregistré, puis les fenêtres reprennent leur place."
+          ]
+        },
+        "Si vous avez déplacé ou redimensionné des fenêtres depuis, choisissez de nouveau la même configuration : elles reprennent leur place.",
+        "Ce que Sideby ne fait pas :",
+        {
+          "list": [
+            "Faire revenir les fenêtres que vous avez fermées, ni celles d’une app que vous avez quittée puis rouverte, y compris après un redémarrage du Mac. Une fenêtre rouverte compte comme nouvelle : disposez-la et enregistrez une nouvelle configuration.",
+            "Ramener une fenêtre depuis un autre Space. Si macOS a déplacé une fenêtre vers un autre bureau quand vous avez débranché un écran, Sideby l’ignore et vous indique combien de fenêtres ont été ignorées.",
+            "Agir tout seul quand vous branchez un écran. C’est vous qui choisissez la configuration.",
+            "Enregistrer les fenêtres minimisées ou entièrement cachées par d’autres.",
+            "Rétablir une disposition quand Stage Manager est activé ou dans les Spaces des apps en plein écran. Certaines apps limitent aussi la taille minimale ou maximale de leurs fenêtres."
+          ]
+        },
+        "Sideby utilise une API privée de macOS (SkyLight) pour lire dans quel Space se trouvent chaque écran et chaque fenêtre, sans modifier la protection de l’intégrité du système (SIP). Cette version a été testée sous macOS 27.3 (M1 Pro) ; elle n’a pas été exécutée sous macOS 14 Sonoma. L’app est disponible en 10 langues, dont le français."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Essayer Sideby",
+    "text": "US$12.99 en une fois, sans abonnement. Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement, sans carte ni prélèvement automatique.",
+    "download": "Télécharger l’essai gratuit",
+    "pricing": "Voir les tarifs"
+  },
+  "faq_title": "Questions fréquentes",
+  "faqs": [
+    [
+      "Un Mac peut-il retenir la position des fenêtres sans logiciel supplémentaire ?",
+      "En partie. Chaque Space garde les fenêtres là où vous les avez laissées, la mosaïque les envoie à des emplacements fixes et « Rouvrir les fenêtres à l’ouverture de session » rouvre ce qui était ouvert.[^1][^2][^6] macOS n’a pas de commande qui enregistre une disposition et la rétablit à la demande."
+    ],
+    [
+      "Sideby remet-il mes fenêtres en place si je débranche un écran ?",
+      "Seulement celles qui sont encore sur le bureau que vous avez enregistré. Rebranchez l’écran et choisissez la configuration. Si macOS a déplacé une fenêtre vers un autre bureau, allez sur ce bureau, ouvrez Mission Control et faites glisser la fenêtre vers le bon Space.[^2] Choisissez ensuite la configuration."
+    ],
+    [
+      "Une disposition enregistrée fonctionne-t-elle encore après un redémarrage ?",
+      "La configuration est conservée, mais ses fenêtres ne correspondent plus. Une fois une app rouverte, ses fenêtres comptent comme nouvelles : disposez-les et enregistrez une nouvelle configuration."
+    ],
+    [
+      "Est-ce que cela fonctionne avec un seul écran ?",
+      "Oui. Plusieurs configurations peuvent partager un même bureau, chacune avec sa propre disposition de fenêtres."
+    ],
+    [
+      "Quelles autorisations Sideby demande-t-il ?",
+      "Accessibilité (« Contrôle de l’appareil et accès aux données » sous macOS 27.0 à 27.2, « Ignorer les protections du système et des apps » sous macOS 27.3 ou version ultérieure) pour ses raccourcis et la remise en place des fenêtres, et « Changement de Space » pour changer de Space. L’enregistrement de l’écran est facultatif et ne sert qu’aux aperçus. Sous macOS 27.3 ou version ultérieure, macOS avertit qu’une telle app peut contrôler votre Mac et voir les touches que vous tapez. Sideby n’enregistre ni n’envoie ce que vous tapez."
+    ]
+  ],
+  "sources_title": "Sources (vérifiées le 25 décembre 2026)",
+  "sources": [
+    [
+      "Apple, « Disposer les fenêtres en mosaïque et raccourcis clavier sur Mac ».",
+      "https://support.apple.com/fr-fr/guide/mac-help/mchl9674d0b0/mac"
+    ],
+    [
+      "Apple, « Utiliser plusieurs espaces sur Mac ».",
+      "https://support.apple.com/fr-fr/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, « Modifier les réglages “Bureau et Dock” sur Mac » : Mission Control, « Les écrans disposent de Spaces distincts ».",
+      "https://support.apple.com/fr-fr/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, « Organiser le bureau Mac avec “Stage Manager” ».",
+      "https://support.apple.com/fr-fr/guide/mac-help/mchl534ba392/mac"
+    ],
+    [
+      "Apple, « Guide d’utilisation de Raccourcis pour Mac ». Les noms des actions sont ceux de macOS 27.3.",
+      "https://support.apple.com/fr-fr/guide/shortcuts-mac/welcome/mac"
+    ],
+    [
+      "Apple, « Éteindre ou redémarrer le Mac ».",
+      "https://support.apple.com/fr-fr/guide/mac-help/mchlp2522/mac"
+    ]
+  ]
+}
