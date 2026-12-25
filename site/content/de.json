@@ -1,8 +1,8 @@
 {
   "feedback_label": "Problem melden oder Idee vorschlagen",
   "lang": "de",
-  "title": "Sideby — Spaces aller Mac-Displays per gesicherter Konfiguration wechseln",
-  "description": "Sichere für jede Aufgabe eine Konfiguration, wähle sie per Vorschau und wechsle die Spaces aller Displays deines Mac gleichzeitig – deine offenen Fenster kehren an ihren Platz zurück. Auf einem großen Display sicherst du mehrere Fensterlayouts.",
+  "title": "Mac-App: Spaces aller Monitore gleichzeitig wechseln — Sideby",
+  "description": "Gesicherte Konfiguration wählen: Die Schreibtische (Spaces) aller Monitore wechseln gemeinsam, Fenster kehren zurück. 7 Tage gratis, einmalig US$12.99.",
   "skip": "Zum Inhalt springen",
   "nav_how": "So geht’s",
   "nav_faq": "Fragen",
@@ -36,7 +36,7 @@
     ],
     [
       "Öffnet es Apps erneut oder stellt es jedes Fenster wieder her?",
-      "Nach dem Wechsel der Spaces stellt Sideby gespeicherte Fenster wieder her, die auf den normalen Ziel-Schreibtischen noch verfügbar sind. Es öffnet keine Apps, Dokumente oder Tabs erneut und holt keine Fenster aus einem anderen Space. Bei Vollbild-Apps werden nur die Spaces gewechselt. Die Wiederherstellung von Layouts funktioniert bei ausgeschaltetem Stage Manager und hängt von den Größenbeschränkungen der Apps ab."
+      "Nach dem Wechsel der Spaces stellt Sideby gespeicherte Fenster wieder her, die auf den normalen Ziel-Schreibtischen noch verfügbar sind. Es öffnet keine Apps, Dokumente oder Tabs erneut und holt keine Fenster aus einem anderen Space. Bei Vollbild-Apps werden nur die Spaces gewechselt. Die Wiederherstellung von Layouts funktioniert bei ausgeschaltetem Stage Manager und hängt von den Größenbeschränkungen der Apps ab. Beendest du eine App und öffnest sie erneut oder startest du deinen Mac neu, gelten ihre Fenster als neu: Ordne sie an und sichere eine neue Konfiguration."
     ],
     [
       "Was passiert, wenn ich einen Monitor trenne?",
@@ -144,8 +144,8 @@
   "transfer_help": "Mac ersetzen",
   "buy_button": "Sideby kaufen",
   "demo_title": "Arbeitsbereich speichern. Wechseln. Zurückkommen.",
-  "lede_strong": "Gesicherte Konfigurationen, die alle Displays gleichzeitig wechseln und deine offenen Fenster an ihren Platz zurückbringen.",
-  "lede_rest": "Halte ⌥⇧Space gedrückt und wähle eine per Vorschau. Funktioniert auch mit einem einzigen großen Display.",
+  "lede_strong": "Sideby ist eine Mac-App für die Menüleiste, die die Schreibtische (Spaces) aller Displays gleichzeitig wechselt und deine offenen Fenster an ihren Platz zurückbringt.",
+  "lede_rest": "Sichere für jede Aufgabe eine Konfiguration, halte ⌥⇧Space gedrückt und wähle sie per Vorschau. Funktioniert auch mit einem einzigen großen Display.",
   "hero_trial": "Testversion laden",
   "hero_buy": "Einmal kaufen, US$12.99",
   "hero_facts": [
@@ -270,7 +270,7 @@
     "title": "Sideby laden",
     "description": "Lade die Testversion von Sideby für den Mac, installiere sie in drei Schritten und erfahre vorab, was macOS 27.3 fragt, bevor du Zugriff erlaubst.",
     "heading": "Sideby in drei Schritten installieren.",
-    "summary": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Getestet mit macOS 27.3 (M1 Pro).",
+    "summary": "Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Getestet mit macOS 27.3 (M1 Pro). Von Apple auf Schadsoftware geprüft und beglaubigt.",
     "manual": "Lade das Installationsprogramm und starte deine siebentägige Testphase.",
     "started": "Sideby.dmg wird geladen. Falls der Download nicht startet, nutze den Button.",
     "button": "Sideby.dmg laden",
@@ -300,7 +300,9 @@
       "Was du tippst, wird weder aufgezeichnet noch gesendet. Die Bildschirmaufnahme ist eine eigene, optionale Berechtigung nur für Vorschauen, und die Bilder bleiben auf deinem Mac."
     ],
     "buy_title": "Sieben Tage testen, dann entscheiden.",
-    "buy_text": "Die Testphase beginnt beim ersten Start, ohne Karte und ohne automatische Abbuchung. Danach kostet Sideby einmalig US$12.99 – für eine Person auf bis zu zwei Macs."
+    "buy_text": "Die Testphase beginnt beim ersten Start, ohne Karte und ohne automatische Abbuchung. Danach kostet Sideby einmalig US$12.99 – für eine Person auf bis zu zwei Macs.",
+    "try_title": "Das kannst du zuerst ausprobieren",
+    "try_text": "Halte ⌥⇧Space gedrückt und wähle „Aktuelle Konfiguration sichern“. Verschiebe ein Fenster, halte ⌥⇧Space erneut gedrückt und klicke auf die Konfiguration: Das Fenster kehrt zurück. Sichere dann auf einem anderen Schreibtisch eine zweite Konfiguration und wechsle hin und her."
   },
   "buy_page": {
     "title": "Kasse",
@@ -335,5 +337,6 @@
     "failed_title": "Die Zahlung wurde nicht abgeschlossen.",
     "failed_text": "Du kannst es erneut versuchen. Falls du glaubst, dass dir etwas berechnet wurde, schreib an support@sidebymac.app.",
     "retry": "Erneut zur Kasse"
-  }
+  },
+  "buy_note": "„Sideby kaufen“ öffnet die Bezahlseite von Dodo Payments. Dein Lizenzschlüssel kommt per E-Mail, und innerhalb von sieben Tagen nach dem Kauf kannst du eine volle Rückerstattung anfordern."
 }

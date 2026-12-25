@@ -74,7 +74,7 @@
             "Layouts bei eingeschaltetem Stage Manager wiederherstellen. Layouts funktionieren auf normalen Schreibtischen; bei Vollbild-Apps wird nur der Space gewechselt."
           ]
         },
-        "Zum Lesen und Wechseln der Spaces nutzt Sideby eine private macOS-Schnittstelle (SkyLight). Der Systemintegritätsschutz (SIP) bleibt dabei unverändert. Diese Version wurde unter macOS 27.3 (M1 Pro) getestet, aber noch nicht unter macOS 14 Sonoma ausgeführt. Die App gibt es in 10 Sprachen, darunter Deutsch."
+        "Sideby nutzt eine private macOS-Schnittstelle (SkyLight) nur, um zu lesen, in welchem Space sich jeder Monitor und jedes Fenster befindet. Gewechselt wird mit der gleichen Art von Eingabe wie beim Streichen auf dem Trackpad. Der Systemintegritätsschutz (SIP) bleibt unverändert. Diese Version wurde unter macOS 27.3 (M1 Pro) getestet, aber noch nicht unter macOS 14 Sonoma ausgeführt. Die App gibt es in 10 Sprachen, darunter Deutsch."
       ]
     }
   ],
@@ -89,6 +89,10 @@
     [
       "Kann der Mac die Spaces aller Monitore ohne Zusatzsoftware gleichzeitig wechseln?",
       "Nur, wenn du „Monitore verwenden verschiedene Spaces“ ausschaltest. Dann erscheinen Menüleiste und Dock nur auf dem Hauptmonitor, eine App im Vollbildmodus lässt die anderen Monitore leer, und Stage Manager ist nicht verfügbar.[^1][^2]"
+    ],
+    [
+      "Kann ich Schreibtische koppeln, etwa Schreibtisch 1 auf einem Monitor mit Schreibtisch 6 auf einem anderen?",
+      "Mit den macOS-Einstellungen nicht. In Sideby ist eine Konfiguration genau diese Kombination: Wechsle auf jedem Monitor zum gewünschten Schreibtisch und sichere die Konfiguration. Wählst du sie später aus, kehren die Monitore gemeinsam dorthin zurück."
     ],
     [
       "Muss ich den Systemintegritätsschutz (SIP) ausschalten?",

@@ -74,7 +74,7 @@
             "Ripristinare i layout con Stage Manager attivo. I layout funzionano sulle scrivanie normali; per le app a tutto schermo cambia solo lo spazio."
           ]
         },
-        "Sideby usa un’API privata di macOS (SkyLight) per leggere e cambiare gli spazi, senza modificare la protezione dell’integrità del sistema (SIP). Questa versione è stata testata su macOS 27.3 (M1 Pro); non è stata eseguita su macOS 14 Sonoma. L’app è disponibile in 10 lingue, tra cui l’italiano."
+        "Sideby usa un’API privata di macOS (SkyLight) solo per leggere in quale spazio si trovano ogni schermo e ogni finestra; per cambiare spazio invia lo stesso tipo di evento di uno scorrimento sul trackpad. Non modifica la protezione dell’integrità del sistema (SIP). Questa versione è stata testata su macOS 27.3 (M1 Pro); non è stata eseguita su macOS 14 Sonoma. L’app è disponibile in 10 lingue, tra cui l’italiano."
       ]
     }
   ],
@@ -89,6 +89,10 @@
     [
       "Il Mac può cambiare spazio su tutti gli schermi senza altri software?",
       "Solo disattivando “Gli schermi hanno spazi separati”. In questo caso la barra dei menu e il Dock compaiono solo sullo schermo principale, un’app a tutto schermo lascia vuoti gli altri schermi e Stage Manager non è disponibile.[^1][^2]"
+    ],
+    [
+      "Posso abbinare le scrivanie, ad esempio la Scrivania 1 di uno schermo con la Scrivania 6 di un altro?",
+      "Non con le impostazioni di macOS. In Sideby una configurazione è proprio questo abbinamento: vai alla scrivania desiderata su ogni schermo e salva la configurazione. Quando la scegli, gli schermi tornano insieme a quelle scrivanie."
     ],
     [
       "Devo disattivare la protezione dell’integrità del sistema (SIP)?",

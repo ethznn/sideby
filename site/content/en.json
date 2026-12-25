@@ -1,8 +1,8 @@
 {
   "feedback_label": "Report a problem or suggest an idea",
   "lang": "en",
-  "title": "Sideby — Saved setups that switch Spaces on all your Mac displays",
-  "description": "Save a setup for each task, pick it by its preview, and the Spaces on all your Mac displays switch at once, with your open windows back in place. On one big display, keep several window layouts.",
+  "title": "Mac app that switches Spaces on all displays at once — Sideby",
+  "description": "Pick a saved setup and the desktops (Spaces) on all your monitors switch together, with open windows back in place. Free 7-day trial, US$12.99 once.",
   "skip": "Skip to content",
   "nav_how": "How it works",
   "nav_faq": "Questions",
@@ -36,7 +36,7 @@
     ],
     [
       "Does it reopen apps or restore every window?",
-      "After switching Spaces, it restores saved windows still available on the destination ordinary desktops. It does not reopen apps, documents or tabs, or pull windows out of another Space. Full-screen apps switch Spaces only. Layout restoration supports Stage Manager off and is subject to app size restrictions."
+      "After switching Spaces, it restores saved windows still available on the destination ordinary desktops. It does not reopen apps, documents or tabs, or pull windows out of another Space. Full-screen apps switch Spaces only. Layout restoration supports Stage Manager off and is subject to app size restrictions. After you quit and reopen an app or restart your Mac, its windows count as new ones: arrange them and save a new setup."
     ],
     [
       "What if I disconnect a monitor?",
@@ -144,8 +144,8 @@
   "transfer_help": "Replace a Mac",
   "buy_button": "Buy Sideby",
   "demo_title": "Save a workspace. Switch away. Come back.",
-  "lede_strong": "Saved setups that switch every display at once and put your open windows back in place.",
-  "lede_rest": "Hold ⌥⇧Space and pick one by its preview. It works on one big display too.",
+  "lede_strong": "Sideby is a Mac menu bar app that switches the desktops (Spaces) on all your displays at once and puts your open windows back in place.",
+  "lede_rest": "Save a setup for each task, then hold ⌥⇧Space and pick it by its preview. It works on one big display too.",
   "hero_trial": "Download free trial",
   "hero_buy": "Buy once, US$12.99",
   "hero_facts": [
@@ -270,7 +270,7 @@
     "title": "Download Sideby",
     "description": "Download the Sideby trial for Mac, install it in three steps and see what macOS 27.3 asks before you allow access.",
     "heading": "Install Sideby in three steps.",
-    "summary": "Requires macOS 14 or later on an Apple silicon Mac. Tested on macOS 27.3 (M1 Pro).",
+    "summary": "Requires macOS 14 or later on an Apple silicon Mac. Tested on macOS 27.3 (M1 Pro). Notarized by Apple, which checked it for malicious software.",
     "manual": "Download the installer to start your seven-day trial.",
     "started": "Sideby.dmg is downloading. If it didn’t start, use the button.",
     "button": "Download Sideby.dmg",
@@ -300,7 +300,9 @@
       "It doesn’t record or send what you type. Screen Recording is a separate, optional permission used only for previews, and the images stay on your Mac."
     ],
     "buy_title": "Try it for seven days, then decide.",
-    "buy_text": "The trial starts at first launch, with no card or automatic charge. When you’re ready, Sideby is US$12.99 once for one person on up to two Macs."
+    "buy_text": "The trial starts at first launch, with no card or automatic charge. When you’re ready, Sideby is US$12.99 once for one person on up to two Macs.",
+    "try_title": "First thing to try",
+    "try_text": "Hold ⌥⇧Space and choose Save current setup. Move a window somewhere else, hold ⌥⇧Space again and click the setup: the window goes back. Then save another setup on a different desktop and switch between them."
   },
   "buy_page": {
     "title": "Checkout",
@@ -335,5 +337,6 @@
     "failed_title": "The payment wasn’t completed.",
     "failed_text": "You can try checkout again. If you think you were charged, email support@sidebymac.app.",
     "retry": "Try checkout again"
-  }
+  },
+  "buy_note": "“Buy Sideby” opens checkout by Dodo Payments. Your license key comes by email, and you can ask for a full refund within seven days."
 }

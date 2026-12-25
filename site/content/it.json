@@ -1,8 +1,8 @@
 {
   "feedback_label": "Segnala un problema o proponi un’idea",
   "lang": "it",
-  "title": "Sideby — Cambia gli spazi di tutti gli schermi del Mac con configurazioni salvate",
-  "description": "Salva una configurazione per ogni attività, sceglila dall’anteprima e cambia gli spazi di tutti gli schermi del Mac insieme, con le finestre aperte di nuovo al loro posto. Su un unico grande schermo, salva più layout delle finestre.",
+  "title": "App per Mac: cambia spazio su tutti gli schermi insieme — Sideby",
+  "description": "Scegli una configurazione: le scrivanie (spazi) di tutti gli schermi cambiano insieme e le finestre tornano a posto. 7 giorni gratis, US$12.99 una volta.",
   "skip": "Vai al contenuto",
   "nav_how": "Come si usa",
   "nav_faq": "Domande",
@@ -36,7 +36,7 @@
     ],
     [
       "Riapre le app o ripristina tutte le finestre?",
-      "Dopo il cambio di spazi, ripristina le finestre salvate ancora disponibili sulle scrivanie ordinarie di destinazione. Non riapre app, documenti o schede, né sposta finestre da un altro spazio. Per le app a tutto schermo cambia solo lo spazio. Il ripristino del layout funziona con Stage Manager disattivato ed è soggetto ai limiti di dimensione delle app."
+      "Dopo il cambio di spazi, ripristina le finestre salvate ancora disponibili sulle scrivanie ordinarie di destinazione. Non riapre app, documenti o schede, né sposta finestre da un altro spazio. Per le app a tutto schermo cambia solo lo spazio. Il ripristino del layout funziona con Stage Manager disattivato ed è soggetto ai limiti di dimensione delle app. Se esci da un’app e la riapri, o se riavvii il Mac, le sue finestre vengono considerate nuove: disponile e salva una nuova configurazione."
     ],
     [
       "E se scollego un monitor?",
@@ -144,8 +144,8 @@
   "transfer_help": "Cambia Mac",
   "buy_button": "Acquista Sideby",
   "demo_title": "Salva un’area di lavoro. Passa ad altro. Ritrovala.",
-  "lede_strong": "Configurazioni salvate che cambiano tutti gli schermi insieme e rimettono al loro posto le finestre aperte.",
-  "lede_rest": "Tieni premuto ⌥⇧Space e scegline una dall’anteprima. Funziona anche con un solo grande schermo.",
+  "lede_strong": "Sideby è un’app per la barra dei menu del Mac che cambia insieme le scrivanie (spazi) di tutti gli schermi e rimette al loro posto le finestre aperte.",
+  "lede_rest": "Salva una configurazione per ogni attività, tieni premuto ⌥⇧Space e sceglila dall’anteprima. Funziona anche con un solo grande schermo.",
   "hero_trial": "Scarica la prova gratuita",
   "hero_buy": "Acquisto unico, US$12.99",
   "hero_facts": [
@@ -270,7 +270,7 @@
     "title": "Scarica Sideby",
     "description": "Scarica la prova di Sideby per Mac, installala in tre passaggi e scopri cosa chiede macOS 27.3 prima di consentire l’accesso.",
     "heading": "Installa Sideby in tre passaggi.",
-    "summary": "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Testato su macOS 27.3 (M1 Pro).",
+    "summary": "Richiede un Mac con chip Apple e macOS 14 o versione successiva. Testato su macOS 27.3 (M1 Pro). App autenticata da Apple dopo un controllo alla ricerca di software dannoso.",
     "manual": "Scarica il programma di installazione per iniziare la prova di sette giorni.",
     "started": "Download di Sideby.dmg in corso. Se non è partito, usa il pulsante.",
     "button": "Scarica Sideby.dmg",
@@ -300,7 +300,9 @@
       "Non registra né invia ciò che digiti. La registrazione dello schermo è un permesso separato e facoltativo, solo per le anteprime, e le immagini restano sul tuo Mac."
     ],
     "buy_title": "Provala sette giorni, poi decidi.",
-    "buy_text": "La prova parte dal primo avvio, senza carta né addebiti automatici. Poi Sideby costa US$12.99 una sola volta, per una persona su un massimo di due Mac."
+    "buy_text": "La prova parte dal primo avvio, senza carta né addebiti automatici. Poi Sideby costa US$12.99 una sola volta, per una persona su un massimo di due Mac.",
+    "try_title": "La prima cosa da provare",
+    "try_text": "Tieni premuto ⌥⇧Space e scegli “Salva configurazione attuale”. Sposta una finestra, tieni di nuovo premuto ⌥⇧Space e fai clic sulla configurazione: la finestra torna al suo posto. Poi salva un’altra configurazione su una scrivania diversa e passa dall’una all’altra."
   },
   "buy_page": {
     "title": "Pagamento",
@@ -335,5 +337,6 @@
     "failed_title": "Il pagamento non è stato completato.",
     "failed_text": "Puoi riprovare. Se pensi di aver ricevuto un addebito, scrivi a support@sidebymac.app.",
     "retry": "Riprova il pagamento"
-  }
+  },
+  "buy_note": "“Acquista Sideby” apre la pagina di pagamento di Dodo Payments. La chiave di licenza arriva via email e puoi chiedere il rimborso completo entro sette giorni dall’acquisto."
 }

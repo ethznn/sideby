@@ -1,8 +1,8 @@
 {
   "feedback_label": "Signaler un problème ou proposer une idée",
   "lang": "fr",
-  "title": "Sideby — Changez les Spaces de tous les écrans du Mac avec des configurations enregistrées",
-  "description": "Enregistrez une configuration pour chaque tâche, choisissez-la d’après son aperçu et changez les Spaces de tous les écrans de votre Mac en même temps, fenêtres ouvertes remises à leur place. Sur un seul grand écran, enregistrez plusieurs dispositions de fenêtres.",
+  "title": "App Mac : changer de Space sur tous les écrans à la fois — Sideby",
+  "description": "Une configuration, et les bureaux (Spaces) de tous vos écrans changent ensemble, fenêtres à leur place. 7 jours d’essai gratuit, US$12.99 une seule fois.",
   "skip": "Aller au contenu",
   "nav_how": "Utilisation",
   "nav_faq": "Questions",
@@ -36,7 +36,7 @@
     ],
     [
       "Sideby rouvre-t-il les apps ou restaure-t-il toutes les fenêtres ?",
-      "Après le changement de Spaces, il restaure les fenêtres enregistrées encore disponibles sur les bureaux ordinaires de destination. Il ne rouvre pas les apps, les documents ni les onglets, et ne ramène pas de fenêtres depuis un autre Space. Pour les apps en plein écran, seul le Space change. La restauration des dispositions fonctionne avec Stage Manager désactivé et reste soumise aux restrictions de taille des apps."
+      "Après le changement de Spaces, il restaure les fenêtres enregistrées encore disponibles sur les bureaux ordinaires de destination. Il ne rouvre pas les apps, les documents ni les onglets, et ne ramène pas de fenêtres depuis un autre Space. Pour les apps en plein écran, seul le Space change. La restauration des dispositions fonctionne avec Stage Manager désactivé et reste soumise aux restrictions de taille des apps. Si vous quittez une app puis la rouvrez, ou si vous redémarrez votre Mac, ses fenêtres sont considérées comme nouvelles : disposez-les et enregistrez une nouvelle configuration."
     ],
     [
       "Et si je débranche un moniteur ?",
@@ -144,8 +144,8 @@
   "transfer_help": "Changer de Mac",
   "buy_button": "Acheter Sideby",
   "demo_title": "Enregistrez un espace de travail. Passez à autre chose. Revenez.",
-  "lede_strong": "Des configurations enregistrées qui changent tous vos écrans en même temps et remettent vos fenêtres ouvertes à leur place.",
-  "lede_rest": "Maintenez ⌥⇧Space et choisissez-en une d’après son aperçu. Fonctionne aussi sur un seul grand écran.",
+  "lede_strong": "Sideby est une app de barre des menus pour Mac qui change les bureaux (Spaces) de tous vos écrans en même temps et remet vos fenêtres ouvertes à leur place.",
+  "lede_rest": "Enregistrez une configuration pour chaque tâche, maintenez ⌥⇧Space et choisissez-la d’après son aperçu. Fonctionne aussi sur un seul grand écran.",
   "hero_trial": "Télécharger l’essai gratuit",
   "hero_buy": "Achat unique, US$12.99",
   "hero_facts": [
@@ -270,7 +270,7 @@
     "title": "Télécharger Sideby",
     "description": "Téléchargez l’essai de Sideby pour Mac, installez-le en trois étapes et découvrez ce que demande macOS 27.3 avant d’autoriser l’accès.",
     "heading": "Installez Sideby en trois étapes.",
-    "summary": "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Testé sous macOS 27.3 (M1 Pro).",
+    "summary": "Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Testé sous macOS 27.3 (M1 Pro). App authentifiée par Apple après une recherche de logiciels malveillants.",
     "manual": "Téléchargez le programme d’installation pour commencer votre essai de sept jours.",
     "started": "Sideby.dmg est en cours de téléchargement. S’il n’a pas commencé, utilisez le bouton.",
     "button": "Télécharger Sideby.dmg",
@@ -300,7 +300,9 @@
       "Il n’enregistre ni n’envoie ce que vous tapez. L’enregistrement de l’écran est une autorisation distincte et facultative, réservée aux aperçus ; les images restent sur votre Mac."
     ],
     "buy_title": "Essayez sept jours, puis décidez.",
-    "buy_text": "L’essai commence au premier lancement, sans carte ni prélèvement automatique. Ensuite, Sideby coûte US$12.99 une seule fois, pour une personne sur deux Mac au maximum."
+    "buy_text": "L’essai commence au premier lancement, sans carte ni prélèvement automatique. Ensuite, Sideby coûte US$12.99 une seule fois, pour une personne sur deux Mac au maximum.",
+    "try_title": "À essayer en premier",
+    "try_text": "Maintenez ⌥⇧Space et choisissez « Enregistrer la configuration actuelle ». Déplacez une fenêtre, maintenez de nouveau ⌥⇧Space et cliquez sur la configuration : la fenêtre reprend sa place. Enregistrez ensuite une autre configuration sur un autre bureau et passez de l’une à l’autre."
   },
   "buy_page": {
     "title": "Paiement",
@@ -335,5 +337,6 @@
     "failed_title": "Le paiement n’a pas abouti.",
     "failed_text": "Vous pouvez réessayer. Si vous pensez avoir été débité, écrivez à support@sidebymac.app.",
     "retry": "Réessayer le paiement"
-  }
+  },
+  "buy_note": "« Acheter Sideby » ouvre la page de paiement de Dodo Payments. Votre clé de licence arrive par e-mail et vous pouvez demander un remboursement intégral dans les sept jours suivant l’achat."
 }

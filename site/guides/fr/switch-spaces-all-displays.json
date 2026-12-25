@@ -74,7 +74,7 @@
             "Rétablir une disposition quand Stage Manager est activé. Les dispositions fonctionnent sur les bureaux ordinaires ; pour les apps en plein écran, seul le Space change."
           ]
         },
-        "Sideby utilise une API privée de macOS (SkyLight) pour lire et changer les Spaces, sans modifier la protection de l’intégrité du système (SIP). Cette version a été testée sous macOS 27.3 (M1 Pro) ; elle n’a pas été exécutée sous macOS 14 Sonoma. L’app est disponible en 10 langues, dont le français."
+        "Sideby utilise une API privée de macOS (SkyLight) uniquement pour lire dans quel Space se trouvent chaque écran et chaque fenêtre ; pour changer de Space, il envoie le même type d’évènement qu’un balayage sur le trackpad. Il ne modifie pas la protection de l’intégrité du système (SIP). Cette version a été testée sous macOS 27.3 (M1 Pro) ; elle n’a pas été exécutée sous macOS 14 Sonoma. L’app est disponible en 10 langues, dont le français."
       ]
     }
   ],
@@ -89,6 +89,10 @@
     [
       "Un Mac peut-il changer de Space sur tous les écrans sans logiciel supplémentaire ?",
       "Oui, mais seulement en désactivant « Les écrans disposent de Spaces distincts ». La barre des menus et le Dock n’apparaissent alors que sur l’écran principal, une app en plein écran laisse les autres écrans vides et Stage Manager n’est plus disponible.[^1][^2]"
+    ],
+    [
+      "Puis-je associer des bureaux, par exemple le bureau 1 d’un écran et le bureau 6 d’un autre ?",
+      "Pas avec les réglages de macOS. Dans Sideby, une configuration correspond à cette association : affichez le bureau voulu sur chaque écran et enregistrez la configuration. Quand vous la choisirez, les écrans reviendront ensemble à ces bureaux."
     ],
     [
       "Faut-il désactiver la protection de l’intégrité du système (SIP) ?",

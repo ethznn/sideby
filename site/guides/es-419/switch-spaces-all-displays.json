@@ -74,7 +74,7 @@
             "Restaurar ventanas con el Organizador visual activado. Funciona en escritorios normales; con apps en pantalla completa solo cambia de Space."
           ]
         },
-        "Sideby usa una API privada de macOS (SkyLight) para leer y cambiar los Spaces, sin modificar la protección de la integridad del sistema (SIP). Esta versión se probó en macOS 27.3 (M1 Pro); no se ha ejecutado en macOS 14 Sonoma. La app está disponible en 10 idiomas, incluido el español."
+        "Sideby usa una API privada de macOS (SkyLight) solo para leer en qué Space está cada pantalla y cada ventana; para cambiar de Space, envía el mismo tipo de evento que un deslizamiento en el trackpad. No modifica la protección de la integridad del sistema (SIP). Esta versión se probó en macOS 27.3 (M1 Pro); no se ha ejecutado en macOS 14 Sonoma. La app está disponible en 10 idiomas, incluido el español."
       ]
     }
   ],
@@ -89,6 +89,10 @@
     [
       "¿La Mac puede cambiar de Space en todas las pantallas sin otro software?",
       "Solo si desactivas «Las pantallas tienen Spaces separados». En ese caso, la barra de menús y el Dock aparecen solo en la pantalla principal, una app en pantalla completa deja vacías las demás y el Organizador visual no está disponible.[^1][^2]"
+    ],
+    [
+      "¿Puedo emparejar escritorios, como el Escritorio 1 de una pantalla con el Escritorio 6 de otra?",
+      "No con los ajustes de macOS. En Sideby, una disposición es esa combinación: ve al escritorio que quieras en cada pantalla y guarda la disposición. Cuando la elijas, las pantallas volverán juntas a esos escritorios."
     ],
     [
       "¿Tengo que desactivar la protección de la integridad del sistema (SIP)?",

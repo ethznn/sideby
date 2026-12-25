@@ -74,7 +74,7 @@
             "Restaurar layouts com o Organizador Visual ativado. Os layouts funcionam em mesas comuns; com apps em tela cheia, só o Space muda."
           ]
         },
-        "O Sideby usa uma API privada do macOS (SkyLight) para ler e trocar os Spaces, sem alterar a Proteção da Integridade do Sistema (SIP). Esta versão foi testada no macOS 27.3 (M1 Pro) e não foi executada no macOS 14 Sonoma. O app está disponível em 10 idiomas, incluindo português."
+        "O Sideby usa uma API privada do macOS (SkyLight) apenas para ler em qual Space está cada tela e cada janela; para trocar de Space, envia o mesmo tipo de evento de um deslize no trackpad. Ele não altera a Proteção da Integridade do Sistema (SIP). Esta versão foi testada no macOS 27.3 (M1 Pro) e não foi executada no macOS 14 Sonoma. O app está disponível em 10 idiomas, incluindo português."
       ]
     }
   ],
@@ -89,6 +89,10 @@
     [
       "O Mac consegue trocar de Space em todas as telas sem outro software?",
       "Só desativando “As telas têm Spaces separados”. Nesse caso, a barra de menus e o Dock aparecem só na tela principal, um app em tela cheia deixa as outras telas vazias e o Organizador Visual fica indisponível.[^1][^2]"
+    ],
+    [
+      "Posso combinar mesas, como a Mesa 1 de uma tela com a Mesa 6 de outra?",
+      "Não nos ajustes do macOS. No Sideby, uma disposição é essa combinação: vá até a mesa desejada em cada tela e salve a disposição. Quando você a escolher, as telas voltam juntas para essas mesas."
     ],
     [
       "Preciso desativar a Proteção da Integridade do Sistema (SIP)?",

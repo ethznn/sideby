@@ -1,8 +1,8 @@
 {
   "feedback_label": "Reportar un problema o sugerir una idea",
   "lang": "es-419",
-  "title": "Sideby — Cambia los Spaces de todas las pantallas de tu Mac con disposiciones guardadas",
-  "description": "Guarda una disposición para cada tarea, elígela por su vista previa y cambia los Spaces de todas las pantallas de tu Mac a la vez, con tus ventanas abiertas de vuelta en su lugar. En una sola pantalla grande, guarda varios diseños de ventanas.",
+  "title": "App para Mac: cambia de Space en todas las pantallas — Sideby",
+  "description": "Elige una disposición y los escritorios (Spaces) de todas tus pantallas cambian juntos; las ventanas vuelven a su lugar. 7 días gratis, US$12.99 una vez.",
   "skip": "Ir al contenido",
   "nav_how": "Cómo funciona",
   "nav_faq": "Preguntas",
@@ -36,7 +36,7 @@
     ],
     [
       "¿Vuelve a abrir apps o restaura todas las ventanas?",
-      "Tras cambiar de Space, restaura las ventanas guardadas que siguen disponibles en los escritorios normales de destino. No reabre apps, documentos ni pestañas, ni trae ventanas de otro Space. En pantalla completa solo cambia de Space. La restauración requiere desactivar el Organizador visual y respeta los límites de tamaño de cada app."
+      "Tras cambiar de Space, restaura las ventanas guardadas que siguen disponibles en los escritorios normales de destino. No reabre apps, documentos ni pestañas, ni trae ventanas de otro Space. En pantalla completa solo cambia de Space. La restauración requiere desactivar el Organizador visual y respeta los límites de tamaño de cada app. Si cierras una app y la vuelves a abrir, o si reinicias la Mac, sus ventanas se consideran nuevas: acomódalas y guarda una disposición nueva."
     ],
     [
       "¿Qué pasa si desconecto un monitor?",
@@ -144,8 +144,8 @@
   "transfer_help": "Cambiar de Mac",
   "buy_button": "Comprar Sideby",
   "demo_title": "Guarda tu espacio, cambia de tarea y vuelve",
-  "lede_strong": "Disposiciones guardadas que cambian todas tus pantallas a la vez y devuelven tus ventanas abiertas a su lugar.",
-  "lede_rest": "Mantén presionado ⌥⇧Space y elige una por su vista previa. También funciona en una sola pantalla grande.",
+  "lede_strong": "Sideby es una app para la barra de menús de la Mac que cambia los escritorios (Spaces) de todas tus pantallas a la vez y devuelve tus ventanas abiertas a su lugar.",
+  "lede_rest": "Guarda una disposición para cada tarea, mantén presionado ⌥⇧Space y elígela por su vista previa. También funciona en una sola pantalla grande.",
   "hero_trial": "Descargar prueba gratis",
   "hero_buy": "Comprar una vez, US$12.99",
   "hero_facts": [
@@ -270,7 +270,7 @@
     "title": "Descargar Sideby",
     "description": "Descarga la prueba de Sideby para Mac, instálala en tres pasos y conoce lo que pregunta macOS 27.3 antes de permitir el acceso.",
     "heading": "Instala Sideby en tres pasos.",
-    "summary": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Probado en macOS 27.3 (M1 Pro).",
+    "summary": "Requiere una Mac con chip de Apple y macOS 14 o posterior. Probado en macOS 27.3 (M1 Pro). App certificada por Apple tras buscar software malicioso.",
     "manual": "Descarga el instalador para empezar tu prueba de siete días.",
     "started": "Se está descargando Sideby.dmg. Si no empezó, usa el botón.",
     "button": "Descargar Sideby.dmg",
@@ -300,7 +300,9 @@
       "No registra ni envía lo que escribes. Grabación de pantalla es un permiso aparte y opcional que solo sirve para las vistas previas, y las imágenes se quedan en tu Mac."
     ],
     "buy_title": "Pruébala siete días y luego decide.",
-    "buy_text": "La prueba empieza la primera vez que abres la app, sin tarjeta ni cobros automáticos. Cuando quieras, Sideby cuesta US$12.99 una sola vez, para una persona en hasta dos Mac."
+    "buy_text": "La prueba empieza la primera vez que abres la app, sin tarjeta ni cobros automáticos. Cuando quieras, Sideby cuesta US$12.99 una sola vez, para una persona en hasta dos Mac.",
+    "try_title": "Lo primero que puedes probar",
+    "try_text": "Mantén presionado ⌥⇧Space y elige «Guardar la disposición actual». Mueve una ventana a otro lugar, vuelve a mantener presionado ⌥⇧Space y haz clic en esa disposición: la ventana vuelve a su lugar. Después guarda otra disposición en otro escritorio y cambia entre las dos."
   },
   "buy_page": {
     "title": "Pago",
@@ -335,5 +337,6 @@
     "failed_title": "El pago no se completó.",
     "failed_text": "Puedes intentarlo de nuevo. Si crees que se hizo un cargo, escribe a support@sidebymac.app.",
     "retry": "Volver a intentar el pago"
-  }
+  },
+  "buy_note": "«Comprar Sideby» abre la página de pago de Dodo Payments. Recibirás la clave de licencia por correo y puedes pedir el reembolso total dentro de los siete días posteriores a la compra."
 }

@@ -1,8 +1,8 @@
 {
   "feedback_label": "Relatar um problema ou sugerir uma ideia",
   "lang": "pt-BR",
-  "title": "Sideby — Troque os Spaces de todas as telas do Mac com disposições salvas",
-  "description": "Salve uma disposição para cada tarefa, escolha pela prévia e troque os Spaces de todas as telas do Mac de uma vez, com as janelas abertas de volta ao lugar. Em uma só tela grande, salve vários layouts de janelas.",
+  "title": "App para Mac: troque de Space em todas as telas — Sideby",
+  "description": "Escolha uma disposição salva: as mesas (Spaces) de todas as telas mudam juntas e as janelas voltam ao lugar. 7 dias grátis, US$12.99 uma única vez.",
   "skip": "Pular para o conteúdo",
   "nav_how": "Como funciona",
   "nav_faq": "Dúvidas",
@@ -36,7 +36,7 @@
     ],
     [
       "Ele reabre apps ou restaura todas as janelas?",
-      "Após alternar os Spaces, restaura as janelas salvas ainda disponíveis nas mesas comuns de destino. Não reabre apps, documentos nem abas, nem traz janelas de outro Space. Em tela cheia, apenas alterna o Space. Para restaurar layouts, desative o Organizador Visual. Valem os limites de tamanho de cada app."
+      "Após alternar os Spaces, restaura as janelas salvas ainda disponíveis nas mesas comuns de destino. Não reabre apps, documentos nem abas, nem traz janelas de outro Space. Em tela cheia, apenas alterna o Space. Para restaurar layouts, desative o Organizador Visual. Valem os limites de tamanho de cada app. Se você encerrar um app e abri-lo de novo, ou reiniciar o Mac, as janelas dele contam como novas: organize-as e salve uma nova disposição."
     ],
     [
       "O que acontece se eu desconectar um monitor?",
@@ -144,8 +144,8 @@
   "transfer_help": "Trocar de Mac",
   "buy_button": "Comprar o Sideby",
   "demo_title": "Salve seu espaço, troque de tarefa e volte",
-  "lede_strong": "Disposições salvas que trocam todas as telas de uma vez e devolvem as janelas abertas ao lugar.",
-  "lede_rest": "Mantenha ⌥⇧Space pressionado e escolha uma pela prévia. Funciona também em uma só tela grande.",
+  "lede_strong": "O Sideby é um app da barra de menus do Mac que troca as mesas (Spaces) de todas as telas de uma vez e devolve as janelas abertas ao lugar.",
+  "lede_rest": "Salve uma disposição para cada tarefa, mantenha ⌥⇧Space pressionado e escolha pela prévia. Funciona também em uma só tela grande.",
   "hero_trial": "Baixar o teste grátis",
   "hero_buy": "Compra única, US$12.99",
   "hero_facts": [
@@ -270,7 +270,7 @@
     "title": "Baixar o Sideby",
     "description": "Baixe o teste do Sideby para Mac, instale em três passos e veja o que o macOS 27.3 pergunta antes de você permitir o acesso.",
     "heading": "Instale o Sideby em três passos.",
-    "summary": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado no macOS 27.3 (M1 Pro).",
+    "summary": "Requer um Mac com Apple silicon e macOS 14 ou posterior. Testado no macOS 27.3 (M1 Pro). App autenticado pela Apple após verificação de software malicioso.",
     "manual": "Baixe o instalador para começar seu teste de sete dias.",
     "started": "O Sideby.dmg está sendo baixado. Se não começou, use o botão.",
     "button": "Baixar o Sideby.dmg",
@@ -300,7 +300,9 @@
       "Ele não registra nem envia o que você digita. A Gravação de Tela é uma permissão separada e opcional que serve apenas para as prévias, e as imagens ficam no seu Mac."
     ],
     "buy_title": "Teste por sete dias e depois decida.",
-    "buy_text": "O teste começa na primeira vez que você abre o app, sem cartão nem cobrança automática. Quando quiser, o Sideby custa US$12.99 uma única vez, para uma pessoa em até dois Macs."
+    "buy_text": "O teste começa na primeira vez que você abre o app, sem cartão nem cobrança automática. Quando quiser, o Sideby custa US$12.99 uma única vez, para uma pessoa em até dois Macs.",
+    "try_title": "A primeira coisa para testar",
+    "try_text": "Mantenha ⌥⇧Space pressionado e escolha “Salvar a disposição atual”. Mova uma janela para outro lugar, pressione ⌥⇧Space de novo e clique nessa disposição: a janela volta ao lugar. Depois salve outra disposição em outra mesa e alterne entre as duas."
   },
   "buy_page": {
     "title": "Pagamento",
@@ -335,5 +337,6 @@
     "failed_title": "O pagamento não foi concluído.",
     "failed_text": "Você pode tentar de novo. Se acha que houve cobrança, escreva para support@sidebymac.app.",
     "retry": "Tentar o pagamento de novo"
-  }
+  },
+  "buy_note": "“Comprar o Sideby” abre a página de pagamento da Dodo Payments. A chave de licença chega por e-mail, e você pode pedir o reembolso integral em até sete dias após a compra."
 }

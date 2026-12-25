@@ -276,6 +276,7 @@ for language in languages:
             f'<p class="price-links"><a href="{dmg_url}">{esc(d["anyway"])}</a></p></div>'
             f'<ol class="steps">{steps_list(d["steps"])}</ol>'
             f'<section class="page-note" aria-labelledby="warning-title"><h2 id="warning-title">{esc(d["warning_title"])}</h2>{paragraphs(d["warning"])}</section>'
+            f'<section class="page-next" aria-labelledby="try-title"><h2 id="try-title">{esc(d["try_title"])}</h2><p>{esc(d["try_text"])}</p></section>'
             f'<section class="page-next" aria-labelledby="next-title"><h2 id="next-title">{esc(d["buy_title"])}</h2><p>{esc(d["buy_text"])}</p>'
             f'<div class="ctas"><a class="btn ghost" href="{buy_path}" rel="nofollow" data-carry>{esc(content["buy_button"])}</a></div>'
             f'<p class="price-links"><a href="{support}#installation">{esc(content["install_help"])}</a>'

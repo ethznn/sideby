@@ -200,6 +200,11 @@ for language, prefix in prefixes.items():
     assert len(page.find('details', **{'class': 'languages'})) == 1
     assert len([item for item in page.find('details') if item.get('class') != 'languages']) == 14, 'Six product FAQs, six purchase FAQs and two editor disclosures'
     assert page.find('section', id='purchase-questions')
+    # Search results cut long titles: what the app does comes first, the name last.
+    title = text.split('<title>')[1].split('</title>')[0]
+    assert title.endswith('— Sideby') and 'Mac' in title and len(title) <= 65
+    assert 50 < len(page.find('meta', name='description')[0]['content']) <= 160
+    assert page.find('p', **{'class': 'buy-note'}), 'Say what the buy button opens'
     review_asset = 'assets/sideby-review-demo-ko.mp4'
     review_hash = hashlib.sha256((root / review_asset).read_bytes()).hexdigest()[:12]
     assert bool(page.find('a', href=f'{parsed_base.path}{review_asset}?v={review_hash}')) == (language == 'ko')
@@ -321,6 +326,8 @@ for language, prefix in prefixes.items():
             assert page.find('p', id='get-status')[0]['data-started']
             assert len(page.find('li')) >= 3, 'Three install steps'
             assert all(name in visible for name in control_lists[language]), 'Explain the macOS 27 lists before the warning appears'
+            assert page.find('h2', id='try-title') and visible.count('⌥⇧Space') >= 2, 'Say what to try first after installing'
+            assert 'Apple' in visible.split('macOS 27.3')[1][:140], 'Say the app is notarized beside the requirements'
             [buy] = page.find('a', href=parsed_base.path + prefix + 'buy/')
             assert buy.get('rel') == 'nofollow' and 'data-carry' in buy
             assert page.find('a', href=parsed_base.path + prefix + 'support/#installation')
