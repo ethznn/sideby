@@ -347,5 +347,6 @@
     "failed_text": "Puoi riprovare. Se pensi di aver ricevuto un addebito, scrivi a support@sidebymac.app.",
     "retry": "Riprova il pagamento"
   },
-  "buy_note": "“Acquista Sideby” apre la pagina di pagamento di Dodo Payments. La chiave di licenza arriva via email e puoi chiedere il rimborso completo entro sette giorni dall’acquisto."
+  "buy_note": "“Acquista Sideby” apre la pagina di pagamento di Dodo Payments. La chiave di licenza arriva via email e puoi chiedere il rimborso completo entro sette giorni dall’acquisto.",
+  "maker": "Sideby è sviluppato da una sola persona di A GROVE, in Corea del Sud, che usa più schermi ed era stanca di cambiarli uno alla volta."
 }

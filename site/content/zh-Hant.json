@@ -347,5 +347,6 @@
     "failed_text": "請再試一次。如果你認為已被扣款，請寄信至 support@sidebymac.app。",
     "retry": "重新結帳"
   },
-  "buy_note": "按下「購買 Sideby」會開啟由 Dodo Payments 處理的結帳頁面。授權金鑰會以電子郵件寄送，購買後 7 天內可申請全額退款。"
+  "buy_note": "按下「購買 Sideby」會開啟由 Dodo Payments 處理的結帳頁面。授權金鑰會以電子郵件寄送，購買後 7 天內可申請全額退款。",
+  "maker": "Sideby 由韓國 A GROVE 的一位開發者製作，緣起於每天都要把好幾台螢幕逐一切換的不便。"
 }

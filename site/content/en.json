@@ -347,5 +347,6 @@
     "failed_text": "You can try checkout again. If you think you were charged, email support@sidebymac.app.",
     "retry": "Try checkout again"
   },
-  "buy_note": "“Buy Sideby” opens checkout by Dodo Payments. Your license key comes by email, and you can ask for a full refund within seven days."
+  "buy_note": "“Buy Sideby” opens checkout by Dodo Payments. Your license key comes by email, and you can ask for a full refund within seven days.",
+  "maker": "Sideby is made by one developer at A GROVE in South Korea, who uses several displays and got tired of switching them one by one."
 }

@@ -347,5 +347,6 @@
     "failed_text": "Puedes intentarlo de nuevo. Si crees que se hizo un cargo, escribe a support@sidebymac.app.",
     "retry": "Volver a intentar el pago"
   },
-  "buy_note": "«Comprar Sideby» abre la página de pago de Dodo Payments. Recibirás la clave de licencia por correo y puedes pedir el reembolso total dentro de los siete días posteriores a la compra."
+  "buy_note": "«Comprar Sideby» abre la página de pago de Dodo Payments. Recibirás la clave de licencia por correo y puedes pedir el reembolso total dentro de los siete días posteriores a la compra.",
+  "maker": "Sideby lo desarrolla una sola persona en A GROVE, Corea del Sur, que usa varias pantallas y se cansó de cambiarlas una por una."
 }
