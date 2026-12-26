@@ -1,6 +1,8 @@
-# Sideby
+# Sideby for Mac
 
 작업은 갈아타고. 화면은 따라오고.
+
+Sideby는 유료 앱(US$12.99 한 번 결제, 7일 체험)이며, 앱 자체는 오픈소스가 아닙니다.
 
 [홈페이지](https://sidebymac.app/ko/) · [English](README.md)
 

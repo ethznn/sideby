@@ -1,6 +1,8 @@
-# Sideby
+# Sideby for Mac
 
 Switch tasks. Your screens follow.
+
+Sideby is a paid app (US$12.99 once, 7-day trial), and the app itself is not open source.
 
 [Website](https://sidebymac.app/) · [한국어](README.ko.md)
 

@@ -33,8 +33,8 @@
     [
       "Qu’est-ce que Sideby et combien ça coûte ?",
       [
-        "Sideby est une app de barre des menus pour Mac, développée par A GROVE. Enregistrez une configuration pour chaque tâche. Quand vous en choisissez une, les Spaces de tous vos écrans changent en même temps et vos fenêtres ouvertes reprennent leur place. L’app fonctionne aussi avec un seul écran. Elle n’ouvre pas d’autres apps et ne rouvre pas les fenêtres fermées.",
-        "Il faut un Mac avec puce Apple sous macOS 14 ou version ultérieure. Sideby coûte US$12.99 en un seul paiement, sans abonnement. Avant d’acheter, vous pouvez essayer toutes les fonctionnalités pendant sept jours, sans carte. Ensuite, il faut une licence pour continuer à changer de configuration ou à en enregistrer. L’essai se télécharge sur sidebymac.app."
+        "Sideby for Mac est une app de barre des menus développée par A GROVE. Enregistrez une configuration pour chaque tâche. Quand vous en choisissez une, les Spaces de tous vos écrans changent en même temps et vos fenêtres ouvertes reprennent leur place. L’app fonctionne aussi avec un seul écran. Elle n’ouvre pas d’autres apps et ne rouvre pas les fenêtres fermées.",
+        "Il faut un Mac avec puce Apple sous macOS 14 ou version ultérieure. Sideby est une app payante, qui n’est pas open source. Elle coûte US$12.99 en un seul paiement, sans abonnement. Avant d’acheter, vous pouvez essayer toutes les fonctionnalités pendant sept jours, sans carte. Ensuite, il faut une licence pour continuer à changer de configuration ou à en enregistrer. L’essai se télécharge sur sidebymac.app."
       ]
     ],
     [
@@ -82,7 +82,7 @@
   "table_alt": "Aperçus des Spaces développés, groupés par écran, au-dessus du tableau des liaisons modifiable",
   "table_note": "Faites glisser dans la ligne d’un même écran pour lier. Modifier ou faire glisser des cellules ne change pas les écrans réels.",
   "video_download": "Télécharger la vidéo",
-  "availability_title": "Sideby pour Mac",
+  "availability_title": "Sideby for Mac",
   "availability_text": "Testé sous macOS 27.3 (M1 Pro). Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Langues de l’app : anglais, coréen, japonais, chinois traditionnel, chinois simplifié, espagnol d’Amérique latine, portugais du Brésil, allemand, français et italien.",
   "nav_pricing": "Tarifs",
   "pricing_intro": "Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement. Sans carte ni prélèvement automatique.",

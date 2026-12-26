@@ -43,6 +43,12 @@ app_simplified_chinese = {
     'es-419': 'chino simplificado', 'pt-BR': 'chinês simplificado', 'zh-Hans': '简体中文',
     'de': 'vereinfachtes Chinesisch', 'fr': 'chinois simplifié', 'it': 'cinese semplificato',
 }
+# Search tools have called Sideby a free open-source app, so every home page says it is not one.
+not_open_source = {
+    'en': 'is not open source', 'ko': '오픈소스가 아닙니다', 'ja': 'オープンソースではありません', 'zh-Hant': '並非開放原始碼',
+    'es-419': 'no es de código abierto', 'pt-BR': 'não tem código aberto', 'de': 'nicht Open Source',
+    'fr': 'n’est pas open source', 'it': 'non è open source',
+}
 # The control permission's list names on macOS 27.0–27.2 and 27.3 or later (docs/l10n/glossary.md
 # in the app repository). Accessibility alone sends 27.3 users to the assistive-technology list.
 control_lists = {
@@ -172,6 +178,7 @@ for language, prefix in prefixes.items():
     assert page.find('a', href='mailto:' + publisher['contactPoint']['email'])
     assert all(item['publisher'] == {'@id': publisher['@id']} for item in data['@graph'] if item['@type'] in ['WebSite', 'SoftwareApplication'])
     assert len(app['screenshot']) == 3 and all(page.find('img', src='/' + url.split('/', 3)[3]) for url in app['screenshot'] + [app['image']])
+    assert all(item['name'] == 'Sideby' and item['alternateName'] == 'Sideby for Mac' for item in data['@graph'] if item['@type'] in ['WebSite', 'SoftwareApplication'])
     assert 'softwareVersion' not in app, 'The site is not rebuilt for each app release, so a version would go stale'
     assert len(page.find('meta', property='og:locale:alternate')) == len(languages) - 1
     assert app['offers']['price'] == '12.99' and app['offers']['priceCurrency'] == 'USD'
@@ -191,7 +198,7 @@ for language, prefix in prefixes.items():
     assert visible.count(control_lists[language][1]) >= 2, 'The setup step and the permissions answer name the macOS 27.3 list'
     # One answer that stands on its own says what Sideby is, what it needs, its price and where to get it.
     first = text.split('<div class="faq-list">')[1].split('</details>')[0]
-    assert all(fact in first for fact in ['Sideby', 'A GROVE', 'Apple', 'macOS 14', 'US$12.99', 'sidebymac.app']), 'The first question describes Sideby in full'
+    assert all(fact in first for fact in ['Sideby for Mac', 'A GROVE', 'Apple', 'macOS 14', 'US$12.99', 'sidebymac.app', not_open_source[language]]), 'The first question describes Sideby in full'
     # The purchase block says where the release was tested; only the supported-Macs answer says
     # it has not been run on Sonoma 14.
     assert visible.count('Sonoma 14') == 1, 'Only the supported-Macs answer mentions Sonoma 14'

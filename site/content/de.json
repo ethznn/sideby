@@ -33,8 +33,8 @@
     [
       "Was ist Sideby und was kostet es?",
       [
-        "Sideby ist eine Mac-App für die Menüleiste, entwickelt von A GROVE. Du sicherst für jede Aufgabe eine Konfiguration. Wählst du eine aus, wechseln die Spaces auf allen Monitoren gemeinsam und deine offenen Fenster kehren an ihren Platz zurück. Das geht auch mit einem einzigen Monitor. Sideby startet keine Apps und öffnet keine geschlossenen Fenster wieder.",
-        "Du brauchst einen Mac mit Apple Chip und macOS 14 oder neuer. Sideby kostet einmalig US$12.99, ohne Abo. Vorher kannst du alle Funktionen sieben Tage lang ohne Karte testen. Danach brauchst du eine Lizenz, um weiterhin Konfigurationen zu wechseln oder zu sichern. Die Testversion lädst du auf sidebymac.app."
+        "Sideby for Mac ist eine App für die Menüleiste, entwickelt von A GROVE. Du sicherst für jede Aufgabe eine Konfiguration. Wählst du eine aus, wechseln die Spaces auf allen Monitoren gemeinsam und deine offenen Fenster kehren an ihren Platz zurück. Das geht auch mit einem einzigen Monitor. Sideby startet keine Apps und öffnet keine geschlossenen Fenster wieder.",
+        "Du brauchst einen Mac mit Apple Chip und macOS 14 oder neuer. Sideby ist eine kostenpflichtige App und nicht Open Source. Sie kostet einmalig US$12.99, ohne Abo. Vorher kannst du alle Funktionen sieben Tage lang ohne Karte testen. Danach brauchst du eine Lizenz, um weiterhin Konfigurationen zu wechseln oder zu sichern. Die Testversion lädst du auf sidebymac.app."
       ]
     ],
     [
@@ -82,7 +82,7 @@
   "table_alt": "Aufgeklappte Space-Vorschauen, nach Display gruppiert, über der bearbeitbaren Verbindungstabelle",
   "table_note": "Ziehe innerhalb der Zeile desselben Displays, um zu verbinden. Das Bearbeiten oder Ziehen von Zellen wechselt nicht die echten Bildschirme.",
   "video_download": "Video herunterladen",
-  "availability_title": "Sideby für Mac",
+  "availability_title": "Sideby for Mac",
   "availability_text": "Getestet mit macOS 27.3 (M1 Pro). Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, vereinfachtes Chinesisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch und Italienisch.",
   "nav_pricing": "Preis",
   "pricing_intro": "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung.",
