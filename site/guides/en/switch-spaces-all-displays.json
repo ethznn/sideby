@@ -5,7 +5,8 @@
   "link_label": "Guide: switch Spaces on all displays",
   "eyebrow": "GUIDE",
   "published": "2026-12-23",
-  "updated": "Updated 23 December 2026",
+  "modified": "2026-12-25",
+  "updated": "Updated 25 December 2026",
   "disclosure": "This page is published by Sideby, which makes the app described below. The built-in options come first.",
   "intro": [
     "With more than one display, macOS changes Spaces one display at a time. Press Control–Right Arrow and one screen moves; the others stay put. That gets tedious when one task spans your displays and you want all of it to change together. Here is what macOS can do on its own, what it costs, and where an app comes in."
