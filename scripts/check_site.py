@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -57,7 +58,8 @@ control_lists = {
     'it': ('Controllo del dispositivo e accesso ai dati', 'Ignora protezioni di sistema e app'),
 }
 prefixes = {code: ('' if code == 'en' else code.lower() + '/') for code in languages}
-expected = {'404.html', '.nojekyll', 'sitemap.xml', 'robots.txt','assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
+indexnow_key = (LEDGER.parent / 'indexnow-key.txt').read_text()
+expected = {'404.html', '.nojekyll', 'sitemap.xml', 'robots.txt', f'{indexnow_key}.txt', 'assets/style.css', 'assets/site.js', 'assets/sideby-icon.png'}
 expected.update(prefix + 'index.html' for prefix in prefixes.values())
 for language in ['en', 'ko']:
     expected.update(f'assets/sideby-{stem}-{language}.png' for stem in ['gallery', 'editor', 'spaces'])
@@ -419,6 +421,7 @@ for url, lastmod in entries:
     assert fingerprint((root / path / 'index.html').read_text(), base) == content, f'/{path} changed without a new date: run build_site.py --stamp'
     assert lastmod == date, f'Rebuild the site: the sitemap has an old date for /{path}'
     assert datetime.strptime(date + '+0000', '%Y-%m-%dT%H:%M:%SZ%z') <= datetime.now(timezone.utc) + timedelta(minutes=5), f'/{path} is dated in the future'
+assert re.fullmatch('[0-9a-f]{32}', indexnow_key) and (root / f'{indexnow_key}.txt').read_text() == indexnow_key, 'IndexNow reads the key from a file named after it'
 assert (root / 'robots.txt').read_text().splitlines() == ['User-agent: *', 'Allow: /', '', f'Sitemap: {base}sitemap.xml']
 assert Page((root / '404.html').read_text()).find('meta', name='robots', content='noindex')
 for path in root.rglob('*'):

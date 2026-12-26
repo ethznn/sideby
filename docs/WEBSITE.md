@@ -100,6 +100,20 @@ repository root, app bundles, local captures or production directories. `check_s
 list, metadata, language links, structured data, anchors, and resource paths.
 New or replaced media still needs visual privacy review before publication.
 
+### Telling search engines
+
+After a successful deployment to `main`, the workflow's `notify` job sends the
+pages that were added, changed or removed to IndexNow, which shares them with
+Bing, Naver, Yandex, Seznam and the other participants. The build compares its
+sitemap dates with the live sitemap to find them. A failure cannot undo or fail
+the deployment; run the `notify` job again if it says the site was not visible
+yet. The key in `site/indexnow-key.txt` is public by design: the engines read it
+from `https://sidebymac.app/<key>.txt`.
+
+Google does not take part in IndexNow and closed its sitemap ping address in
+2023. After publishing a new page, submit
+`https://sidebymac.app/sitemap.xml` again in Google Search Console.
+
 The website deploys independently from signed app releases and Sparkle updates.
 
 ## Download, checkout and thank-you pages

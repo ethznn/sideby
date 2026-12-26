@@ -402,6 +402,9 @@ elif stale := [path for path, content in content_now.items() if dates.get(path, 
 (output / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
     f'  <url><loc>{esc(base + path)}</loc>' + (f'<lastmod>{dates["/" + path][0]}</lastmod>' if '/' + path in dates else '') + '</url>\n'
     for path in site_paths) + '</urlset>\n')
+# IndexNow proves the site is ours by this file, named after the key it holds. The key is public.
+indexnow_key = (ROOT / 'site/indexnow-key.txt').read_text()
+(output / f'{indexnow_key}.txt').write_text(indexnow_key)
 (output / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n')
 (output / '404.html').write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found — Sideby</title><h1>Page not found</h1><p><a href="{esc(parsed.path)}">Back to Sideby / Sideby로 돌아가기</a></p></html>')
 print(f'Built site in {len(languages)} languages: {output}')
