@@ -189,6 +189,9 @@ for language, prefix in prefixes.items():
     visible = ''.join(page.text)
     assert all(name in visible for name in control_lists[language]), 'Name the control list macOS 27 shows'
     assert visible.count(control_lists[language][1]) >= 2, 'The setup step and the permissions answer name the macOS 27.3 list'
+    # One answer that stands on its own says what Sideby is, what it needs, its price and where to get it.
+    first = text.split('<div class="faq-list">')[1].split('</details>')[0]
+    assert all(fact in first for fact in ['Sideby', 'A GROVE', 'Apple', 'macOS 14', 'US$12.99', 'sidebymac.app']), 'The first question describes Sideby in full'
     # The purchase block says where the release was tested; only the supported-Macs answer says
     # it has not been run on Sonoma 14.
     assert visible.count('Sonoma 14') == 1, 'Only the supported-Macs answer mentions Sonoma 14'
@@ -209,7 +212,7 @@ for language, prefix in prefixes.items():
         assert page.find('section', id=anchor) and (anchor in ['ways', 'details'] or page.find('a', href='#' + anchor))
     assert len(page.find('tr')) == 5, 'The comparison has a header and four rows'
     assert len(page.find('details', **{'class': 'languages'})) == 1
-    assert len([item for item in page.find('details') if item.get('class') != 'languages']) == 14, 'Six product FAQs, six purchase FAQs and two editor disclosures'
+    assert len([item for item in page.find('details') if item.get('class') != 'languages']) == 15, 'Seven product FAQs, six purchase FAQs and two editor disclosures'
     assert page.find('section', id='purchase-questions')
     # Search results cut long titles: what the app does comes first, the name last.
     title = text.split('<title>')[1].split('</title>')[0]
@@ -406,6 +409,7 @@ for language in languages:
         assert '[^' not in visible and '**' not in visible, 'Guide markup is rendered'
         assert all(name in visible for name in control_lists[language]), 'Name the control list macOS 27 shows'
         assert all(phrase not in visible.lower() for phrase in ['both screens', 'both displays', 'three displays', 'three screens', 'only app'])
+        assert all(fact in visible for fact in ['Apple', 'macOS 14', 'US$12.99']), 'A guide says what Sideby needs and costs'
         downloads = page.find('a', href=parsed_base.path + prefixes[language] + 'download/')
         assert len(downloads) == 2 and all('data-carry' in link for link in downloads), 'Try the app through /download/'
         assert not [a for a in page.find('a') if urlparse(a.get('href', '')).netloc in ['checkout.dodopayments.com']

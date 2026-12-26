@@ -31,6 +31,13 @@
   "faq_title": "Gut zu wissen.",
   "faqs": [
     [
+      "Was ist Sideby und was kostet es?",
+      [
+        "Sideby ist eine Mac-App für die Menüleiste, entwickelt von A GROVE. Du sicherst für jede Aufgabe eine Konfiguration. Wählst du eine aus, wechseln die Spaces auf allen Monitoren gemeinsam und deine offenen Fenster kehren an ihren Platz zurück. Das geht auch mit einem einzigen Monitor. Sideby startet keine Apps und öffnet keine geschlossenen Fenster wieder.",
+        "Du brauchst einen Mac mit Apple Chip und macOS 14 oder neuer. Sideby kostet einmalig US$12.99, ohne Abo. Vorher kannst du alle Funktionen sieben Tage lang ohne Karte testen. Danach brauchst du eine Lizenz, um weiterhin Konfigurationen zu wechseln oder zu sichern. Die Testversion lädst du auf sidebymac.app."
+      ]
+    ],
+    [
       "Was merkt sich Sideby?",
       "Verbundene Spaces und ausdrücklich gespeicherte Schreibtisch-Layouts: Position und Größe der Fenster sowie das aktive Fenster. Wenn Vorschauen erlaubt sind, wird auch ein kleines Bild dieses Moments auf diesem Mac aufbewahrt. Speicherst du denselben Schreibtisch erneut, entsteht eine separate Konfiguration."
     ],

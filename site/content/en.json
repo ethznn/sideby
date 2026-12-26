@@ -31,6 +31,13 @@
   "faq_title": "A few things to know.",
   "faqs": [
     [
+      "What is Sideby, and what does it cost?",
+      [
+        "Sideby is a Mac menu bar app made by A GROVE. Save a setup for each task. Choosing one switches the Spaces on all your displays together and puts your open windows back in place. It works with one display too. It doesn't open apps or bring back windows you closed.",
+        "It needs an Apple silicon Mac with macOS 14 or later. It costs US$12.99 once, with no subscription. You can try every feature for seven days first, without a card. After that, a license is needed to keep switching or saving setups. The trial downloads from sidebymac.app."
+      ]
+    ],
+    [
       "What does Sideby remember?",
       "Connected Spaces and explicitly saved desktop layouts: window positions, sizes and the focused window. With previews allowed, a small image of that moment is kept on this Mac too. Saving the same desktop again creates a separate setup."
     ],

@@ -31,6 +31,13 @@
   "faq_title": "Alcune cose da sapere.",
   "faqs": [
     [
+      "Che cos’è Sideby e quanto costa?",
+      [
+        "Sideby è un’app per la barra dei menu del Mac, sviluppata da A GROVE. Salva una configurazione per ogni attività. Quando ne scegli una, gli spazi di tutti gli schermi cambiano insieme e le finestre aperte tornano al loro posto. Funziona anche con un solo schermo. Non avvia app e non riapre le finestre chiuse.",
+        "Serve un Mac con chip Apple e macOS 14 o versione successiva. Sideby costa US$12.99 una tantum, senza abbonamento. Prima di acquistare puoi provare tutte le funzioni per sette giorni, senza carta. Al termine serve una licenza per continuare a cambiare o salvare configurazioni. La prova si scarica da sidebymac.app."
+      ]
+    ],
+    [
       "Cosa ricorda Sideby?",
       "Gli spazi collegati e i layout della scrivania salvati esplicitamente: posizione e dimensioni delle finestre e la finestra attiva. Se consenti le anteprime, su questo Mac viene conservata anche una piccola immagine di quel momento. Salvare di nuovo la stessa scrivania crea una configurazione separata."
     ],
