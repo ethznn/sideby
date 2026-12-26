@@ -161,6 +161,15 @@ images persist locally; ordinary preview images use a bounded memory cache.
 
 The application data includes the supported platform, trial download URL and current USD purchase offer.
 
+`download/` stays out of search on purpose. On a Mac it starts a download by
+itself, and a crawler, which is not a Mac, reads "It doesn't run on this device"
+there. The home page is the result for "Sideby download": it says where to get
+the trial, and the button is one click away. Look again if Search Console shows
+such searches going elsewhere.
+
+There is no `llms.txt`. Google says its search does not use one, and the crawler
+pages of OpenAI, Anthropic and Perplexity do not mention reading one.
+
 ### Page dates
 
 Google and Bing use a sitemap's `lastmod` to decide what to crawl again, and
