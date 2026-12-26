@@ -5,8 +5,8 @@
   "link_label": "Guide: switch Spaces on all displays",
   "eyebrow": "GUIDE",
   "published": "2026-12-23",
-  "modified": "2026-12-25",
-  "updated": "Updated 25 December 2026",
+  "modified": "2026-12-26",
+  "updated": "Updated 26 December 2026",
   "disclosure": "This page is published by Sideby, which makes the app described below. The built-in options come first.",
   "intro": [
     "With more than one display, macOS changes Spaces one display at a time. Press Control–Right Arrow and one screen moves; the others stay put. That gets tedious when one task spans your displays and you want all of it to change together. Here is what macOS can do on its own, what it costs, and where an app comes in."
@@ -29,7 +29,7 @@
       "id": "turn-off",
       "title": "Option 1: Turn off “Displays have separate Spaces”",
       "blocks": [
-        "With the setting off, all displays share one set of Spaces, so switching changes every display at once.[^2] It is the only built-in way to get that, and it changes more than switching:",
+        "With the setting off, all displays share one set of Spaces, so switching changes every display at once.[^2] It needs no extra app, but it changes more than switching:",
         {
           "list": [
             "The menu bar and Dock appear only on the main display.[^1][^2]",
@@ -52,7 +52,7 @@
       "id": "apps",
       "title": "When an app is needed",
       "blocks": [
-        "If you want to keep separate Spaces and still switch several displays together, macOS has no setting for it. That is what Sideby is for: it switches the Space on every display in a saved setup together."
+        "If you want to keep separate Spaces and still switch several displays together, macOS has no dedicated setting for it. That is what Sideby is for: it switches the Space on every display in a saved setup together."
       ]
     },
     {
@@ -89,11 +89,11 @@
   "faqs": [
     [
       "Can a Mac switch Spaces on all displays at once without extra software?",
-      "Only by turning off “Displays have separate Spaces”. Then the menu bar and Dock show only on the main display, a full-screen app blanks the other displays, and Stage Manager is unavailable.[^1][^2]"
+      "Yes, by turning off “Displays have separate Spaces”. Then the menu bar and Dock show only on the main display, a full-screen app blanks the other displays, and Stage Manager is unavailable.[^1][^2]"
     ],
     [
       "Can I pair desktops, like Desktop 1 on one display with Desktop 6 on another?",
-      "Not in macOS settings. In Sideby, a setup is that pair. Go to the desktop you want on each display and save the setup; when you choose it later, the displays return to those desktops together."
+      "macOS has no dedicated setting for pairs. In Sideby, a setup is that pair. Go to the desktop you want on each display and save the setup; when you choose it later, the displays return to those desktops together."
     ],
     [
       "Do I need to turn off System Integrity Protection?",

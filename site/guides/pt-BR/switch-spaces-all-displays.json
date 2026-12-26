@@ -5,7 +5,8 @@
   "link_label": "Guia: trocar de Space em todas as telas",
   "eyebrow": "GUIA",
   "published": "2026-12-25",
-  "updated": "Atualizado em 25 de dezembro de 2026",
+  "modified": "2026-12-26",
+  "updated": "Atualizado em 26 de dezembro de 2026",
   "disclosure": "Esta página é publicada pelo Sideby, que desenvolve o app descrito mais abaixo. As opções do próprio macOS vêm primeiro.",
   "intro": [
     "Com mais de um monitor, o macOS troca de Space (área de trabalho virtual) em uma tela por vez. Você pressiona Control-Seta para a direita e só uma tela muda; as outras ficam paradas. Isso cansa quando uma tarefa ocupa várias telas e você quer que tudo mude junto. Veja o que o macOS faz sozinho, o que mais muda com isso e quando um app é necessário."
@@ -28,7 +29,7 @@
       "id": "turn-off",
       "title": "Opção 1: desativar “As telas têm Spaces separados”",
       "blocks": [
-        "Com a opção desativada, todas as telas compartilham os mesmos Spaces e mudam juntas.[^2] É a única forma nativa do macOS, mas ela muda outras coisas também:",
+        "Com a opção desativada, todas as telas compartilham os mesmos Spaces e mudam juntas.[^2] Não é preciso instalar outro app, mas isso muda outras coisas também:",
         {
           "list": [
             "A barra de menus e o Dock aparecem só na tela principal.[^1][^2]",
@@ -51,7 +52,7 @@
       "id": "apps",
       "title": "Quando um app é necessário",
       "blocks": [
-        "O macOS não tem um ajuste para manter Spaces separados e trocar várias telas juntas. É para isso que o Sideby existe: ele troca, ao mesmo tempo, o Space de cada tela de uma disposição salva."
+        "O macOS não tem um ajuste específico para manter Spaces separados e trocar várias telas juntas. É para isso que o Sideby existe: ele troca, ao mesmo tempo, o Space de cada tela de uma disposição salva."
       ]
     },
     {
@@ -88,11 +89,11 @@
   "faqs": [
     [
       "O Mac consegue trocar de Space em todas as telas sem outro software?",
-      "Só desativando “As telas têm Spaces separados”. Nesse caso, a barra de menus e o Dock aparecem só na tela principal, um app em tela cheia deixa as outras telas vazias e o Organizador Visual fica indisponível.[^1][^2]"
+      "Sim, desativando “As telas têm Spaces separados”. Nesse caso, a barra de menus e o Dock aparecem só na tela principal, um app em tela cheia deixa as outras telas vazias e o Organizador Visual fica indisponível.[^1][^2]"
     ],
     [
       "Posso combinar mesas, como a Mesa 1 de uma tela com a Mesa 6 de outra?",
-      "Não nos ajustes do macOS. No Sideby, uma disposição é essa combinação: vá até a mesa desejada em cada tela e salve a disposição. Quando você a escolher, as telas voltam juntas para essas mesas."
+      "O macOS não tem um ajuste específico para isso. No Sideby, uma disposição é essa combinação: vá até a mesa desejada em cada tela e salve a disposição. Quando você a escolher, as telas voltam juntas para essas mesas."
     ],
     [
       "Preciso desativar a Proteção da Integridade do Sistema (SIP)?",

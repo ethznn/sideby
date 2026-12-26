@@ -5,7 +5,8 @@
   "link_label": "Guía: cambiar de Space en todas las pantallas",
   "eyebrow": "GUÍA",
   "published": "2026-12-25",
-  "updated": "Actualizado el 25 de diciembre de 2026",
+  "modified": "2026-12-26",
+  "updated": "Actualizado el 26 de diciembre de 2026",
   "disclosure": "Esta página la publica Sideby, que desarrolla la app que se describe más abajo. Primero van las opciones integradas en macOS.",
   "intro": [
     "Con varias pantallas, macOS cambia de Space (escritorio virtual) en una a la vez. Presionas Control-Flecha derecha y se mueve una sola; las demás se quedan igual. Resulta incómodo cuando una tarea ocupa varias pantallas y quieres que todo cambie junto. Aquí verás qué puede hacer macOS por sí solo, qué más se modifica y cuándo hace falta una app."
@@ -28,7 +29,7 @@
       "id": "turn-off",
       "title": "Opción 1: desactivar «Las pantallas tienen Spaces separados»",
       "blocks": [
-        "Con la opción desactivada, todas las pantallas comparten los mismos Spaces y cambian juntas.[^2] Es la única forma integrada en macOS, pero también modifica otras cosas:",
+        "Con la opción desactivada, todas las pantallas comparten los mismos Spaces y cambian juntas.[^2] No hace falta otra app, pero también modifica otras cosas:",
         {
           "list": [
             "La barra de menús y el Dock aparecen solo en la pantalla principal.[^1][^2]",
@@ -51,7 +52,7 @@
       "id": "apps",
       "title": "Cuándo hace falta una app",
       "blocks": [
-        "macOS no tiene un ajuste para mantener Spaces separados y cambiar varias pantallas juntas. Para eso existe Sideby: cambia a la vez el Space de cada pantalla incluida en una disposición guardada."
+        "macOS no tiene un ajuste específico para mantener Spaces separados y cambiar varias pantallas juntas. Para eso existe Sideby: cambia a la vez el Space de cada pantalla incluida en una disposición guardada."
       ]
     },
     {
@@ -88,11 +89,11 @@
   "faqs": [
     [
       "¿La Mac puede cambiar de Space en todas las pantallas sin otro software?",
-      "Solo si desactivas «Las pantallas tienen Spaces separados». En ese caso, la barra de menús y el Dock aparecen solo en la pantalla principal, una app en pantalla completa deja vacías las demás y el Organizador visual no está disponible.[^1][^2]"
+      "Sí, si desactivas «Las pantallas tienen Spaces separados». En ese caso, la barra de menús y el Dock aparecen solo en la pantalla principal, una app en pantalla completa deja vacías las demás y el Organizador visual no está disponible.[^1][^2]"
     ],
     [
       "¿Puedo emparejar escritorios, como el Escritorio 1 de una pantalla con el Escritorio 6 de otra?",
-      "No con los ajustes de macOS. En Sideby, una disposición es esa combinación: ve al escritorio que quieras en cada pantalla y guarda la disposición. Cuando la elijas, las pantallas volverán juntas a esos escritorios."
+      "macOS no tiene un ajuste específico para eso. En Sideby, una disposición es esa combinación: ve al escritorio que quieras en cada pantalla y guarda la disposición. Cuando la elijas, las pantallas volverán juntas a esos escritorios."
     ],
     [
       "¿Tengo que desactivar la protección de la integridad del sistema (SIP)?",

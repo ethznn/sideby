@@ -5,7 +5,8 @@
   "link_label": "Anleitung: Spaces auf allen Monitoren wechseln",
   "eyebrow": "ANLEITUNG",
   "published": "2026-12-25",
-  "updated": "Aktualisiert am 25. Dezember 2026",
+  "modified": "2026-12-26",
+  "updated": "Aktualisiert am 26. Dezember 2026",
   "disclosure": "Diese Seite stammt von Sideby, dem Anbieter der unten beschriebenen App. Die Bordmittel von macOS stehen zuerst.",
   "intro": [
     "Mit mehreren Monitoren wechselt macOS die Spaces (virtuelle Schreibtische) immer nur auf einem Monitor. Drückst du Control-Rechtspfeil, bewegt sich ein Bildschirm, die anderen bleiben stehen. Das wird mühsam, wenn sich eine Aufgabe über mehrere Monitore verteilt und alles gemeinsam wechseln soll. Hier liest du, was macOS selbst kann, was sich dadurch ändert und wann du eine App brauchst."
@@ -28,7 +29,7 @@
       "id": "turn-off",
       "title": "Möglichkeit 1: „Monitore verwenden verschiedene Spaces“ ausschalten",
       "blocks": [
-        "Ist die Option ausgeschaltet, teilen sich alle Monitore dieselben Spaces und wechseln gemeinsam.[^2] Das ist der einzige Weg mit Bordmitteln, er ändert aber mehr als nur den Wechsel:",
+        "Ist die Option ausgeschaltet, teilen sich alle Monitore dieselben Spaces und wechseln gemeinsam.[^2] Dafür brauchst du keine zusätzliche App, es ändert sich aber mehr als nur der Wechsel:",
         {
           "list": [
             "Menüleiste und Dock erscheinen nur auf dem Hauptmonitor.[^1][^2]",
@@ -51,7 +52,7 @@
       "id": "apps",
       "title": "Wann du eine App brauchst",
       "blocks": [
-        "Eine Einstellung, mit der jeder Monitor eigene Spaces behält und trotzdem alle gemeinsam wechseln, gibt es in macOS nicht. Genau dafür ist Sideby da: Die App wechselt den Space auf jedem Monitor einer gesicherten Konfiguration gemeinsam."
+        "Eine spezielle Einstellung, mit der jeder Monitor eigene Spaces behält und trotzdem alle gemeinsam wechseln, gibt es in macOS nicht. Genau dafür ist Sideby da: Die App wechselt den Space auf jedem Monitor einer gesicherten Konfiguration gemeinsam."
       ]
     },
     {
@@ -88,11 +89,11 @@
   "faqs": [
     [
       "Kann der Mac die Spaces aller Monitore ohne Zusatzsoftware gleichzeitig wechseln?",
-      "Nur, wenn du „Monitore verwenden verschiedene Spaces“ ausschaltest. Dann erscheinen Menüleiste und Dock nur auf dem Hauptmonitor, eine App im Vollbildmodus lässt die anderen Monitore leer, und Stage Manager ist nicht verfügbar.[^1][^2]"
+      "Ja, wenn du „Monitore verwenden verschiedene Spaces“ ausschaltest. Dann erscheinen Menüleiste und Dock nur auf dem Hauptmonitor, eine App im Vollbildmodus lässt die anderen Monitore leer, und Stage Manager ist nicht verfügbar.[^1][^2]"
     ],
     [
       "Kann ich Schreibtische koppeln, etwa Schreibtisch 1 auf einem Monitor mit Schreibtisch 6 auf einem anderen?",
-      "Mit den macOS-Einstellungen nicht. In Sideby ist eine Konfiguration genau diese Kombination: Wechsle auf jedem Monitor zum gewünschten Schreibtisch und sichere die Konfiguration. Wählst du sie später aus, kehren die Monitore gemeinsam dorthin zurück."
+      "macOS hat dafür keine spezielle Einstellung. In Sideby ist eine Konfiguration genau diese Kombination: Wechsle auf jedem Monitor zum gewünschten Schreibtisch und sichere die Konfiguration. Wählst du sie später aus, kehren die Monitore gemeinsam dorthin zurück."
     ],
     [
       "Muss ich den Systemintegritätsschutz (SIP) ausschalten?",

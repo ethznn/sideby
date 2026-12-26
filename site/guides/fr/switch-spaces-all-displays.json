@@ -5,7 +5,8 @@
   "link_label": "Guide : changer de Space sur tous les écrans",
   "eyebrow": "GUIDE",
   "published": "2026-12-25",
-  "updated": "Mis à jour le 25 décembre 2026",
+  "modified": "2026-12-26",
+  "updated": "Mis à jour le 26 décembre 2026",
   "disclosure": "Cette page est publiée par Sideby, éditeur de l’app présentée plus bas. Les solutions intégrées à macOS viennent en premier.",
   "intro": [
     "Avec plusieurs écrans, macOS change de Space (bureau virtuel) sur un écran à la fois. Appuyez sur Contrôle-Flèche droite : un écran bouge, les autres restent en place. C’est vite pénible quand une même tâche occupe plusieurs écrans et que tout devrait changer ensemble. Voici ce que macOS sait faire seul, ce que cela modifie, et dans quels cas une app est nécessaire."
@@ -28,7 +29,7 @@
       "id": "turn-off",
       "title": "Solution 1 : désactiver « Les écrans disposent de Spaces distincts »",
       "blocks": [
-        "Une fois l’option désactivée, tous les écrans partagent les mêmes Spaces et changent ensemble.[^2] C’est la seule solution intégrée à macOS, mais elle ne modifie pas que cela :",
+        "Une fois l’option désactivée, tous les écrans partagent les mêmes Spaces et changent ensemble.[^2] Aucune app supplémentaire n’est nécessaire, mais ce réglage ne modifie pas que cela :",
         {
           "list": [
             "La barre des menus et le Dock n’apparaissent que sur l’écran principal.[^1][^2]",
@@ -51,7 +52,7 @@
       "id": "apps",
       "title": "Quand une app devient nécessaire",
       "blocks": [
-        "macOS n’a aucun réglage pour garder des Spaces distincts tout en changeant plusieurs écrans ensemble. C’est le rôle de Sideby : l’app change en même temps le Space de chaque écran d’une configuration enregistrée."
+        "macOS n’a pas de réglage dédié pour garder des Spaces distincts tout en changeant plusieurs écrans ensemble. C’est le rôle de Sideby : l’app change en même temps le Space de chaque écran d’une configuration enregistrée."
       ]
     },
     {
@@ -88,11 +89,11 @@
   "faqs": [
     [
       "Un Mac peut-il changer de Space sur tous les écrans sans logiciel supplémentaire ?",
-      "Oui, mais seulement en désactivant « Les écrans disposent de Spaces distincts ». La barre des menus et le Dock n’apparaissent alors que sur l’écran principal, une app en plein écran laisse les autres écrans vides et Stage Manager n’est plus disponible.[^1][^2]"
+      "Oui, en désactivant « Les écrans disposent de Spaces distincts ». La barre des menus et le Dock n’apparaissent alors que sur l’écran principal, une app en plein écran laisse les autres écrans vides et Stage Manager n’est plus disponible.[^1][^2]"
     ],
     [
       "Puis-je associer des bureaux, par exemple le bureau 1 d’un écran et le bureau 6 d’un autre ?",
-      "Pas avec les réglages de macOS. Dans Sideby, une configuration correspond à cette association : affichez le bureau voulu sur chaque écran et enregistrez la configuration. Quand vous la choisirez, les écrans reviendront ensemble à ces bureaux."
+      "macOS n’a pas de réglage dédié pour cela. Dans Sideby, une configuration correspond à cette association : affichez le bureau voulu sur chaque écran et enregistrez la configuration. Quand vous la choisirez, les écrans reviendront ensemble à ces bureaux."
     ],
     [
       "Faut-il désactiver la protection de l’intégrité du système (SIP) ?",

@@ -416,6 +416,8 @@ for language in languages:
         assert '[^' not in visible and '**' not in visible, 'Guide markup is rendered'
         assert all(name in visible for name in control_lists[language]), 'Name the control list macOS 27 shows'
         assert all(phrase not in visible.lower() for phrase in ['both screens', 'both displays', 'three displays', 'three screens', 'only app'])
+        # macOS may have other ways to switch every display at once, so a guide never calls one the only way.
+        assert all(phrase not in visible.lower() for phrase in ['only built-in', '유일한', '唯一', 'única forma', 'einzige weg', 'seule solution', 'unica soluzione'])
         assert all(fact in visible for fact in ['Apple', 'macOS 14', 'US$12.99']), 'A guide says what Sideby needs and costs'
         downloads = page.find('a', href=parsed_base.path + prefixes[language] + 'download/')
         assert len(downloads) == 2 and all('data-carry' in link for link in downloads), 'Try the app through /download/'

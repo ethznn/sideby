@@ -5,7 +5,8 @@
   "link_label": "Guida: cambiare spazio su tutti gli schermi",
   "eyebrow": "GUIDA",
   "published": "2026-12-25",
-  "updated": "Aggiornato il 25 dicembre 2026",
+  "modified": "2026-12-26",
+  "updated": "Aggiornato il 26 dicembre 2026",
   "disclosure": "Questa pagina è pubblicata da Sideby, che sviluppa l’app descritta più avanti. Prima trovi le soluzioni integrate in macOS.",
   "intro": [
     "Con più schermi, macOS cambia spazio (scrivania virtuale) su uno schermo alla volta. Premi Ctrl-Freccia destra e se ne muove uno solo, mentre gli altri restano fermi. Diventa scomodo quando un’attività occupa più schermi e vorresti cambiarli tutti insieme. Ecco cosa può fare macOS da solo, cosa cambia di conseguenza e quando serve un’app."
@@ -28,7 +29,7 @@
       "id": "turn-off",
       "title": "Soluzione 1: disattivare “Gli schermi hanno spazi separati”",
       "blocks": [
-        "Con l’opzione disattivata, tutti gli schermi condividono gli stessi spazi e cambiano insieme.[^2] È l’unica soluzione integrata in macOS, ma non modifica solo questo:",
+        "Con l’opzione disattivata, tutti gli schermi condividono gli stessi spazi e cambiano insieme.[^2] Non serve un’altra app, ma non cambia solo questo:",
         {
           "list": [
             "La barra dei menu e il Dock compaiono solo sullo schermo principale.[^1][^2]",
@@ -51,7 +52,7 @@
       "id": "apps",
       "title": "Quando serve un’app",
       "blocks": [
-        "macOS non ha un’impostazione per mantenere gli spazi separati e cambiare più schermi insieme. Sideby serve proprio a questo: cambia insieme lo spazio di ogni schermo incluso in una configurazione salvata."
+        "macOS non ha un’impostazione dedicata per mantenere gli spazi separati e cambiare più schermi insieme. Sideby serve proprio a questo: cambia insieme lo spazio di ogni schermo incluso in una configurazione salvata."
       ]
     },
     {
@@ -88,11 +89,11 @@
   "faqs": [
     [
       "Il Mac può cambiare spazio su tutti gli schermi senza altri software?",
-      "Solo disattivando “Gli schermi hanno spazi separati”. In questo caso la barra dei menu e il Dock compaiono solo sullo schermo principale, un’app a tutto schermo lascia vuoti gli altri schermi e Stage Manager non è disponibile.[^1][^2]"
+      "Sì, disattivando “Gli schermi hanno spazi separati”. In questo caso la barra dei menu e il Dock compaiono solo sullo schermo principale, un’app a tutto schermo lascia vuoti gli altri schermi e Stage Manager non è disponibile.[^1][^2]"
     ],
     [
       "Posso abbinare le scrivanie, ad esempio la Scrivania 1 di uno schermo con la Scrivania 6 di un altro?",
-      "Non con le impostazioni di macOS. In Sideby una configurazione è proprio questo abbinamento: vai alla scrivania desiderata su ogni schermo e salva la configurazione. Quando la scegli, gli schermi tornano insieme a quelle scrivanie."
+      "macOS non ha un’impostazione dedicata per questo. In Sideby una configurazione è proprio questo abbinamento: vai alla scrivania desiderata su ogni schermo e salva la configurazione. Quando la scegli, gli schermi tornano insieme a quelle scrivanie."
     ],
     [
       "Devo disattivare la protezione dell’integrità del sistema (SIP)?",
