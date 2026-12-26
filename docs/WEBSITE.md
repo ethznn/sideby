@@ -144,6 +144,26 @@ images persist locally; ordinary preview images use a bounded memory cache.
 
 The application data includes the supported platform, trial download URL and current USD purchase offer.
 
+### Page dates
+
+Google and Bing use a sitemap's `lastmod` to decide what to crawl again, and
+Google ignores it once it stops matching reality. `site/lastmod.json` holds the
+time each page last changed on the live site and a fingerprint of its content:
+title, description, structured data, and the text, links and media of `<main>`.
+Changes to the shared header, footer, styles or scripts date no page.
+
+Just before pushing to `main`, on the day it goes live, run:
+
+```sh
+git fetch origin
+python3 scripts/build_site.py --stamp
+```
+
+It dates every page that differs from `origin/main` as changed now and leaves the
+rest alone, so it is safe to run again after a rebase or a delay. Commit the
+updated file. `check_site.py` fails when a page changed without a new date. When
+a guide's text changes, also update its visible `updated` line and `modified`.
+
 After the site is live:
 
 The owner's Google Search Console verification tag is included in

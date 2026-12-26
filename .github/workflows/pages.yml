@@ -5,16 +5,14 @@ on:
     branches: [main]
     paths:
       - 'site/**'
-      - 'scripts/build_site.py'
-      - 'scripts/check_site.py'
+      - 'scripts/**'
       - 'docs/images/**'
       - 'docs/videos/**'
       - '.github/workflows/pages.yml'
   pull_request:
     paths:
       - 'site/**'
-      - 'scripts/build_site.py'
-      - 'scripts/check_site.py'
+      - 'scripts/**'
       - 'docs/images/**'
       - 'docs/videos/**'
       - '.github/workflows/pages.yml'

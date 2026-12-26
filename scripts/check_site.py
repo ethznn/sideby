@@ -3,10 +3,12 @@
 import argparse
 import hashlib
 import json
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlencode, urlparse, unquote, parse_qs
 import xml.etree.ElementTree as ET
+from page_dates import LEDGER, fingerprint
 
 class Page(HTMLParser):
     def __init__(self, text):
@@ -377,6 +379,7 @@ for language in languages:
         [article] = [item for item in data['@graph'] if item['@type'] == 'Article']
         [faq] = [item for item in data['@graph'] if item['@type'] == 'FAQPage']
         assert article['inLanguage'] == language and article['mainEntityOfPage'] == base + path
+        assert article['datePublished'] <= article['dateModified']
         questions = text.split('<section id="questions">')[1].split('</section>')[0]
         assert len(faq['mainEntity']) == questions.count('<h3>') >= 3, 'Structured questions match the visible ones'
         assert all('[^' not in item['acceptedAnswer']['text'] and '**' not in item['acceptedAnswer']['text'] for item in faq['mainEntity'])
@@ -403,8 +406,19 @@ for path in root.rglob('*.html'):
     assert 'Touch ID' not in text, f'{path.relative_to(root)} mentions Touch ID'
     # Channel codes stay off the page: no sale banner and no code in any static link.
     assert 'discountCode' not in text and '9.74' not in text, f'{path.relative_to(root)} shows a discount'
-urls = [node.text for node in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+sitemap = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+entries = [(node.findtext(sitemap + 'loc'), node.findtext(sitemap + 'lastmod')) for node in ET.parse(root / 'sitemap.xml').getroot()]
+urls = [url for url, _ in entries]
 assert urls == [base + prefix for prefix in prefixes.values()] + [base + prefix + slug + '/' for prefix in prefixes.values() for slug in policy_slugs] + [base + path for path in guide_paths]
+# Google only trusts lastmod while it matches reality: each date belongs to the content now on the page.
+dates = json.loads(LEDGER.read_text())
+assert list(dates) == ['/' + url[len(base):] for url in urls], 'site/lastmod.json lists the sitemap pages: run build_site.py --stamp'
+for url, lastmod in entries:
+    path = url[len(base):]
+    date, content = dates['/' + path]
+    assert fingerprint((root / path / 'index.html').read_text(), base) == content, f'/{path} changed without a new date: run build_site.py --stamp'
+    assert lastmod == date, f'Rebuild the site: the sitemap has an old date for /{path}'
+    assert datetime.strptime(date + '+0000', '%Y-%m-%dT%H:%M:%SZ%z') <= datetime.now(timezone.utc) + timedelta(minutes=5), f'/{path} is dated in the future'
 assert (root / 'robots.txt').read_text().splitlines() == ['User-agent: *', 'Allow: /', '', f'Sitemap: {base}sitemap.xml']
 assert Page((root / '404.html').read_text()).find('meta', name='robots', content='noindex')
 for path in root.rglob('*'):

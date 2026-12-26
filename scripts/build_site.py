@@ -6,15 +6,20 @@ import html
 import json
 import re
 import shutil
+import subprocess
+from datetime import datetime, timezone
 from functools import lru_cache
 from pathlib import Path
 from string import Template
 from urllib.parse import urlencode, urlparse
+from page_dates import LEDGER, fingerprint, write_ledger
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument('--output', type=Path, default=ROOT / '.build/website/sideby')
 parser.add_argument('--base-url', default='https://sidebymac.app/')
+parser.add_argument('--stamp', nargs='?', const='origin/main', metavar='REF',
+                    help='date every page that differs from the live site (REF, by default origin/main) as changed now')
 args = parser.parse_args()
 base = args.base_url.rstrip('/') + '/'
 parsed = urlparse(base)
@@ -357,7 +362,7 @@ for language in languages:
         og_image = f'{base}assets/sideby-{og_name}.png?v={media(og_name, "png")}'
         graph = {'@context': 'https://schema.org', '@graph': [
             {'@type': 'Article', '@id': canonical + '#article', 'headline': guide['heading'], 'description': guide['description'],
-             'inLanguage': language, 'datePublished': guide['published'], 'dateModified': guide['published'],
+             'inLanguage': language, 'datePublished': guide['published'], 'dateModified': guide.get('modified', guide['published']),
              'mainEntityOfPage': canonical, 'image': og_image,
              'author': {'@type': 'Organization', 'name': 'Sideby', 'url': base},
              'publisher': {'@type': 'Organization', 'name': 'A GROVE'}, 'about': {'@id': base + '#app'}},
@@ -383,7 +388,20 @@ site_paths += guide_paths
 for filename in ['style.css', 'site.js']:
     shutil.copyfile(ROOT / 'site' / filename, assets / filename)
 (output / '.nojekyll').write_text('')
-(output / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{esc(base + path)}</loc></url>\n' for path in site_paths) + '</urlset>\n')
+# Each sitemap date is when that page's own content last changed on the live site.
+dates = json.loads(LEDGER.read_text())
+content_now = {'/' + path: fingerprint((output / path / 'index.html').read_text(), base) for path in site_paths}
+if args.stamp:
+    live = json.loads(subprocess.run(['git', 'show', f'{args.stamp}:site/{LEDGER.name}'], cwd=ROOT, check=True, capture_output=True, text=True).stdout)
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    dates = {path: live[path] if live.get(path, [None, None])[1] == content else [now, content] for path, content in content_now.items()}
+    write_ledger(dates)
+    print(f'Dated {sum(date == now for date, _ in dates.values())} changed pages {now}')
+elif stale := [path for path, content in content_now.items() if dates.get(path, [None, None])[1] != content]:
+    print(f'{len(stale)} pages changed since site/{LEDGER.name}; run with --stamp before publishing: {" ".join(stale[:5])}')
+(output / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
+    f'  <url><loc>{esc(base + path)}</loc>' + (f'<lastmod>{dates["/" + path][0]}</lastmod>' if '/' + path in dates else '') + '</url>\n'
+    for path in site_paths) + '</urlset>\n')
 (output / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n')
 (output / '404.html').write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found — Sideby</title><h1>Page not found</h1><p><a href="{esc(parsed.path)}">Back to Sideby / Sideby로 돌아가기</a></p></html>')
 print(f'Built site in {len(languages)} languages: {output}')
