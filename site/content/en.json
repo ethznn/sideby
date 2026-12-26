@@ -139,6 +139,8 @@
     ]
   ],
   "support_shortcuts_label": "Installation & license help",
+  "guides_label": "Guides",
+  "more_guides": "More guides",
   "install_help": "Install and activate",
   "license_help": "Find a lost key",
   "transfer_help": "Replace a Mac",

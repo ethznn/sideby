@@ -139,6 +139,8 @@
     ]
   ],
   "support_shortcuts_label": "インストールとライセンスのヘルプ",
+  "guides_label": "ガイド",
+  "more_guides": "ほかのガイド",
   "install_help": "インストールと有効化",
   "license_help": "紛失したキーを探す",
   "transfer_help": "Macを買い替える",

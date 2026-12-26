@@ -240,7 +240,7 @@ for language, prefix in prefixes.items():
     for slug in policy_slugs:
         assert page.find('a', href=parsed_base.path + prefix + slug + '/')
     for slug in guides.get(language, []):
-        assert page.find('a', href=parsed_base.path + prefix + 'guides/' + slug + '/'), 'The footer links the guides in this language'
+        assert len(page.find('a', href=parsed_base.path + prefix + 'guides/' + slug + '/')) == 2, 'The questions and the footer link the guides in this language'
     gallery_caption = {
         'en': 'fictional connections and synthetic screens', 'ko': '가상 연결과 합성 화면',
         'ja': '架空の接続と合成画面', 'zh-Hant': '虛構的組合與合成畫面',
@@ -305,6 +305,8 @@ for language, prefix in prefixes.items():
                     assert any(a.get('id') == parsed.fragment for _, a in Page(target.read_text()).tags)
         for destination in policy_slugs:
             assert page.find('a', href=parsed_base.path + prefix + destination + '/')
+        for guide in guides[language]:
+            assert page.find('a', href=parsed_base.path + prefix + 'guides/' + guide + '/'), 'The footer links the guides in this language'
         if slug == 'support':
             visible = ''.join(page.text)
             assert all(name in visible for name in control_lists[language]), 'Installation help names the control list macOS 27 shows'
@@ -411,6 +413,9 @@ for language in languages:
         assert page.find('a', href='mailto:support@sidebymac.app')
         for destination in policy_slugs:
             assert page.find('a', href=parsed_base.path + prefixes[language] + destination + '/')
+        for other in guides[language]:
+            links = page.find('a', href=parsed_base.path + prefixes[language] + 'guides/' + other + '/')
+            assert len(links) == (1 if other == slug else 2), 'The article and the footer link the other guides in this language'
         assert '${' not in text and '/Users/' not in text and '127.0.0.1' not in text
         check_resources(page)
         print(f'PASS {path}: indexed guide, sources, structured questions, links')

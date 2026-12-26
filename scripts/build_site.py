@@ -97,6 +97,10 @@ def guides(code):
     return [(locale_path(code) + 'guides/' + source.stem + '/', json.loads(source.read_text()))
             for source in sorted(folder.glob('*.json'))] if folder.is_dir() else []
 
+def guide_links(code, current=None):
+    return ''.join(f'<a href="{parsed.path}{path}"' + (' aria-current="page"' if path == current else '') + f'>{esc(guide["link_label"])}</a>'
+                   for path, guide in guides(code))
+
 def guide_alternates(slug):
     # A guide lists its translations; x-default is the English original.
     codes = [code for code in languages if (ROOT / f'site/guides/{code}/{slug}.json').is_file()]
@@ -144,8 +148,7 @@ for language in languages:
                   og_alternates='\n'.join(f'<meta property="og:locale:alternate" content="{locale}">'
                                           for code, (_, locale) in languages.items() if code != language),
                   language_picker=language_picker(language, content['language_label']),
-                  guide_links=''.join(f'<a href="{parsed.path}{guide_path}">{esc(guide["link_label"])}</a>'
-                                      for guide_path, guide in guides(language)))
+                  guide_links=guide_links(language))
     for stem in screenshots:
         values[f'{stem}_image_version'] = media(f'{stem}-{media_lang}', 'png')
     for extension in ['png', 'mp4']:
@@ -250,7 +253,7 @@ for language in languages:
                       base_path=parsed.path, home_path=parsed.path + prefix, style_version=style_version, script_version=script_version,
                       icon_version=media('icon', 'png'), skip=esc(content['skip']), language_label=esc(content['language_label']),
                       nav_pricing=esc(content['nav_pricing']), legal_nav=esc(content['legal_nav']),
-                      policy_links=links, summary=esc(policy['summary']), sections=''.join(sections),
+                      policy_links=links + guide_links(language), summary=esc(policy['summary']), sections=''.join(sections),
                       translation_note=translation_note(policies, slug),
                       notice=esc(policies['notice']), updated=esc(policies['updated']),
                       publisher=esc(content['publisher']), contact_label=esc(content['contact_label']))
@@ -355,12 +358,15 @@ for language in languages:
                            + ''.join(guide_block(block) for block in section['blocks']) + '</section>'
                            for section in guide['sections'])
         cta = guide['cta']
+        others = ''.join(f'<li><a href="{parsed.path}{other}">{esc(item["heading"].replace("|", ""))}</a></li>'
+                         for other, item in guides(language) if other != path)
         body = (''.join(f'<p class="guide-lede">{inline(text)}</p>' for text in guide['intro']) + sections
                 + f'<aside class="guide-cta" aria-labelledby="try-title"><h2 id="try-title">{esc(cta["title"])}</h2><p>{esc(cta["text"])}</p>'
                 f'<div class="ctas"><a class="btn primary" href="{home}download/" data-carry>{download_icon}{esc(cta["download"])}</a>'
                 f'<a class="btn ghost" href="{home}#pricing">{esc(cta["pricing"])}</a></div></aside>'
                 + f'<section id="questions"><h2>{esc(guide["faq_title"])}</h2>'
                 + ''.join(f'<h3>{esc(question)}</h3><p>{inline(answer)}</p>' for question, answer in guide['faqs']) + '</section>'
+                + (f'<section id="more-guides" class="guide-more"><h2>{esc(content["more_guides"])}</h2><ul>{others}</ul></section>' if others else '')
                 + f'<section id="sources" class="guide-sources"><h2>{esc(guide["sources_title"])}</h2><ol>'
                 + ''.join(f'<li id="source-{number}">{esc(label)} <a href="{esc(url, quote=True)}">{esc(url)}</a></li>'
                           for number, (label, url) in enumerate(guide['sources'], 1)) + '</ol></section>')
@@ -391,7 +397,8 @@ for language in languages:
                       skip=esc(content['skip']), nav_pricing=esc(content['nav_pricing']), header_cta=esc(content['header_cta']),
                       eyebrow=esc(guide['eyebrow']), updated=esc(guide['updated']), disclosure=esc(guide['disclosure']),
                       body=body, legal_nav=esc(content['legal_nav']), publisher=esc(content['publisher']),
-                      policy_links=''.join(f'<a href="{home}{key}/">{esc(value["title"])}</a>' for key, value in policies['pages'].items()))
+                      policy_links=''.join(f'<a href="{home}{key}/">{esc(value["title"])}</a>' for key, value in policies['pages'].items())
+                      + guide_links(language, path))
         target = output / path
         target.mkdir(parents=True, exist_ok=True)
         (target / 'index.html').write_text(guide_template.substitute(values))

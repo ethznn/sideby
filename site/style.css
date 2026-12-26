@@ -288,7 +288,7 @@ html:lang(de) .policy h1{font-size:clamp(32px,5.4vw,58px);-webkit-hyphens:auto;h
 .guide-cta p{margin:8px 0 0;color:var(--soft);font-size:16px}
 .guide-cta .ctas{margin-top:20px}
 .guide-sources li{font-size:14px;line-height:1.7;color:var(--soft);overflow-wrap:anywhere}
-.guide-sources a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.guide-sources a,.guide-more a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 
 @media(max-width:1100px){.hero{padding-top:64px}.hero-row{grid-template-columns:minmax(0,1fr);gap:22px}.nav{gap:20px}}
 @media(max-width:900px){.nav:not(.always){display:none}.buy-grid,.detail-grid,.qa{grid-template-columns:minmax(0,1fr);gap:32px}.scene{padding:28px 16px 0}.tabs{margin-inline:0}.steps{grid-template-columns:minmax(0,1fr)}.head-row{margin-bottom:28px}}

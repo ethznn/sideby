@@ -139,6 +139,8 @@
     ]
   ],
   "support_shortcuts_label": "Ayuda con instalación y licencia",
+  "guides_label": "Guías",
+  "more_guides": "Más guías",
   "install_help": "Instalar y activar",
   "license_help": "Recuperar una clave perdida",
   "transfer_help": "Cambiar de Mac",

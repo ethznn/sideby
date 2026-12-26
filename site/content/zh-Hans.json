@@ -139,6 +139,8 @@
     ]
   ],
   "support_shortcuts_label": "安装与许可证帮助",
+  "guides_label": "指南",
+  "more_guides": "其他指南",
   "install_help": "安装与激活",
   "license_help": "找回丢失的密钥",
   "transfer_help": "更换 Mac",
