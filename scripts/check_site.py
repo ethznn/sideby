@@ -166,6 +166,13 @@ for language, prefix in prefixes.items():
     assert app['name'] == 'Sideby' and app['inLanguage'] == languages
     assert next(item for item in data['@graph'] if item['@type'] == 'WebSite')['inLanguage'] == languages
     assert next(item for item in data['@graph'] if item['@type'] == 'WebPage')['inLanguage'] == language
+    # The publisher, screenshots and contact in the data are the ones the page shows.
+    [publisher] = [item for item in data['@graph'] if item['@type'] == 'Organization']
+    assert publisher['name'] == 'A GROVE' and publisher['name'] in ''.join(page.text)
+    assert page.find('a', href='mailto:' + publisher['contactPoint']['email'])
+    assert all(item['publisher'] == {'@id': publisher['@id']} for item in data['@graph'] if item['@type'] in ['WebSite', 'SoftwareApplication'])
+    assert len(app['screenshot']) == 3 and all(page.find('img', src='/' + url.split('/', 3)[3]) for url in app['screenshot'] + [app['image']])
+    assert 'softwareVersion' not in app, 'The site is not rebuilt for each app release, so a version would go stale'
     assert len(page.find('meta', property='og:locale:alternate')) == len(languages) - 1
     assert app['offers']['price'] == '12.99' and app['offers']['priceCurrency'] == 'USD'
     # Buying goes through this language's /buy/ page; trying goes through its /download/ page.
@@ -382,6 +389,11 @@ for language in languages:
         [faq] = [item for item in data['@graph'] if item['@type'] == 'FAQPage']
         assert article['inLanguage'] == language and article['mainEntityOfPage'] == base + path
         assert article['datePublished'] <= article['dateModified']
+        assert article['publisher']['name'] == 'A GROVE' and article['publisher']['name'] in visible
+        [trail] = [item['itemListElement'] for item in data['@graph'] if item['@type'] == 'BreadcrumbList']
+        [eyebrow] = [chunk.split('</p>')[0] for chunk in text.split('<p class="eyebrow">')[1:]]
+        assert f'href="{urlparse(trail[0]["item"]).path}"' in eyebrow and trail[0]['item'] == base + prefixes[language], 'The breadcrumb is visible above the heading'
+        assert [item['position'] for item in trail] == [1, 2] and trail[1]['name'] == article['headline']
         questions = text.split('<section id="questions">')[1].split('</section>')[0]
         assert len(faq['mainEntity']) == questions.count('<h3>') >= 3, 'Structured questions match the visible ones'
         assert all('[^' not in item['acceptedAnswer']['text'] and '**' not in item['acceptedAnswer']['text'] for item in faq['mainEntity'])

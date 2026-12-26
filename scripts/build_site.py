@@ -126,6 +126,7 @@ def language_picker(language, label, suffix=''):
     return (f'<details class="languages"><summary aria-label="{esc(label)} · {esc(full_name)}">{globe}<span>{esc(short_name)}</span></summary>'
             f'<div class="language-options">{"".join(links)}</div></details>')
 
+publisher = {'@type': 'Organization', '@id': base + '#publisher', 'name': 'A GROVE'}
 for language in languages:
     content = json.loads((ROOT / f'site/content/{language}.json').read_text())
     path = locale_path(language)
@@ -197,15 +198,21 @@ for language in languages:
     values['purchase_faq_items'] = ''.join(
         f'<details><summary>{esc(title)}</summary>{answer(text)}</details>'
         for title, text in content['purchase_faqs'])
+    # Only what the page shows. No version (the site is not rebuilt for each app release), no ratings.
     graph = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'WebSite', '@id': base + '#website', 'name': 'Sideby', 'url': base, 'inLanguage': list(languages)},
+        {**publisher, 'address': {'@type': 'PostalAddress', 'addressCountry': 'KR'},
+         'contactPoint': {'@type': 'ContactPoint', 'contactType': 'customer support', 'email': 'support@sidebymac.app'}},
+        {'@type': 'WebSite', '@id': base + '#website', 'name': 'Sideby', 'url': base, 'inLanguage': list(languages),
+         'publisher': {'@id': publisher['@id']}},
         {'@type': 'WebPage', '@id': canonical, 'url': canonical, 'name': content['title'],
          'description': content['description'], 'inLanguage': language, 'isPartOf': {'@id': base + '#website'},
          'about': {'@id': base + '#app'}},
         {'@type': 'SoftwareApplication', '@id': base + '#app', 'name': 'Sideby',
          'url': base, 'description': content['description'], 'operatingSystem': 'macOS 14 or later',
          'applicationCategory': 'UtilitiesApplication', 'processorRequirements': 'Apple silicon',
-         'downloadUrl': dmg_url,
+         'downloadUrl': dmg_url, 'publisher': {'@id': publisher['@id']},
+         'image': f'{base}assets/sideby-icon.png?v={values["icon_version"]}',
+         'screenshot': [f'{base}assets/sideby-{stem}-{media_lang}.png?v={values[f"{stem}_image_version"]}' for stem in screenshots],
          'inLanguage': list(languages),
          'offers': {'@type': 'Offer', 'price': '12.99', 'priceCurrency': 'USD', 'url': checkout_url}}
     ]}
@@ -365,7 +372,11 @@ for language in languages:
              'inLanguage': language, 'datePublished': guide['published'], 'dateModified': guide.get('modified', guide['published']),
              'mainEntityOfPage': canonical, 'image': og_image,
              'author': {'@type': 'Organization', 'name': 'Sideby', 'url': base},
-             'publisher': {'@type': 'Organization', 'name': 'A GROVE'}, 'about': {'@id': base + '#app'}},
+             'publisher': publisher, 'about': {'@id': base + '#app', 'name': 'Sideby', 'url': base}},
+            # The same trail as the line above the heading.
+            {'@type': 'BreadcrumbList', '@id': canonical + '#breadcrumb', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': 'Sideby', 'item': base + prefix},
+                {'@type': 'ListItem', 'position': 2, 'name': guide['heading']}]},
             {'@type': 'FAQPage', '@id': canonical + '#questions', 'inLanguage': language,
              'mainEntity': [{'@type': 'Question', 'name': question,
                              'acceptedAnswer': {'@type': 'Answer', 'text': plain(answer)}} for question, answer in guide['faqs']]},

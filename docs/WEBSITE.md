@@ -147,7 +147,10 @@ Cloudflare Web Analytics counts download and purchase intent by path.
 
 The pages contain searchable HTML, unique titles and descriptions, self-canonical
 URLs, reciprocal multilingual `hreflang` links, Open Graph/Twitter preview
-metadata, and `WebSite`, `WebPage`, and `SoftwareApplication` structured data.
+metadata, and `Organization`, `WebSite`, `WebPage` and `SoftwareApplication`
+structured data. Guides add `Article`, `BreadcrumbList` and `FAQPage`. The data
+only repeats what the page shows: no ratings or reviews, and no app version,
+because the site is not rebuilt for each app release.
 Link previews use a 1200×630 image per language,
 `docs/images/sideby-og-<language>.png`: the name, the language's `og_line` and
 the sample gallery screenshot.
