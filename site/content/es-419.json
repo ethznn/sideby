@@ -43,7 +43,7 @@
     ],
     [
       "¿Vuelve a abrir apps o restaura todas las ventanas?",
-      "Tras cambiar de Space, restaura las ventanas guardadas que siguen disponibles en los escritorios normales de destino. No reabre apps, documentos ni pestañas, ni trae ventanas de otro Space. En pantalla completa solo cambia de Space. La restauración requiere desactivar el Organizador visual y respeta los límites de tamaño de cada app. Si cierras una app y la vuelves a abrir, o si reinicias la Mac, sus ventanas se consideran nuevas: acomódalas y guarda una disposición nueva."
+      "Tras cambiar de Space, restaura las ventanas guardadas que siguen disponibles en los escritorios normales de destino. No reabre apps, documentos ni pestañas, ni trae ventanas de otro Space. En pantalla completa solo cambia de Space. La restauración requiere desactivar el Organizador visual y respeta los límites de tamaño de cada app. Si saliste de una app o reiniciaste la Mac, abre primero la app y luego elige la disposición. La ventana de una app que volviste a abrir regresa a su lugar solo si la disposición guardó exactamente una ventana de esa app en ese escritorio y ahora hay exactamente una ahí. Si hay varias, Sideby las omite y te dice cuántas omitió."
     ],
     [
       "¿Qué pasa si desconecto un monitor?",
@@ -233,7 +233,7 @@
     ],
     [
       "Las ventanas cerradas se omiten",
-      "Si cerraste o reiniciaste una ventana, Sideby devuelve las demás a su lugar y te indica qué restauró."
+      "Si cerraste una ventana, o volviste a abrir una app con varias ventanas, Sideby omite esas ventanas, devuelve las demás a su lugar y te indica cuántas omitió."
     ],
     [
       "Se queda en tu Mac",

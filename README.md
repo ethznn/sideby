@@ -21,7 +21,7 @@ US$12.99 once for one person on up to two Macs. Includes future updates. You may
 - Hold **⌥⇧Space** to open the gallery. Read each row from left to right, then click a preview or press its number. Swipe sideways with two fingers to browse pages.
 - Edit Space connections from the menu bar.
 
-Sideby supports Apple silicon Macs running macOS 14 or later. Layout restoration uses windows that are still available on the destination desktop. It does not reopen apps, documents, or tabs, and it does not move windows out of another Space. Full-screen apps switch Spaces only. Layout restoration supports Stage Manager off and remains subject to each app's window-size restrictions.
+Sideby supports Apple silicon Macs running macOS 14 or later. Layout restoration uses windows that are still available on the destination desktop. It does not reopen apps, documents, or tabs, and it does not move windows out of another Space. After you quit an app or restart your Mac, open the app first, then choose the setup. A reopened app's window goes back only if the setup saved exactly one window of that app on that desktop and exactly one is there now. With several, Sideby skips them and tells you how many it skipped. Full-screen apps switch Spaces only. Layout restoration supports Stage Manager off and remains subject to each app's window-size restrictions.
 
 ## Privacy and permissions
 

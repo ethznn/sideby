@@ -43,7 +43,7 @@
     ],
     [
       "Öffnet es Apps erneut oder stellt es jedes Fenster wieder her?",
-      "Nach dem Wechsel der Spaces stellt Sideby gespeicherte Fenster wieder her, die auf den normalen Ziel-Schreibtischen noch verfügbar sind. Es öffnet keine Apps, Dokumente oder Tabs erneut und holt keine Fenster aus einem anderen Space. Bei Vollbild-Apps werden nur die Spaces gewechselt. Die Wiederherstellung von Layouts funktioniert bei ausgeschaltetem Stage Manager und hängt von den Größenbeschränkungen der Apps ab. Beendest du eine App und öffnest sie erneut oder startest du deinen Mac neu, gelten ihre Fenster als neu: Ordne sie an und sichere eine neue Konfiguration."
+      "Nach dem Wechsel der Spaces stellt Sideby gespeicherte Fenster wieder her, die auf den normalen Ziel-Schreibtischen noch verfügbar sind. Es öffnet keine Apps, Dokumente oder Tabs erneut und holt keine Fenster aus einem anderen Space. Bei Vollbild-Apps werden nur die Spaces gewechselt. Die Wiederherstellung von Layouts funktioniert bei ausgeschaltetem Stage Manager und hängt von den Größenbeschränkungen der Apps ab. Hast du eine App beendet oder deinen Mac neu gestartet, öffne zuerst die App und wähle dann die Konfiguration. Das Fenster einer erneut geöffneten App kehrt nur dann an seinen Platz zurück, wenn die Konfiguration auf diesem Schreibtisch genau ein Fenster der App gesichert hat und dort jetzt genau eines offen ist. Sind es mehrere, überspringt Sideby sie und zeigt dir, wie viele übersprungen wurden."
     ],
     [
       "Was passiert, wenn ich einen Monitor trenne?",
@@ -233,7 +233,7 @@
     ],
     [
       "Geschlossene Fenster werden übersprungen",
-      "Hast du ein Fenster geschlossen oder neu gestartet, stellt Sideby die übrigen wieder her und zeigt dir, was wiederhergestellt wurde."
+      "Hast du ein Fenster geschlossen oder eine App mit mehreren Fenstern erneut geöffnet, überspringt Sideby diese Fenster, stellt die übrigen wieder her und zeigt dir, wie viele übersprungen wurden."
     ],
     [
       "Bleibt auf deinem Mac",

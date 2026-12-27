@@ -5,7 +5,8 @@
   "link_label": "Guide: save and restore window layouts",
   "eyebrow": "GUIDE",
   "published": "2026-12-25",
-  "updated": "Updated 25 December 2026",
+  "modified": "2026-12-27",
+  "updated": "Updated 27 December 2026",
   "disclosure": "This page is published by Sideby, which makes the app described below. The built-in options come first.",
   "intro": [
     "You get your windows where you want them: the editor wide, the browser beside it, chat in the corner. Then you switch to another job, or plug the monitor back in after a meeting, and end up dragging everything back by hand. Here is what macOS can do about that on its own, what it can't, and where an app comes in."
@@ -71,7 +72,8 @@
         "What it does not do:",
         {
           "list": [
-            "Bring back windows you closed, or windows of an app you quit and reopened, including after you restart your Mac. A reopened window counts as a new one, so arrange it and save a new setup.",
+            "Open apps, or bring back windows, documents or tabs you closed. Open the apps first, then choose the setup.",
+            "Tell several windows of a reopened app apart. After you quit and reopen an app or restart your Mac, its window goes back only if the setup saved exactly one window of that app on that desktop and exactly one is there now. With several, Sideby skips them and tells you how many it skipped.",
             "Pull a window out of another Space. If macOS moved a window to a different desktop when you unplugged a monitor, Sideby skips it and tells you how many windows it skipped.",
             "Act by itself when you plug in a monitor. You choose the setup.",
             "Save minimized windows, or windows completely hidden behind others.",
@@ -100,7 +102,7 @@
     ],
     [
       "Do saved layouts survive a restart?",
-      "The setup stays, but its windows don't match any more. Once an app has been reopened, its windows count as new ones, so arrange them and save a new setup."
+      "Yes, with limits. The setup stays, and ordinary desktops stay connected. Open your apps, then choose the setup. A reopened app's window goes back only if the setup saved exactly one window of that app on that desktop and exactly one is there now. With several, Sideby can't tell which is which, so it skips them and tells you how many it skipped. A full-screen app gets a new Space each time it goes full screen, so a setup that includes one has to be connected again."
     ],
     [
       "Does it work with one display?",

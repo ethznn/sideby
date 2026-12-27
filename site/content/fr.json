@@ -43,7 +43,7 @@
     ],
     [
       "Sideby rouvre-t-il les apps ou restaure-t-il toutes les fenêtres ?",
-      "Après le changement de Spaces, il restaure les fenêtres enregistrées encore disponibles sur les bureaux ordinaires de destination. Il ne rouvre pas les apps, les documents ni les onglets, et ne ramène pas de fenêtres depuis un autre Space. Pour les apps en plein écran, seul le Space change. La restauration des dispositions fonctionne avec Stage Manager désactivé et reste soumise aux restrictions de taille des apps. Si vous quittez une app puis la rouvrez, ou si vous redémarrez votre Mac, ses fenêtres sont considérées comme nouvelles : disposez-les et enregistrez une nouvelle configuration."
+      "Après le changement de Spaces, il restaure les fenêtres enregistrées encore disponibles sur les bureaux ordinaires de destination. Il ne rouvre pas les apps, les documents ni les onglets, et ne ramène pas de fenêtres depuis un autre Space. Pour les apps en plein écran, seul le Space change. La restauration des dispositions fonctionne avec Stage Manager désactivé et reste soumise aux restrictions de taille des apps. Si vous avez quitté une app ou redémarré votre Mac, ouvrez d’abord l’app, puis choisissez la configuration. La fenêtre d’une app rouverte ne reprend sa place que si la configuration a enregistré exactement une fenêtre de cette app sur ce bureau et si ce bureau en contient exactement une maintenant. S’il y en a plusieurs, Sideby les ignore et vous indique combien de fenêtres ont été ignorées."
     ],
     [
       "Et si je débranche un moniteur ?",
@@ -233,7 +233,7 @@
     ],
     [
       "Les fenêtres fermées sont ignorées",
-      "Si vous avez fermé ou relancé une fenêtre, Sideby remet les autres en place et vous indique ce qu’il a restauré."
+      "Si vous avez fermé une fenêtre, ou rouvert une app qui a plusieurs fenêtres, Sideby ignore ces fenêtres, remet les autres en place et vous indique combien ont été ignorées."
     ],
     [
       "Tout reste sur votre Mac",

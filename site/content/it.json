@@ -43,7 +43,7 @@
     ],
     [
       "Riapre le app o ripristina tutte le finestre?",
-      "Dopo il cambio di spazi, ripristina le finestre salvate ancora disponibili sulle scrivanie ordinarie di destinazione. Non riapre app, documenti o schede, né sposta finestre da un altro spazio. Per le app a tutto schermo cambia solo lo spazio. Il ripristino del layout funziona con Stage Manager disattivato ed è soggetto ai limiti di dimensione delle app. Se esci da un’app e la riapri, o se riavvii il Mac, le sue finestre vengono considerate nuove: disponile e salva una nuova configurazione."
+      "Dopo il cambio di spazi, ripristina le finestre salvate ancora disponibili sulle scrivanie ordinarie di destinazione. Non riapre app, documenti o schede, né sposta finestre da un altro spazio. Per le app a tutto schermo cambia solo lo spazio. Il ripristino del layout funziona con Stage Manager disattivato ed è soggetto ai limiti di dimensione delle app. Se esci da un’app o riavvii il Mac, riapri prima l’app, poi scegli la configurazione. La finestra di un’app riaperta torna al suo posto solo se la configurazione ha salvato esattamente una finestra di quell’app su quella scrivania e ora lì ce n’è esattamente una. Se sono più di una, Sideby le salta e ti dice quante ne ha saltate."
     ],
     [
       "E se scollego un monitor?",
@@ -233,7 +233,7 @@
     ],
     [
       "Le finestre chiuse vengono saltate",
-      "Se hai chiuso o riaperto una finestra, Sideby rimette a posto le altre e ti dice cosa ha ripristinato."
+      "Se hai chiuso una finestra, o riaperto un’app con più finestre, Sideby salta quelle finestre, rimette a posto le altre e ti dice quante ne ha saltate."
     ],
     [
       "Resta sul tuo Mac",

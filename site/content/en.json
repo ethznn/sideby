@@ -43,7 +43,7 @@
     ],
     [
       "Does it reopen apps or restore every window?",
-      "After switching Spaces, it restores saved windows still available on the destination ordinary desktops. It does not reopen apps, documents or tabs, or pull windows out of another Space. Full-screen apps switch Spaces only. Layout restoration supports Stage Manager off and is subject to app size restrictions. After you quit and reopen an app or restart your Mac, its windows count as new ones: arrange them and save a new setup."
+      "After switching Spaces, it restores saved windows still available on the destination ordinary desktops. It does not reopen apps, documents or tabs, or pull windows out of another Space. Full-screen apps switch Spaces only. Layout restoration supports Stage Manager off and is subject to app size restrictions. After you quit an app or restart your Mac, open the app first, then choose the setup. A reopened app's window goes back only if the setup saved exactly one window of that app on that desktop and exactly one is there now. With several, Sideby skips them and tells you how many it skipped."
     ],
     [
       "What if I disconnect a monitor?",
@@ -233,7 +233,7 @@
     ],
     [
       "Closed windows are skipped",
-      "If you closed or restarted a window, Sideby puts the rest back and tells you what it restored."
+      "If you closed a window, or reopened an app with several windows, Sideby skips those windows, puts the rest back and tells you how many it skipped."
     ],
     [
       "Stays on your Mac",

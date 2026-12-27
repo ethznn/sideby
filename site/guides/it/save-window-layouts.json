@@ -5,7 +5,8 @@
   "link_label": "Guida: salvare e ripristinare la disposizione delle finestre",
   "eyebrow": "GUIDA",
   "published": "2026-12-25",
-  "updated": "Aggiornato il 25 dicembre 2026",
+  "modified": "2026-12-27",
+  "updated": "Aggiornato il 27 dicembre 2026",
   "disclosure": "Questa pagina è pubblicata da Sideby, che sviluppa l’app descritta più avanti. Prima trovi le soluzioni integrate in macOS.",
   "intro": [
     "Hai messo le finestre proprio dove le vuoi: l’editor bello largo, il browser accanto, la chat in un angolo. Poi passi a un’altra attività, o ricolleghi il monitor dopo una riunione, e finisci per trascinare di nuovo tutto a mano. Ecco cosa può fare macOS da solo, cosa non può fare e quando serve un’app."
@@ -71,7 +72,8 @@
         "Cosa non fa Sideby:",
         {
           "list": [
-            "Recuperare le finestre che hai chiuso, né quelle di un’app da cui sei uscito e che poi hai riaperto, anche dopo un riavvio del Mac. Una finestra riaperta conta come nuova: disponila e salva una nuova configurazione.",
+            "Aprire app, né recuperare finestre, documenti o schede che hai chiuso. Apri prima le app, poi scegli la configurazione.",
+            "Distinguere più finestre di un’app riaperta. Se esci da un’app e la riapri, o se riavvii il Mac, la sua finestra torna al suo posto solo se la configurazione ha salvato esattamente una finestra di quell’app su quella scrivania e ora lì ce n’è esattamente una. Se sono più di una, Sideby le salta e ti dice quante ne ha saltate.",
             "Prendere una finestra da un altro spazio. Se macOS ha spostato una finestra su un’altra scrivania quando hai scollegato un monitor, Sideby la salta e ti dice quante finestre ha saltato.",
             "Agire da solo quando colleghi un monitor. La configurazione la scegli tu.",
             "Salvare finestre contratte nel Dock o completamente coperte da altre.",
@@ -100,7 +102,7 @@
     ],
     [
       "Una disposizione salvata funziona ancora dopo un riavvio?",
-      "La configurazione resta, ma le sue finestre non corrispondono più. Quando un’app viene riaperta, le sue finestre contano come nuove: disponile e salva una nuova configurazione."
+      "Sì, con dei limiti. La configurazione resta e le scrivanie normali restano collegate. Apri le app, poi scegli la configurazione. La finestra di un’app riaperta torna al suo posto solo se la configurazione ha salvato esattamente una finestra di quell’app su quella scrivania e ora lì ce n’è esattamente una. Se sono più di una, Sideby non può distinguerle, quindi le salta e ti dice quante ne ha saltate. Un’app a tutto schermo riceve un nuovo spazio ogni volta che passa a tutto schermo, quindi una configurazione che include uno di questi spazi va collegata di nuovo."
     ],
     [
       "Funziona con un solo schermo?",

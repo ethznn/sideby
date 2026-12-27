@@ -5,7 +5,8 @@
   "link_label": "Guia: salvar e restaurar a disposição das janelas",
   "eyebrow": "GUIA",
   "published": "2026-12-25",
-  "updated": "Atualizado em 25 de dezembro de 2026",
+  "modified": "2026-12-27",
+  "updated": "Atualizado em 27 de dezembro de 2026",
   "disclosure": "Esta página é publicada pelo Sideby, que desenvolve o app descrito mais abaixo. As opções do próprio macOS vêm primeiro.",
   "intro": [
     "Você deixa as janelas do jeito que quer: o editor bem largo, o navegador ao lado, o chat no canto. Aí passa para outra tarefa, ou reconecta o monitor depois de uma reunião, e acaba arrastando tudo de volta na mão. Veja o que o macOS faz sozinho, o que ele não faz e quando um app é necessário."
@@ -71,7 +72,8 @@
         "O que o Sideby não faz:",
         {
           "list": [
-            "Trazer de volta janelas que você fechou, nem as janelas de um app que você encerrou e abriu de novo, inclusive depois de reiniciar o Mac. Uma janela reaberta conta como nova: arrume-a e salve uma nova disposição.",
+            "Abrir apps, nem trazer de volta janelas, documentos ou abas que você fechou. Abra os apps primeiro e depois escolha a disposição.",
+            "Distinguir várias janelas de um app reaberto. Depois que você encerra e reabre um app, ou reinicia o Mac, a janela dele só volta ao lugar se a disposição salvou exatamente uma janela desse app nessa mesa e se há exatamente uma ali agora. Se houver várias, o Sideby as ignora e informa quantas ignorou.",
             "Trazer uma janela de outro Space. Se o macOS levou uma janela para outra mesa quando você desconectou um monitor, o Sideby a ignora e informa quantas janelas ignorou.",
             "Agir sozinho quando você conecta um monitor. Quem escolhe a disposição é você.",
             "Salvar janelas minimizadas ou totalmente escondidas atrás de outras.",
@@ -100,7 +102,7 @@
     ],
     [
       "Uma disposição salva continua funcionando depois de reiniciar?",
-      "A disposição continua salva, mas as janelas dela não correspondem mais. Quando um app é aberto de novo, as janelas dele contam como novas; arrume-as e salve uma nova disposição."
+      "Sim, com limites. A disposição continua salva e as mesas comuns continuam conectadas. Abra seus apps e depois escolha a disposição. A janela de um app reaberto só volta ao lugar se a disposição salvou exatamente uma janela desse app nessa mesa e se há exatamente uma ali agora. Se houver várias, o Sideby não consegue saber qual é qual, então as ignora e informa quantas ignorou. Um app em tela cheia ganha um Space novo cada vez que entra em tela cheia, então é preciso conectar de novo uma disposição que inclua um desses Spaces."
     ],
     [
       "Funciona com uma única tela?",

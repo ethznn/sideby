@@ -5,7 +5,8 @@
   "link_label": "Anleitung: Fensteranordnung sichern und wiederherstellen",
   "eyebrow": "ANLEITUNG",
   "published": "2026-12-25",
-  "updated": "Aktualisiert am 25. Dezember 2026",
+  "modified": "2026-12-27",
+  "updated": "Aktualisiert am 27. Dezember 2026",
   "disclosure": "Diese Seite stammt von Sideby, dem Anbieter der unten beschriebenen App. Die Bordmittel von macOS stehen zuerst.",
   "intro": [
     "Deine Fenster liegen genau richtig: der Editor breit, der Browser daneben, der Chat in der Ecke. Dann wechselst du zu einer anderen Aufgabe oder schließt den Monitor nach einer Besprechung wieder an und ziehst am Ende alles von Hand zurück. Hier liest du, was macOS dabei selbst kann, was nicht und wann du eine App brauchst."
@@ -71,7 +72,8 @@
         "Was Sideby nicht macht:",
         {
           "list": [
-            "Geschlossene Fenster zurückholen. Das gilt ebenso für Fenster einer App, die du beendet und wieder geöffnet hast, auch nach einem Neustart des Mac. Ein erneut geöffnetes Fenster zählt als neu: Ordne es an und sichere eine neue Konfiguration.",
+            "Apps starten oder geschlossene Fenster, Dokumente und Tabs zurückholen. Öffne zuerst die Apps und wähle dann die Konfiguration.",
+            "Mehrere Fenster einer erneut geöffneten App auseinanderhalten. Hast du eine App beendet und wieder geöffnet oder den Mac neu gestartet, kehrt ihr Fenster nur dann an seinen Platz zurück, wenn die Konfiguration auf diesem Schreibtisch genau ein Fenster der App gesichert hat und dort jetzt genau eines offen ist. Sind es mehrere, überspringt Sideby sie und zeigt dir, wie viele übersprungen wurden.",
             "Ein Fenster aus einem anderen Space holen. Hat macOS beim Trennen eines Monitors ein Fenster auf einen anderen Schreibtisch bewegt, überspringt Sideby es und zeigt dir, wie viele Fenster übersprungen wurden.",
             "Von selbst handeln, wenn du einen Monitor anschließt. Die Konfiguration wählst du aus.",
             "Minimierte Fenster sichern oder Fenster, die vollständig von anderen verdeckt sind.",
@@ -100,7 +102,7 @@
     ],
     [
       "Funktioniert eine gesicherte Anordnung noch nach einem Neustart?",
-      "Die Konfiguration bleibt erhalten, aber ihre Fenster passen nicht mehr dazu. Sobald eine App erneut geöffnet wurde, zählen ihre Fenster als neu. Ordne sie an und sichere eine neue Konfiguration."
+      "Ja, mit Einschränkungen. Die Konfiguration bleibt erhalten, und normale Schreibtische bleiben verbunden. Öffne deine Apps und wähle dann die Konfiguration. Das Fenster einer erneut geöffneten App kehrt nur dann an seinen Platz zurück, wenn die Konfiguration auf diesem Schreibtisch genau ein Fenster der App gesichert hat und dort jetzt genau eines offen ist. Sind es mehrere, kann Sideby sie nicht auseinanderhalten, überspringt sie und zeigt dir, wie viele übersprungen wurden. Eine Vollbild-App erhält bei jedem Wechsel in den Vollbildmodus einen neuen Space. Eine Konfiguration mit einem solchen Space musst du deshalb neu verbinden."
     ],
     [
       "Funktioniert das auch mit nur einem Monitor?",

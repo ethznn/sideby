@@ -5,7 +5,8 @@
   "link_label": "Guía: guardar y restaurar la disposición de las ventanas",
   "eyebrow": "GUÍA",
   "published": "2026-12-25",
-  "updated": "Actualizado el 25 de diciembre de 2026",
+  "modified": "2026-12-27",
+  "updated": "Actualizado el 27 de diciembre de 2026",
   "disclosure": "Esta página la publica Sideby, que desarrolla la app que se describe más abajo. Primero van las opciones integradas en macOS.",
   "intro": [
     "Dejas las ventanas justo donde las quieres: el editor bien ancho, el navegador al lado, el chat en una esquina. Luego pasas a otra tarea, o vuelves a conectar el monitor después de una reunión, y terminas arrastrando todo a mano otra vez. Aquí verás qué puede hacer macOS por sí solo, qué no puede hacer y cuándo hace falta una app."
@@ -71,7 +72,8 @@
         "Lo que Sideby no hace:",
         {
           "list": [
-            "Recuperar ventanas que cerraste, ni las ventanas de una app de la que saliste y que volviste a abrir, incluso después de reiniciar la Mac. Una ventana que se abre de nuevo cuenta como nueva: acomódala y guarda una disposición nueva.",
+            "Abrir apps, ni recuperar ventanas, documentos o pestañas que cerraste. Abre primero las apps y luego elige la disposición.",
+            "Distinguir entre varias ventanas de una app que volviste a abrir. Después de salir de una app y abrirla de nuevo, o de reiniciar la Mac, su ventana regresa a su lugar solo si la disposición guardó exactamente una ventana de esa app en ese escritorio y ahora hay exactamente una ahí. Si hay varias, Sideby las omite y te dice cuántas omitió.",
             "Traer ventanas de otro Space. Si macOS movió una ventana a otro escritorio cuando desconectaste un monitor, Sideby la omite y te dice cuántas ventanas omitió.",
             "Actuar por su cuenta cuando conectas un monitor. La disposición la eliges tú.",
             "Guardar ventanas minimizadas o completamente tapadas por otras.",
@@ -100,7 +102,7 @@
     ],
     [
       "¿Puedo usar una disposición guardada después de reiniciar?",
-      "La disposición se conserva, pero sus ventanas ya no coinciden. Cuando una app se vuelve a abrir, sus ventanas cuentan como nuevas, así que acomódalas y guarda una disposición nueva."
+      "Sí, con límites. La disposición se conserva y los escritorios normales siguen conectados. Abre tus apps y luego elige la disposición. La ventana de una app que volviste a abrir regresa a su lugar solo si la disposición guardó exactamente una ventana de esa app en ese escritorio y ahora hay exactamente una ahí. Si hay varias, Sideby no puede saber cuál es cuál, así que las omite y te dice cuántas omitió. Una app en pantalla completa recibe un Space nuevo cada vez que pasa a pantalla completa, así que hay que volver a conectar una disposición que incluya uno de esos Spaces."
     ],
     [
       "¿Funciona con una sola pantalla?",

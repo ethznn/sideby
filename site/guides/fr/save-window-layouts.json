@@ -5,7 +5,8 @@
   "link_label": "Guide : enregistrer et rétablir la disposition des fenêtres",
   "eyebrow": "GUIDE",
   "published": "2026-12-25",
-  "updated": "Mis à jour le 25 décembre 2026",
+  "modified": "2026-12-27",
+  "updated": "Mis à jour le 27 décembre 2026",
   "disclosure": "Cette page est publiée par Sideby, éditeur de l’app présentée plus bas. Les solutions intégrées à macOS viennent en premier.",
   "intro": [
     "Vos fenêtres sont exactement là où vous les voulez : l’éditeur en grand, le navigateur à côté, la messagerie dans un coin. Puis vous passez à une autre tâche, ou vous rebranchez l’écran après une réunion, et vous finissez par tout remettre en place à la main. Voici ce que macOS sait faire seul, ce qu’il ne sait pas faire, et dans quels cas une app est nécessaire."
@@ -71,7 +72,8 @@
         "Ce que Sideby ne fait pas :",
         {
           "list": [
-            "Faire revenir les fenêtres que vous avez fermées, ni celles d’une app que vous avez quittée puis rouverte, y compris après un redémarrage du Mac. Une fenêtre rouverte compte comme nouvelle : disposez-la et enregistrez une nouvelle configuration.",
+            "Ouvrir des apps, ni faire revenir les fenêtres, documents ou onglets que vous avez fermés. Ouvrez d’abord les apps, puis choisissez la configuration.",
+            "Distinguer plusieurs fenêtres d’une app rouverte. Si vous avez quitté puis rouvert une app, ou redémarré le Mac, sa fenêtre ne reprend sa place que si la configuration a enregistré exactement une fenêtre de cette app sur ce bureau et si ce bureau en contient exactement une maintenant. S’il y en a plusieurs, Sideby les ignore et vous indique combien de fenêtres ont été ignorées.",
             "Ramener une fenêtre depuis un autre Space. Si macOS a déplacé une fenêtre vers un autre bureau quand vous avez débranché un écran, Sideby l’ignore et vous indique combien de fenêtres ont été ignorées.",
             "Agir tout seul quand vous branchez un écran. C’est vous qui choisissez la configuration.",
             "Enregistrer les fenêtres minimisées ou entièrement cachées par d’autres.",
@@ -100,7 +102,7 @@
     ],
     [
       "Une disposition enregistrée fonctionne-t-elle encore après un redémarrage ?",
-      "La configuration est conservée, mais ses fenêtres ne correspondent plus. Une fois une app rouverte, ses fenêtres comptent comme nouvelles : disposez-les et enregistrez une nouvelle configuration."
+      "Oui, avec des limites. La configuration est conservée et les bureaux ordinaires restent liés. Ouvrez vos apps, puis choisissez la configuration. La fenêtre d’une app rouverte ne reprend sa place que si la configuration a enregistré exactement une fenêtre de cette app sur ce bureau et si ce bureau en contient exactement une maintenant. S’il y en a plusieurs, Sideby ne peut pas les distinguer, donc il les ignore et vous indique combien de fenêtres ont été ignorées. Une app en plein écran obtient un nouveau Space à chaque passage en plein écran. Une configuration qui comprend un tel Space doit donc être liée à nouveau."
     ],
     [
       "Est-ce que cela fonctionne avec un seul écran ?",
