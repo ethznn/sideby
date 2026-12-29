@@ -85,6 +85,7 @@
   "availability_title": "Sideby for Mac",
   "availability_text": "Testado no macOS 27.3 (M1 Pro). Requer um Mac com Apple silicon e macOS 14 ou posterior. Disponível em inglês, coreano, japonês, chinês tradicional, chinês simplificado, espanhol da América Latina, português do Brasil, alemão, francês e italiano.",
   "nav_pricing": "Preço",
+  "updates_label": "Atualizações",
   "pricing_intro": "Teste todos os recursos por sete dias a partir da primeira vez que abrir o app. Sem cartão nem cobrança automática.",
   "price": "US$12.99",
   "price_caption": "Pagamento único · sem assinatura",
@@ -142,7 +143,7 @@
     ],
     [
       "Posso usar sem internet?",
-      "Conecte-se à internet para ativar a licença. Após a verificação, você pode usar os recursos pagos offline por até 30 dias. Reconecte-se quando o app solicitar a verificação. Seus espaços salvos ficam no Mac."
+      "Conecte-se à internet para ativar a licença. Após a verificação, você pode usar os recursos pagos offline por até 30 dias. Reconecte-se quando o app solicitar a verificação. Suas disposições salvas ficam no Mac."
     ]
   ],
   "support_shortcuts_label": "Ajuda com instalação e licença",
@@ -152,7 +153,7 @@
   "license_help": "Recuperar uma chave perdida",
   "transfer_help": "Trocar de Mac",
   "buy_button": "Comprar o Sideby",
-  "demo_title": "Salve seu espaço, troque de tarefa e volte",
+  "demo_title": "Salve sua disposição, troque de tarefa e volte",
   "lede_strong": "O Sideby é um app da barra de menus do Mac que troca as mesas (Spaces) de todas as telas de uma vez e devolve as janelas abertas ao lugar.",
   "lede_rest": "Salve uma disposição para cada tarefa, mantenha ⌥⇧Space pressionado e escolha pela prévia. Funciona também em uma só tela grande.",
   "hero_trial": "Baixar o teste grátis",
@@ -164,12 +165,12 @@
   "header_cta": "Teste grátis",
   "nav_demo": "Demo",
   "nav_compare": "Comparação",
-  "stage_label": "Ilustração interativa do Sideby alternando entre espaços de trabalho",
+  "stage_label": "Ilustração interativa do Sideby alternando entre disposições",
   "stage": {
     "setup_label": "Monitores",
     "multi": "Vários monitores",
     "single": "Um monitor grande",
-    "workspaces_label": "Espaços de trabalho",
+    "workspaces_label": "Disposições",
     "names": [
       "Código",
       "Design",
@@ -211,11 +212,11 @@
   "ways": [
     [
       "Em vários monitores",
-      "No Mac, cada monitor tem suas próprias mesas, e a troca acontece em uma tela de cada vez. Um espaço de trabalho memoriza em qual mesa cada monitor estava, não importa quantos você conecte, e alterna todos de uma vez."
+      "No Mac, cada monitor tem suas próprias mesas, e a troca acontece em uma tela de cada vez. Uma disposição memoriza em qual mesa cada monitor estava, não importa quantos você conecte, e alterna todos de uma vez."
     ],
     [
       "Em um monitor grande",
-      "Tenha vários espaços de trabalho na mesma mesa: o canvas bem amplo para o design e, depois, os documentos lado a lado para o planejamento. As janelas mudam de posição, tamanho e ordem na mesa em que estão."
+      "Tenha várias disposições na mesma mesa: o canvas bem amplo para o design e, depois, os documentos lado a lado para o planejamento. As janelas mudam de posição, tamanho e ordem na mesa em que estão."
     ]
   ],
   "details_title": [
@@ -225,7 +226,7 @@
   "details": [
     [
       "Um só atalho",
-      "Segure o atalho e imagens grandes de todos os espaços de trabalho se abrem no monitor em que está o cursor. Clique em uma para alternar."
+      "Segure o atalho e imagens grandes de todas as disposições se abrem no monitor em que está o cursor. Clique em uma para alternar. Também dá para ir sem as imagens: ⌥⇧< e ⌥⇧> passam para a disposição anterior ou seguinte, e ⌥⇧1 a ⌥⇧0 vão direto para a que tem esse número."
     ],
     [
       "A janela da frente continua na frente",
@@ -237,7 +238,7 @@
     ],
     [
       "Fica no seu Mac",
-      "Os espaços de trabalho e as imagens deles ficam guardados neste Mac. Cada imagem é capturada quando você salva ou visita uma mesa. Não há gravação contínua da tela."
+      "As disposições e as imagens delas ficam guardadas neste Mac. Cada imagem é capturada quando você salva ou visita uma mesa. Não há gravação contínua da tela."
     ]
   ],
   "shortcut_note": "Atalho padrão",
@@ -311,7 +312,7 @@
     "buy_title": "Teste por sete dias e depois decida.",
     "buy_text": "O teste começa na primeira vez que você abre o app, sem cartão nem cobrança automática. Quando quiser, o Sideby custa US$12.99 uma única vez, para uma pessoa em até dois Macs.",
     "try_title": "A primeira coisa para testar",
-    "try_text": "Mantenha ⌥⇧Space pressionado e escolha “Salvar a disposição atual”. Mova uma janela para outro lugar, pressione ⌥⇧Space de novo e clique nessa disposição: a janela volta ao lugar. Depois salve outra disposição em outra mesa e alterne entre as duas."
+    "try_text": "Mantenha ⌥⇧Space pressionado e escolha “Salvar a disposição atual”. Mova uma janela para outro lugar, pressione ⌥⇧Space de novo e clique nessa disposição: a janela volta ao lugar. Depois salve outra disposição em outra mesa e alterne entre as duas com ⌥⇧< e ⌥⇧>."
   },
   "buy_page": {
     "title": "Pagamento",

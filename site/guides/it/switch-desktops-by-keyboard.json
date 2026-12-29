@@ -63,7 +63,7 @@
         {
           "list": [
             "**⌥⇧Tab** torna all’ultima configurazione. Premi di nuovo per tornare indietro.",
-            "**⌥⇧<** e **⌥⇧>** passano alla configurazione precedente e a quella successiva."
+            "**⌥⇧ con virgola** e **⌥⇧ con punto** passano alla configurazione precedente e a quella successiva."
           ]
         },
         "Una configurazione può anche includere un solo schermo. Gli altri restano come sono.",

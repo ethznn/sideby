@@ -85,6 +85,7 @@
   "availability_title": "Sideby for Mac",
   "availability_text": "Testé sous macOS 27.3 (M1 Pro). Nécessite un Mac avec puce Apple sous macOS 14 ou version ultérieure. Langues de l’app : anglais, coréen, japonais, chinois traditionnel, chinois simplifié, espagnol d’Amérique latine, portugais du Brésil, allemand, français et italien.",
   "nav_pricing": "Tarifs",
+  "updates_label": "Mises à jour",
   "pricing_intro": "Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement. Sans carte ni prélèvement automatique.",
   "price": "US$12.99",
   "price_caption": "Achat unique · sans abonnement",
@@ -142,7 +143,7 @@
     ],
     [
       "Puis-je utiliser Sideby hors ligne ?",
-      "Connectez-vous à Internet pour activer votre licence. Après une vérification réussie, vous pouvez utiliser les fonctionnalités payantes hors ligne jusqu’à 30 jours. Reconnectez-vous pour vérifier la licence lorsque l’app vous le demande. Vos espaces de travail enregistrés restent sur votre Mac."
+      "Connectez-vous à Internet pour activer votre licence. Après une vérification réussie, vous pouvez utiliser les fonctionnalités payantes hors ligne jusqu’à 30 jours. Reconnectez-vous pour vérifier la licence lorsque l’app vous le demande. Vos configurations enregistrées restent sur votre Mac."
     ]
   ],
   "support_shortcuts_label": "Aide à l’installation et à la licence",
@@ -152,7 +153,7 @@
   "license_help": "Retrouver une clé perdue",
   "transfer_help": "Changer de Mac",
   "buy_button": "Acheter Sideby",
-  "demo_title": "Enregistrez un espace de travail. Passez à autre chose. Revenez.",
+  "demo_title": "Enregistrez une configuration. Passez à autre chose. Revenez.",
   "lede_strong": "Sideby est une app de barre des menus pour Mac qui change les bureaux (Spaces) de tous vos écrans en même temps et remet vos fenêtres ouvertes à leur place.",
   "lede_rest": "Enregistrez une configuration pour chaque tâche, maintenez ⌥⇧Space et choisissez-la d’après son aperçu. Fonctionne aussi sur un seul grand écran.",
   "hero_trial": "Télécharger l’essai gratuit",
@@ -164,12 +165,12 @@
   "header_cta": "Essai gratuit",
   "nav_demo": "Démo",
   "nav_compare": "Comparer",
-  "stage_label": "Dessin interactif de Sideby qui change d’espace de travail",
+  "stage_label": "Dessin interactif de Sideby qui change de configuration",
   "stage": {
     "setup_label": "Configuration",
     "multi": "Plusieurs écrans",
     "single": "Un grand écran",
-    "workspaces_label": "Espaces de travail",
+    "workspaces_label": "Configurations",
     "names": [
       "Code",
       "Design",
@@ -211,11 +212,11 @@
   "ways": [
     [
       "Sur plusieurs écrans",
-      "Sur Mac, chaque écran a ses propres bureaux, qui changent un écran à la fois. Un espace de travail mémorise le bureau affiché sur chaque écran, quel que soit leur nombre, et les change tous en même temps."
+      "Sur Mac, chaque écran a ses propres bureaux, qui changent un écran à la fois. Une configuration mémorise le bureau affiché sur chaque écran, quel que soit leur nombre, et les change tous en même temps."
     ],
     [
       "Sur un seul grand écran",
-      "Gardez plusieurs espaces de travail sur le même bureau : le canevas en grand pour le design, puis des documents côte à côte pour la planification. Vos fenêtres se déplacent, se redimensionnent et changent d’ordre là où elles sont."
+      "Gardez plusieurs configurations sur le même bureau : le canevas en grand pour le design, puis des documents côte à côte pour la planification. Vos fenêtres se déplacent, se redimensionnent et changent d’ordre là où elles sont."
     ]
   ],
   "details_title": [
@@ -225,7 +226,7 @@
   "details": [
     [
       "Un seul raccourci",
-      "Maintenez-le enfoncé : de grandes images de chaque espace de travail s’ouvrent sur l’écran situé sous votre pointeur. Cliquez sur l’une d’elles pour basculer."
+      "Maintenez-le enfoncé : de grandes images de chaque configuration s’ouvrent sur l’écran situé sous votre pointeur. Cliquez sur l’une d’elles pour basculer. Sans passer par les images, ⌥⇧1 à ⌥⇧0 mènent directement à la configuration qui porte ce numéro."
     ],
     [
       "La fenêtre du dessus reste au-dessus",
@@ -237,7 +238,7 @@
     ],
     [
       "Tout reste sur votre Mac",
-      "Les espaces de travail et leurs images sont conservés sur ce Mac. Une image est prise quand vous enregistrez ou visitez un bureau. Rien n’enregistre votre écran en continu."
+      "Les configurations et leurs images sont conservées sur ce Mac. Une image est prise quand vous enregistrez ou visitez un bureau. Rien n’enregistre votre écran en continu."
     ]
   ],
   "shortcut_note": "Raccourci par défaut",
@@ -311,7 +312,7 @@
     "buy_title": "Essayez sept jours, puis décidez.",
     "buy_text": "L’essai commence au premier lancement, sans carte ni prélèvement automatique. Ensuite, Sideby coûte US$12.99 une seule fois, pour une personne sur deux Mac au maximum.",
     "try_title": "À essayer en premier",
-    "try_text": "Maintenez ⌥⇧Space et choisissez « Enregistrer la configuration actuelle ». Déplacez une fenêtre, maintenez de nouveau ⌥⇧Space et cliquez sur la configuration : la fenêtre reprend sa place. Enregistrez ensuite une autre configuration sur un autre bureau et passez de l’une à l’autre."
+    "try_text": "Maintenez ⌥⇧Space et choisissez « Enregistrer la configuration actuelle ». Déplacez une fenêtre, maintenez de nouveau ⌥⇧Space et cliquez sur la configuration : la fenêtre reprend sa place. Enregistrez ensuite une autre configuration sur un autre bureau et passez de l’une à l’autre avec ⌥⇧1 et ⌥⇧2."
   },
   "buy_page": {
     "title": "Paiement",

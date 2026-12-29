@@ -63,7 +63,7 @@
         {
           "list": [
             "**⌥⇧Tab** revient à la dernière configuration. Appuyez de nouveau pour repartir dans l’autre sens.",
-            "**⌥⇧<** et **⌥⇧>** passent à la configuration précédente et à la suivante."
+            "Sur un clavier AZERTY, **⌥⇧** avec les touches **;** et **:** passe à la configuration précédente et à la suivante."
           ]
         },
         "Une configuration peut aussi ne contenir qu’un seul écran. Les autres restent alors tels quels.",

@@ -85,6 +85,7 @@
   "availability_title": "Sideby for Mac",
   "availability_text": "Testato su macOS 27.3 (M1 Pro). Richiede un Mac con chip Apple e macOS 14 o versione successiva. Lingue dell’app: inglese, coreano, giapponese, cinese tradizionale, cinese semplificato, spagnolo latinoamericano, portoghese brasiliano, tedesco, francese e italiano.",
   "nav_pricing": "Prezzo",
+  "updates_label": "Aggiornamenti",
   "pricing_intro": "Prova tutte le funzioni per sette giorni dal primo avvio. Nessuna carta, nessun addebito automatico.",
   "price": "US$12.99",
   "price_caption": "Acquisto una tantum · nessun abbonamento",
@@ -142,7 +143,7 @@
     ],
     [
       "Posso usare Sideby offline?",
-      "Connettiti a internet per attivare la licenza. Dopo una verifica riuscita, puoi usare le funzioni a pagamento offline per un massimo di 30 giorni. Riconnettiti per verificare la licenza quando l’app lo chiede. Le aree di lavoro salvate restano sul tuo Mac."
+      "Connettiti a internet per attivare la licenza. Dopo una verifica riuscita, puoi usare le funzioni a pagamento offline per un massimo di 30 giorni. Riconnettiti per verificare la licenza quando l’app lo chiede. Le configurazioni salvate restano sul tuo Mac."
     ]
   ],
   "support_shortcuts_label": "Aiuto per installazione e licenza",
@@ -152,7 +153,7 @@
   "license_help": "Trova una chiave persa",
   "transfer_help": "Cambia Mac",
   "buy_button": "Acquista Sideby",
-  "demo_title": "Salva un’area di lavoro. Passa ad altro. Ritrovala.",
+  "demo_title": "Salva una configurazione. Passa ad altro. Ritrovala.",
   "lede_strong": "Sideby è un’app per la barra dei menu del Mac che cambia insieme le scrivanie (spazi) di tutti gli schermi e rimette al loro posto le finestre aperte.",
   "lede_rest": "Salva una configurazione per ogni attività, tieni premuto ⌥⇧Space e sceglila dall’anteprima. Funziona anche con un solo grande schermo.",
   "hero_trial": "Scarica la prova gratuita",
@@ -164,12 +165,12 @@
   "header_cta": "Prova gratis",
   "nav_demo": "Demo",
   "nav_compare": "Confronto",
-  "stage_label": "Disegno interattivo di Sideby che cambia area di lavoro",
+  "stage_label": "Disegno interattivo di Sideby che cambia configurazione",
   "stage": {
     "setup_label": "Configurazione",
     "multi": "Più schermi",
     "single": "Un grande schermo",
-    "workspaces_label": "Aree di lavoro",
+    "workspaces_label": "Configurazioni",
     "names": [
       "Codice",
       "Design",
@@ -211,11 +212,11 @@
   "ways": [
     [
       "Su più schermi",
-      "Sul Mac ogni schermo ha le sue scrivanie, che cambiano uno schermo alla volta. Un’area di lavoro ricorda su quale scrivania si trovava ogni schermo, a prescindere da quanti ne colleghi, e li cambia tutti insieme."
+      "Sul Mac ogni schermo ha le sue scrivanie, che cambiano uno schermo alla volta. Una configurazione ricorda su quale scrivania si trovava ogni schermo, a prescindere da quanti ne colleghi, e li cambia tutti insieme."
     ],
     [
       "Su un unico grande schermo",
-      "Tieni più aree di lavoro sulla stessa scrivania: il canvas a tutta larghezza per il design, poi i documenti affiancati per la pianificazione. Le finestre si spostano, si ridimensionano e cambiano ordine lì dove sono."
+      "Tieni più configurazioni sulla stessa scrivania: il canvas a tutta larghezza per il design, poi i documenti affiancati per la pianificazione. Le finestre si spostano, si ridimensionano e cambiano ordine lì dove sono."
     ]
   ],
   "details_title": [
@@ -225,7 +226,7 @@
   "details": [
     [
       "Una sola scorciatoia",
-      "Tienila premuta e sullo schermo sotto il puntatore si aprono grandi immagini di ogni area di lavoro. Fai clic su una per passarci."
+      "Tienila premuta e sullo schermo sotto il puntatore si aprono grandi immagini di ogni configurazione. Fai clic su una per passarci. Anche senza immagini: ⌥⇧ con virgola o punto passa alla configurazione precedente o successiva, da ⌥⇧1 a ⌥⇧0 si va direttamente a quella con quel numero."
     ],
     [
       "La finestra davanti resta davanti",
@@ -237,7 +238,7 @@
     ],
     [
       "Resta sul tuo Mac",
-      "Le aree di lavoro e le loro immagini restano su questo Mac. Un’immagine viene acquisita quando salvi o visiti una scrivania. Nulla registra il tuo schermo in modo continuo."
+      "Le configurazioni e le loro immagini restano su questo Mac. Un’immagine viene acquisita quando salvi o visiti una scrivania. Nulla registra il tuo schermo in modo continuo."
     ]
   ],
   "shortcut_note": "Scorciatoia predefinita",
@@ -311,7 +312,7 @@
     "buy_title": "Provala sette giorni, poi decidi.",
     "buy_text": "La prova parte dal primo avvio, senza carta né addebiti automatici. Poi Sideby costa US$12.99 una sola volta, per una persona su un massimo di due Mac.",
     "try_title": "La prima cosa da provare",
-    "try_text": "Tieni premuto ⌥⇧Space e scegli “Salva configurazione attuale”. Sposta una finestra, tieni di nuovo premuto ⌥⇧Space e fai clic sulla configurazione: la finestra torna al suo posto. Poi salva un’altra configurazione su una scrivania diversa e passa dall’una all’altra."
+    "try_text": "Tieni premuto ⌥⇧Space e scegli “Salva configurazione attuale”. Sposta una finestra, tieni di nuovo premuto ⌥⇧Space e fai clic sulla configurazione: la finestra torna al suo posto. Poi salva un’altra configurazione su una scrivania diversa e passa dall’una all’altra con ⌥⇧1 e ⌥⇧2."
   },
   "buy_page": {
     "title": "Pagamento",

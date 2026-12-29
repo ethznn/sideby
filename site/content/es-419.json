@@ -85,6 +85,7 @@
   "availability_title": "Sideby for Mac",
   "availability_text": "Probado en macOS 27.3 (M1 Pro). Requiere una Mac con chip de Apple y macOS 14 o posterior. Disponible en inglés, coreano, japonés, chino tradicional, chino simplificado, español de Latinoamérica, portugués de Brasil, alemán, francés e italiano.",
   "nav_pricing": "Precio",
+  "updates_label": "Actualizaciones",
   "pricing_intro": "Prueba todas las funciones por siete días desde la primera vez que abras la app. Sin tarjeta ni cobros automáticos.",
   "price": "US$12.99",
   "price_caption": "Pago único · sin suscripción",
@@ -142,7 +143,7 @@
     ],
     [
       "¿Funciona sin conexión?",
-      "Necesitas internet para activar la licencia. Después de verificarla, puedes usar las funciones de pago sin conexión hasta 30 días. Vuelve a conectarte cuando la app te pida verificarla. Los espacios guardados permanecen en tu Mac."
+      "Necesitas internet para activar la licencia. Después de verificarla, puedes usar las funciones de pago sin conexión hasta 30 días. Vuelve a conectarte cuando la app te pida verificarla. Las disposiciones guardadas permanecen en tu Mac."
     ]
   ],
   "support_shortcuts_label": "Ayuda con instalación y licencia",
@@ -152,7 +153,7 @@
   "license_help": "Recuperar una clave perdida",
   "transfer_help": "Cambiar de Mac",
   "buy_button": "Comprar Sideby",
-  "demo_title": "Guarda tu espacio, cambia de tarea y vuelve",
+  "demo_title": "Guarda tu disposición, cambia de tarea y vuelve",
   "lede_strong": "Sideby es una app para la barra de menús de la Mac que cambia los escritorios (Spaces) de todas tus pantallas a la vez y devuelve tus ventanas abiertas a su lugar.",
   "lede_rest": "Guarda una disposición para cada tarea, mantén presionado ⌥⇧Space y elígela por su vista previa. También funciona en una sola pantalla grande.",
   "hero_trial": "Descargar prueba gratis",
@@ -164,12 +165,12 @@
   "header_cta": "Probar gratis",
   "nav_demo": "Demo",
   "nav_compare": "Comparación",
-  "stage_label": "Ilustración interactiva de Sideby cambiando de espacio de trabajo",
+  "stage_label": "Ilustración interactiva de Sideby cambiando de disposición",
   "stage": {
     "setup_label": "Configuración",
     "multi": "Varias pantallas",
     "single": "Una pantalla grande",
-    "workspaces_label": "Espacios de trabajo",
+    "workspaces_label": "Disposiciones",
     "names": [
       "Código",
       "Diseño",
@@ -211,11 +212,11 @@
   "ways": [
     [
       "En varias pantallas",
-      "En una Mac, cada pantalla tiene sus propios escritorios, y se cambian pantalla por pantalla. Un espacio de trabajo recuerda en qué escritorio estaba cada pantalla, sin importar cuántas conectes, y las cambia todas a la vez."
+      "En una Mac, cada pantalla tiene sus propios escritorios, y se cambian pantalla por pantalla. Una disposición recuerda en qué escritorio estaba cada pantalla, sin importar cuántas conectes, y las cambia todas a la vez."
     ],
     [
       "En una sola pantalla grande",
-      "Guarda varios espacios de trabajo en el mismo escritorio: el lienzo amplio para diseñar y, después, los documentos lado a lado para planificar. Tus ventanas se mueven, cambian de tamaño y de orden ahí mismo."
+      "Guarda varias disposiciones en el mismo escritorio: el lienzo amplio para diseñar y, después, los documentos lado a lado para planificar. Tus ventanas se mueven, cambian de tamaño y de orden ahí mismo."
     ]
   ],
   "details_title": [
@@ -225,7 +226,7 @@
   "details": [
     [
       "Un solo atajo",
-      "Mantenlo presionado y se abren imágenes grandes de todos tus espacios de trabajo en la pantalla donde está el puntero. Haz clic en una para cambiar."
+      "Mantenlo presionado y se abren imágenes grandes de todas tus disposiciones en la pantalla donde está el puntero. Haz clic en una para cambiar. También sin imágenes: ⌥⇧ con coma o punto pasa a la disposición anterior o siguiente, y de ⌥⇧1 a ⌥⇧0 vas directo a la que tiene ese número."
     ],
     [
       "La ventana al frente sigue al frente",
@@ -237,7 +238,7 @@
     ],
     [
       "Se queda en tu Mac",
-      "Los espacios de trabajo y sus imágenes se guardan en esta Mac. Se toma una imagen al guardar o al visitar un escritorio. Nada graba tu pantalla de forma continua."
+      "Las disposiciones y sus imágenes se guardan en esta Mac. Se toma una imagen al guardar o al visitar un escritorio. Nada graba tu pantalla de forma continua."
     ]
   ],
   "shortcut_note": "Atajo predeterminado",
@@ -311,7 +312,7 @@
     "buy_title": "Pruébala siete días y luego decide.",
     "buy_text": "La prueba empieza la primera vez que abres la app, sin tarjeta ni cobros automáticos. Cuando quieras, Sideby cuesta US$12.99 una sola vez, para una persona en hasta dos Mac.",
     "try_title": "Lo primero que puedes probar",
-    "try_text": "Mantén presionado ⌥⇧Space y elige «Guardar la disposición actual». Mueve una ventana a otro lugar, vuelve a mantener presionado ⌥⇧Space y haz clic en esa disposición: la ventana vuelve a su lugar. Después guarda otra disposición en otro escritorio y cambia entre las dos."
+    "try_text": "Mantén presionado ⌥⇧Space y elige «Guardar la disposición actual». Mueve una ventana a otro lugar, vuelve a mantener presionado ⌥⇧Space y haz clic en esa disposición: la ventana vuelve a su lugar. Después guarda otra disposición en otro escritorio y cambia entre las dos con ⌥⇧1 y ⌥⇧2."
   },
   "buy_page": {
     "title": "Pago",

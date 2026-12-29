@@ -85,6 +85,7 @@
   "availability_title": "Sideby for Mac",
   "availability_text": "Getestet mit macOS 27.3 (M1 Pro). Erfordert einen Mac mit Apple Chip und macOS 14 oder neuer. Sprachen der App: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, vereinfachtes Chinesisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch und Italienisch.",
   "nav_pricing": "Preis",
+  "updates_label": "Updates",
   "pricing_intro": "Teste sieben Tage ab dem ersten Start alle Funktionen. Ohne Karte, ohne automatische Abbuchung.",
   "price": "US$12.99",
   "price_caption": "Einmalkauf · kein Abo",
@@ -142,7 +143,7 @@
     ],
     [
       "Kann ich Sideby offline nutzen?",
-      "Zum Aktivieren deiner Lizenz brauchst du eine Internetverbindung. Nach einer erfolgreichen Prüfung kannst du kostenpflichtige Funktionen bis zu 30 Tage offline nutzen. Stell eine Verbindung her, um die Lizenz zu prüfen, wenn die App dich darum bittet. Deine gespeicherten Arbeitsbereiche bleiben auf deinem Mac."
+      "Zum Aktivieren deiner Lizenz brauchst du eine Internetverbindung. Nach einer erfolgreichen Prüfung kannst du kostenpflichtige Funktionen bis zu 30 Tage offline nutzen. Stell eine Verbindung her, um die Lizenz zu prüfen, wenn die App dich darum bittet. Deine gespeicherten Konfigurationen bleiben auf deinem Mac."
     ]
   ],
   "support_shortcuts_label": "Hilfe zu Installation & Lizenz",
@@ -152,7 +153,7 @@
   "license_help": "Verlorenen Schlüssel finden",
   "transfer_help": "Mac ersetzen",
   "buy_button": "Sideby kaufen",
-  "demo_title": "Arbeitsbereich speichern. Wechseln. Zurückkommen.",
+  "demo_title": "Konfiguration speichern. Wechseln. Zurückkommen.",
   "lede_strong": "Sideby ist eine Mac-App für die Menüleiste, die die Schreibtische (Spaces) aller Displays gleichzeitig wechselt und deine offenen Fenster an ihren Platz zurückbringt.",
   "lede_rest": "Sichere für jede Aufgabe eine Konfiguration, halte ⌥⇧Space gedrückt und wähle sie per Vorschau. Funktioniert auch mit einem einzigen großen Display.",
   "hero_trial": "Testversion laden",
@@ -164,12 +165,12 @@
   "header_cta": "Gratis testen",
   "nav_demo": "Demo",
   "nav_compare": "Vergleich",
-  "stage_label": "Interaktive Zeichnung: Sideby wechselt Arbeitsbereiche",
+  "stage_label": "Interaktive Zeichnung: Sideby wechselt Konfigurationen",
   "stage": {
     "setup_label": "Setup",
     "multi": "Mehrere Displays",
     "single": "Ein großes Display",
-    "workspaces_label": "Arbeitsbereiche",
+    "workspaces_label": "Konfigurationen",
     "names": [
       "Code",
       "Design",
@@ -211,11 +212,11 @@
   "ways": [
     [
       "Über mehrere Displays",
-      "Am Mac hat jedes Display eigene Schreibtische, und sie wechseln immer nur auf einem Bildschirm. Ein Arbeitsbereich merkt sich, welcher Schreibtisch auf jedem Display aktiv war – egal, wie viele du anschließt – und wechselt alle auf einmal."
+      "Am Mac hat jedes Display eigene Schreibtische, und sie wechseln immer nur auf einem Bildschirm. Eine Konfiguration merkt sich, welcher Schreibtisch auf jedem Display aktiv war – egal, wie viele du anschließt – und wechselt alle auf einmal."
     ],
     [
       "Auf einem großen Display",
-      "Lege mehrere Arbeitsbereiche auf demselben Schreibtisch an: die Zeichenfläche breit fürs Design, dann Dokumente nebeneinander für die Planung. Deine Fenster werden direkt dort verschoben, in der Größe angepasst und neu geordnet."
+      "Lege mehrere Konfigurationen auf demselben Schreibtisch an: die Zeichenfläche breit fürs Design, dann Dokumente nebeneinander für die Planung. Deine Fenster werden direkt dort verschoben, in der Größe angepasst und neu geordnet."
     ]
   ],
   "details_title": [
@@ -225,7 +226,7 @@
   "details": [
     [
       "Ein Kurzbefehl",
-      "Halte ihn gedrückt, und auf dem Display unter dem Zeiger erscheinen große Bilder aller Arbeitsbereiche. Klicke auf eines, um zu wechseln."
+      "Halte ihn gedrückt, und auf dem Display unter dem Zeiger erscheinen große Bilder aller Konfigurationen. Klicke auf eines, um zu wechseln. Ohne Bilder geht es auch: ⌥⇧ mit Komma oder Punkt wechselt zur vorherigen oder nächsten Konfiguration, ⌥⇧1 bis ⌥⇧0 direkt zu der mit dieser Nummer."
     ],
     [
       "Das oberste Fenster bleibt oben",
@@ -237,7 +238,7 @@
     ],
     [
       "Bleibt auf deinem Mac",
-      "Arbeitsbereiche und ihre Bilder werden auf diesem Mac gespeichert. Ein Bild entsteht, wenn du einen Schreibtisch speicherst oder aufrufst. Nichts zeichnet deinen Bildschirm dauerhaft auf."
+      "Konfigurationen und ihre Bilder werden auf diesem Mac gespeichert. Ein Bild entsteht, wenn du einen Schreibtisch speicherst oder aufrufst. Nichts zeichnet deinen Bildschirm dauerhaft auf."
     ]
   ],
   "shortcut_note": "Standard-Kurzbefehl",
@@ -311,7 +312,7 @@
     "buy_title": "Sieben Tage testen, dann entscheiden.",
     "buy_text": "Die Testphase beginnt beim ersten Start, ohne Karte und ohne automatische Abbuchung. Danach kostet Sideby einmalig US$12.99 – für eine Person auf bis zu zwei Macs.",
     "try_title": "Das kannst du zuerst ausprobieren",
-    "try_text": "Halte ⌥⇧Space gedrückt und wähle „Aktuelle Konfiguration sichern“. Verschiebe ein Fenster, halte ⌥⇧Space erneut gedrückt und klicke auf die Konfiguration: Das Fenster kehrt zurück. Sichere dann auf einem anderen Schreibtisch eine zweite Konfiguration und wechsle hin und her."
+    "try_text": "Halte ⌥⇧Space gedrückt und wähle „Aktuelle Konfiguration sichern“. Verschiebe ein Fenster, halte ⌥⇧Space erneut gedrückt und klicke auf die Konfiguration: Das Fenster kehrt zurück. Sichere dann auf einem anderen Schreibtisch eine zweite Konfiguration und wechsle mit ⌥⇧1 und ⌥⇧2 hin und her."
   },
   "buy_page": {
     "title": "Kasse",

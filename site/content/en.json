@@ -85,6 +85,7 @@
   "availability_title": "Sideby for Mac",
   "availability_text": "Tested on macOS 27.3 (M1 Pro). Requires macOS 14 or later on an Apple silicon Mac. App languages: English, Korean, Japanese, Traditional Chinese, Simplified Chinese, Latin American Spanish, Brazilian Portuguese, German, French and Italian.",
   "nav_pricing": "Pricing",
+  "updates_label": "Updates",
   "pricing_intro": "Try all features for seven days from first launch. No card or automatic charge.",
   "price": "US$12.99",
   "price_caption": "One-time purchase · no subscription",
@@ -142,7 +143,7 @@
     ],
     [
       "Can I use Sideby offline?",
-      "Connect to the internet to activate your license. After a successful check, you can use paid features offline for up to 30 days. Reconnect to verify the license when the app asks. Your saved workspaces stay on your Mac."
+      "Connect to the internet to activate your license. After a successful check, you can use paid features offline for up to 30 days. Reconnect to verify the license when the app asks. Your saved setups stay on your Mac."
     ]
   ],
   "support_shortcuts_label": "Installation & license help",
@@ -152,7 +153,7 @@
   "license_help": "Find a lost key",
   "transfer_help": "Replace a Mac",
   "buy_button": "Buy Sideby",
-  "demo_title": "Save a workspace. Switch away. Come back.",
+  "demo_title": "Save a setup. Switch away. Come back.",
   "lede_strong": "Sideby is a Mac menu bar app that switches the desktops (Spaces) on all your displays at once and puts your open windows back in place.",
   "lede_rest": "Save a setup for each task, then hold ⌥⇧Space and pick it by its preview. It works on one big display too.",
   "hero_trial": "Download free trial",
@@ -164,12 +165,12 @@
   "header_cta": "Try free",
   "nav_demo": "Demo",
   "nav_compare": "Compare",
-  "stage_label": "Interactive drawing of Sideby switching workspaces",
+  "stage_label": "Interactive drawing of Sideby switching setups",
   "stage": {
     "setup_label": "Setup",
     "multi": "Multiple displays",
     "single": "One big display",
-    "workspaces_label": "Workspaces",
+    "workspaces_label": "Setups",
     "names": [
       "Code",
       "Design",
@@ -211,11 +212,11 @@
   "ways": [
     [
       "Across displays",
-      "On a Mac, each display has its own desktops, and they change one screen at a time. A workspace remembers which desktop every display was on, however many you connect, and switches them all at once."
+      "On a Mac, each display has its own desktops, and they change one screen at a time. A setup remembers which desktop every display was on, however many you connect, and switches them all at once."
     ],
     [
       "On one big display",
-      "Keep several workspaces on the same desktop: the canvas wide for design, then documents side by side for planning. Your windows move, resize and change order where they are."
+      "Keep several setups on the same desktop: the canvas wide for design, then documents side by side for planning. Your windows move, resize and change order where they are."
     ]
   ],
   "details_title": [
@@ -225,7 +226,7 @@
   "details": [
     [
       "One shortcut",
-      "Hold it and large pictures of every workspace open on the display under your pointer. Click one to switch."
+      "Hold it and large pictures of every setup open on the display under your pointer. Click one to switch. To skip the pictures, press ⌥⇧< or ⌥⇧> for the previous or next setup, or ⌥⇧1 to ⌥⇧0 for the one with that number."
     ],
     [
       "The top window stays on top",
@@ -237,7 +238,7 @@
     ],
     [
       "Stays on your Mac",
-      "Workspaces and their pictures are kept on this Mac. A picture is taken when you save or visit a desktop. Nothing records your screen continuously."
+      "Setups and their pictures are kept on this Mac. A picture is taken when you save or visit a desktop. Nothing records your screen continuously."
     ]
   ],
   "shortcut_note": "Default shortcut",
@@ -311,7 +312,7 @@
     "buy_title": "Try it for seven days, then decide.",
     "buy_text": "The trial starts at first launch, with no card or automatic charge. When you’re ready, Sideby is US$12.99 once for one person on up to two Macs.",
     "try_title": "First thing to try",
-    "try_text": "Hold ⌥⇧Space and choose Save current setup. Move a window somewhere else, hold ⌥⇧Space again and click the setup: the window goes back. Then save another setup on a different desktop and switch between them."
+    "try_text": "Hold ⌥⇧Space and choose Save current setup. Move a window somewhere else, hold ⌥⇧Space again and click the setup: the window goes back. Then save another setup on a different desktop and switch between them with ⌥⇧< and ⌥⇧>."
   },
   "buy_page": {
     "title": "Checkout",

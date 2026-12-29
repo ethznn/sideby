@@ -189,7 +189,9 @@ for language, prefix in prefixes.items():
     assert buy.get('rel') == 'nofollow' and 'data-carry' in buy
     downloads = page.find('a', href=parsed_base.path + prefix + 'download/')
     assert len(downloads) == 3 and all('data-carry' in link for link in downloads)
-    assert not [a for a in page.find('a') if urlparse(a.get('href', '')).netloc in ['checkout.dodopayments.com', 'github.com']], 'Home pages link to /buy/ and /download/'
+    updates = 'https://github.com/ethznn/sideby/releases'
+    assert len([a for a in page.find('a') if a.get('href') == updates]) == 1, 'The footer links the release notes once'
+    assert not [a for a in page.find('a') if a.get('href') != updates and urlparse(a.get('href', '')).netloc in ['checkout.dodopayments.com', 'github.com']], 'Home pages link to /buy/ and /download/'
     assert page.find('details', id='privacy')
     assert page.find('p', **{'class': 'availability'})
     assert app_simplified_chinese[language] in text, 'List Simplified Chinese among the app languages'

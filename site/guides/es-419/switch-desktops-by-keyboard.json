@@ -63,7 +63,7 @@
         {
           "list": [
             "**⌥⇧Tab** vuelve a la última disposición. Presiona de nuevo para regresar.",
-            "**⌥⇧<** y **⌥⇧>** van a la disposición anterior y a la siguiente."
+            "**⌥⇧ con coma** y **⌥⇧ con punto** van a la disposición anterior y a la siguiente."
           ]
         },
         "Una disposición también puede incluir una sola pantalla. Las demás se quedan como están.",

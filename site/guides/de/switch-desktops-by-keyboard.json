@@ -63,7 +63,7 @@
         {
           "list": [
             "**⌥⇧Tab** kehrt zur letzten Konfiguration zurück. Drücke erneut, um zurückzuwechseln.",
-            "**⌥⇧<** und **⌥⇧>** führen zur vorherigen und nächsten Konfiguration."
+            "**⌥⇧ mit Komma** und **⌥⇧ mit Punkt** führen zur vorherigen und nächsten Konfiguration."
           ]
         },
         "Eine Konfiguration kann auch nur einen Monitor enthalten. Die anderen bleiben dann, wie sie sind.",
