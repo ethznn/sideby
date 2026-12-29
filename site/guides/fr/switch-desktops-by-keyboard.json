@@ -1,0 +1,130 @@
+{
+  "title": "Mac : changer de bureau au clavier, sur tous les écrans — Sideby",
+  "heading": "Comment changer de bureau au clavier sur Mac, même sur un autre écran",
+  "description": "Contrôle-Flèche change de bureau sur un seul écran. Comment activer les raccourcis numérotés, à quoi s’attendre avec plusieurs écrans et quand Sideby aide.",
+  "link_label": "Guide : changer de bureau au clavier",
+  "eyebrow": "GUIDE",
+  "published": "2026-12-29",
+  "modified": "2026-12-29",
+  "updated": "Mis à jour le 29 décembre 2026",
+  "disclosure": "Cette page est publiée par Sideby, éditeur de l’app présentée plus bas. Les solutions intégrées à macOS viennent en premier.",
+  "intro": [
+    "Sur un Mac relié à plusieurs écrans, Contrôle-Flèche change le bureau d’un seul écran, et ce n’est pas toujours celui que vous regardez. Voici ce que macOS permet au clavier, ce qu’il faut savoir pour un autre écran, et dans quels cas une app est utile."
+  ],
+  "sections": [
+    {
+      "id": "arrows",
+      "title": "Bureau suivant ou précédent : Contrôle et une flèche",
+      "blocks": [
+        "Appuyez sur **Contrôle-Flèche gauche ou Contrôle-Flèche droite** pour passer au Space (bureau) précédent ou suivant.[^1] Tant que **« Les écrans disposent de Spaces distincts »** est activé, chaque écran a ses propres Spaces,[^2] donc un seul écran change. Des personnes qui utilisent plusieurs écrans indiquent que c’est celui où se trouve le pointeur, même si la fenêtre active est sur un autre.[^4]",
+        "La solution la plus rapide ne demande donc aucun réglage : placez le pointeur sur l’autre écran, puis appuyez sur les touches."
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Aller droit à un bureau : activer les raccourcis numérotés",
+      "blocks": [
+        "macOS propose aussi un raccourci par bureau, nommé « Passer au Bureau 1 », et ainsi de suite. Pour les activer :",
+        {
+          "steps": [
+            "Ouvrez Réglages Système > Clavier, cliquez sur **« Raccourcis clavier »**, puis sélectionnez **« Mission Control »** dans la barre latérale.[^3]",
+            "Cochez la case à côté de **« Passer au Bureau 1 »** et des autres raccourcis voulus. Pour changer les touches, cliquez deux fois sur la combinaison actuelle, puis appuyez sur la nouvelle.[^3]",
+            "Ouvrez Mission Control et placez le pointeur en haut de l’écran pour voir le numéro de chaque bureau.[^5]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-display",
+      "title": "Quand le bureau se trouve sur un autre écran",
+      "blocks": [
+        {
+          "list": [
+            "**La numérotation continue d’un écran à l’autre.** Un utilisateur a ajouté un bureau sur le premier écran, et le bureau 2 du deuxième écran est devenu le bureau 3.[^5] Vérifiez les numéros après avoir ajouté ou supprimé un bureau.",
+            "**Faites d’abord l’essai sur vos écrans.** Selon une réponse, le raccourci agit sur l’écran où se trouve le pointeur,[^5] et le guide d’Apple ne le précise pas. Essayez-le une fois avec le pointeur sur chaque écran avant de compter dessus.",
+            "**L’ordre peut changer tout seul.** Si « Réarranger automatiquement les Spaces en fonction de votre utilisation la plus récente » est activé, les bureaux se déplacent au fil de l’utilisation.[^2] Désactivez l’option dans Réglages Système > Bureau et Dock pour garder les mêmes numéros."
+          ]
+        },
+        "Si déplacer le pointeur ne vous dérange pas, ou si vous travaillez surtout sur un écran, ces réglages peuvent suffire."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Comment faire avec Sideby",
+      "blocks": [
+        "Sideby est une app de barre des menus pour les Mac avec puce Apple sous macOS 14 ou version ultérieure. Ses raccourcis mènent à une configuration enregistrée, pas à un numéro de bureau. Une configuration retient le Space affiché sur chaque écran et la place de vos fenêtres ouvertes : peu importe où se trouve le pointeur.",
+        {
+          "steps": [
+            "Affichez le bureau voulu sur chaque écran. Maintenez **⌥⇧Space** et choisissez **« Enregistrer la configuration actuelle »**.",
+            "Pour y revenir, utilisez le raccourci de la configuration : ⌥⇧1 à ⌥⇧9, puis ⌥⇧0 pour la dixième. Le changement se fait quand vous relâchez Option et Majuscule."
+          ]
+        },
+        "D’autres raccourcis passent d’une configuration à l’autre :",
+        {
+          "list": [
+            "**⌥⇧Tab** revient à la dernière configuration. Appuyez de nouveau pour repartir dans l’autre sens.",
+            "**⌥⇧<** et **⌥⇧>** passent à la configuration précédente et à la suivante."
+          ]
+        },
+        "Une configuration peut aussi ne contenir qu’un seul écran. Les autres restent alors tels quels.",
+        "Ce que Sideby ne fait pas :",
+        {
+          "list": [
+            "Donner un raccourci à chaque bureau. Les numéros appartiennent aux configurations, et seules les dix premières en ont un.",
+            "Rouvrir des apps, des documents ou des onglets, ni ramener des fenêtres depuis un autre Space.",
+            "Rétablir une disposition quand Stage Manager est activé. Les dispositions fonctionnent sur les bureaux ordinaires ; pour les apps en plein écran, seul le Space change."
+          ]
+        },
+        "Sideby utilise une API privée de macOS (SkyLight) uniquement pour lire dans quel Space se trouvent chaque écran et chaque fenêtre ; pour changer de Space, il envoie le même type d’évènement qu’un balayage sur le trackpad. Il ne modifie pas la protection de l’intégrité du système (SIP). Cette version a été testée sous macOS 27.3 (M1 Pro) ; elle n’a pas été exécutée sous macOS 14 Sonoma. L’app est disponible en 10 langues, dont le français."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Essayer Sideby",
+    "text": "US$12.99 en une fois, sans abonnement. Essayez toutes les fonctionnalités pendant sept jours dès le premier lancement, sans carte ni prélèvement automatique.",
+    "download": "Télécharger l’essai gratuit",
+    "pricing": "Voir les tarifs"
+  },
+  "faq_title": "Questions fréquentes",
+  "faqs": [
+    [
+      "Quel est le raccourci clavier pour changer de bureau sur Mac ?",
+      "Contrôle-Flèche gauche et Contrôle-Flèche droite.[^1] Vous pouvez aussi activer un raccourci pour chaque numéro de bureau dans les réglages Clavier.[^3]"
+    ],
+    [
+      "Pourquoi est-ce le mauvais écran qui change ?",
+      "Avec des Spaces distincts, le raccourci avec flèche ne change qu’un écran. Des utilisateurs indiquent que c’est celui où se trouve le pointeur, et non celui de la fenêtre active.[^4] Placez d’abord le pointeur sur le bon écran."
+    ],
+    [
+      "Sideby peut-il changer un seul écran ?",
+      "Oui. Enregistrez une configuration qui ne contient que cet écran, et les autres restent tels quels."
+    ],
+    [
+      "Quelles autorisations Sideby demande-t-il ?",
+      "Accessibilité (« Contrôle de l’appareil et accès aux données » sous macOS 27.0 à 27.2, « Ignorer les protections du système et des apps » sous macOS 27.3 ou version ultérieure) pour ses raccourcis et la remise en place des fenêtres, et « Changement de Space » pour changer de Space. L’enregistrement de l’écran est facultatif et ne sert qu’aux aperçus. Sous macOS 27.3 ou version ultérieure, macOS avertit qu’une telle app peut contrôler votre Mac et voir les touches que vous tapez. Sideby n’enregistre ni n’envoie ce que vous tapez."
+    ]
+  ],
+  "sources_title": "Sources (vérifiées le 29 décembre 2026)",
+  "sources": [
+    [
+      "Apple, « Utiliser plusieurs espaces sur Mac ».",
+      "https://support.apple.com/fr-fr/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, « Modifier les réglages “Bureau et Dock” sur Mac » : Mission Control, « Les écrans disposent de Spaces distincts ».",
+      "https://support.apple.com/fr-fr/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, Guide d’utilisation du Mac : utiliser et personnaliser les raccourcis clavier de macOS.",
+      "https://support.apple.com/fr-fr/guide/mac-help/mchlp2262/mac"
+    ],
+    [
+      "Ask Different, « Space switching keyboard shortcut behaviour on multiple displays » (en anglais, témoignages d’utilisateurs, 2018).",
+      "https://apple.stackexchange.com/questions/343854"
+    ],
+    [
+      "Ask Different, « Keyboard shortcuts for switching desktops between multiple displays not working » (en anglais, témoignages d’utilisateurs, 2017).",
+      "https://apple.stackexchange.com/questions/277726"
+    ]
+  ]
+}

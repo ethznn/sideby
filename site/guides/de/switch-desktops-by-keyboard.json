@@ -1,0 +1,130 @@
+{
+  "title": "Mac: Spaces per Tastatur auf jedem Monitor wechseln — Sideby",
+  "heading": "So wechselst du auf dem Mac Schreibtische per Tastatur, auch auf anderen Monitoren",
+  "description": "Control-Pfeiltaste wechselt nur auf einem Monitor. So schaltest du Kurzbefehle mit Nummern ein, das gilt bei mehreren Monitoren und dann hilft Sideby.",
+  "link_label": "Anleitung: Schreibtische per Tastatur wechseln",
+  "eyebrow": "ANLEITUNG",
+  "published": "2026-12-29",
+  "modified": "2026-12-29",
+  "updated": "Aktualisiert am 29. Dezember 2026",
+  "disclosure": "Diese Seite stammt von Sideby, dem Anbieter der unten beschriebenen App. Die Bordmittel von macOS stehen zuerst.",
+  "intro": [
+    "Mit mehreren Monitoren wechselt Control-Pfeiltaste den Schreibtisch nur auf einem davon, und das ist nicht immer der, auf den du gerade schaust. Hier liest du, was macOS per Tastatur selbst kann, worauf du bei einem weiteren Monitor achten solltest und wann eine App hilft."
+  ],
+  "sections": [
+    {
+      "id": "arrows",
+      "title": "Zum nächsten Schreibtisch: Control und eine Pfeiltaste",
+      "blocks": [
+        "Mit **Control-Linkspfeil oder Control-Rechtspfeil** wechselst du zum vorherigen oder nächsten Space (Schreibtisch).[^1] Ist **„Monitore verwenden verschiedene Spaces“** eingeschaltet, hat jeder Monitor seine eigenen Spaces,[^2] und es wechselt nur einer. Nutzer mit mehreren Monitoren berichten, dass es der Monitor mit dem Zeiger ist, auch wenn das aktive Fenster auf einem anderen liegt.[^4]",
+        "Die schnellste Lösung braucht also keine Einstellung: Bewege den Zeiger auf den anderen Monitor und drücke dann die Tasten."
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Direkt zu einem Schreibtisch: Kurzbefehle mit Nummern einschalten",
+      "blocks": [
+        "macOS hat auch für jeden Schreibtisch einen Kurzbefehl, etwa „Zu Schreibtisch 1 wechseln“. So schaltest du sie ein:",
+        {
+          "steps": [
+            "Öffne Systemeinstellungen > Tastatur, klicke auf **„Tastaturkurzbefehle“** und wähle in der Seitenleiste **„Mission Control“**.[^3]",
+            "Markiere das Feld neben **„Zu Schreibtisch 1 wechseln“** und allen weiteren, die du brauchst. Um die Tasten zu ändern, doppelklicke auf die aktuelle Kombination und drücke eine neue.[^3]",
+            "Öffne Mission Control und bewege den Zeiger an den oberen Bildschirmrand. Dort siehst du die Nummer jedes Schreibtischs.[^5]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-display",
+      "title": "Wenn der Schreibtisch auf einem anderen Monitor liegt",
+      "blocks": [
+        {
+          "list": [
+            "**Die Nummern laufen über alle Monitore weiter.** Ein Nutzer fügte auf dem ersten Monitor einen Schreibtisch hinzu, und aus Schreibtisch 2 auf dem zweiten Monitor wurde Schreibtisch 3.[^5] Prüfe die Nummern, nachdem du einen Schreibtisch hinzugefügt oder entfernt hast.",
+            "**Probiere es zuerst mit deinen Monitoren aus.** Laut einer Antwort wirkt der Kurzbefehl auf den Monitor mit dem Zeiger,[^5] in Apples Handbuch steht dazu nichts. Drücke ihn einmal mit dem Zeiger auf jedem Monitor, bevor du dich darauf verlässt.",
+            "**Die Reihenfolge kann sich von selbst ändern.** Ist „Spaces automatisch anhand der letzten Verwendung ausrichten“ eingeschaltet, verschieben sich die Schreibtische je nach Nutzung.[^2] Schalte die Option unter Systemeinstellungen > Schreibtisch & Dock aus, damit die Nummern gleich bleiben."
+          ]
+        },
+        "Wenn es dich nicht stört, den Zeiger zu bewegen, oder du meist an einem Monitor arbeitest, reichen diese Einstellungen vielleicht schon."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "So geht es mit Sideby",
+      "blocks": [
+        "Sideby ist eine App für die Menüleiste auf Macs mit Apple Chip und macOS 14 oder neuer. Ihre Kurzbefehle führen zu einer gesicherten Konfiguration, nicht zu einer Schreibtischnummer. Eine Konfiguration merkt sich, welchen Space jeder Monitor zeigt und wo deine offenen Fenster liegen. Deshalb ist es egal, wo der Zeiger steht.",
+        {
+          "steps": [
+            "Wechsle auf jedem Monitor zum gewünschten Schreibtisch. Halte **⌥⇧Space** gedrückt und wähle **„Aktuelle Konfiguration sichern“**.",
+            "Mit dem Kurzbefehl der Konfiguration kommst du zurück: ⌥⇧1 bis ⌥⇧9, danach ⌥⇧0 für die zehnte. Sideby wechselt, sobald du Option und Umschalt loslässt."
+          ]
+        },
+        "Weitere Kurzbefehle wechseln zwischen Konfigurationen:",
+        {
+          "list": [
+            "**⌥⇧Tab** kehrt zur letzten Konfiguration zurück. Drücke erneut, um zurückzuwechseln.",
+            "**⌥⇧<** und **⌥⇧>** führen zur vorherigen und nächsten Konfiguration."
+          ]
+        },
+        "Eine Konfiguration kann auch nur einen Monitor enthalten. Die anderen bleiben dann, wie sie sind.",
+        "Was Sideby nicht macht:",
+        {
+          "list": [
+            "Jedem Schreibtisch einen eigenen Kurzbefehl geben. Die Nummern gehören zu Konfigurationen, und nur die ersten zehn haben eine.",
+            "Apps, Dokumente oder Browser-Tabs erneut öffnen oder Fenster aus einem anderen Space holen.",
+            "Layouts bei eingeschaltetem Stage Manager wiederherstellen. Layouts funktionieren auf normalen Schreibtischen; bei Vollbild-Apps wird nur der Space gewechselt."
+          ]
+        },
+        "Sideby nutzt eine private macOS-Schnittstelle (SkyLight) nur, um zu lesen, in welchem Space sich jeder Monitor und jedes Fenster befindet. Gewechselt wird mit der gleichen Art von Eingabe wie beim Streichen auf dem Trackpad. Der Systemintegritätsschutz (SIP) bleibt unverändert. Diese Version wurde unter macOS 27.3 (M1 Pro) getestet, aber noch nicht unter macOS 14 Sonoma ausgeführt. Die App gibt es in 10 Sprachen, darunter Deutsch."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Sideby testen",
+    "text": "Einmalig US$12.99, kein Abo. Teste sieben Tage ab dem ersten Start alle Funktionen, ohne Karte und ohne automatische Abbuchung.",
+    "download": "Testversion laden",
+    "pricing": "Preis ansehen"
+  },
+  "faq_title": "Häufige Fragen",
+  "faqs": [
+    [
+      "Mit welchem Kurzbefehl wechsle ich auf dem Mac den Schreibtisch?",
+      "Mit Control-Linkspfeil und Control-Rechtspfeil.[^1] In den Tastatureinstellungen kannst du außerdem für jede Schreibtischnummer einen Kurzbefehl einschalten.[^3]"
+    ],
+    [
+      "Warum wechselt der falsche Monitor?",
+      "Mit eigenen Spaces pro Monitor wechselt der Kurzbefehl mit Pfeiltaste nur einen Monitor. Nutzer berichten, dass es der mit dem Zeiger ist, nicht der mit dem aktiven Fenster.[^4] Bewege zuerst den Zeiger dorthin."
+    ],
+    [
+      "Kann Sideby auch nur einen Monitor wechseln?",
+      "Ja. Sichere eine Konfiguration, die nur diesen Monitor enthält. Die anderen bleiben dann, wie sie sind."
+    ],
+    [
+      "Welche Berechtigungen braucht Sideby?",
+      "Bedienungshilfen (unter macOS 27.0–27.2 „Gerätesteuerung und Datenzugriff“, ab macOS 27.3 „Umgehen von Schutzfunktionen für System und Apps“) für die Kurzbefehle und das Zurücksetzen der Fenster sowie „Bildschirmwechsel“ für den Wechsel der Spaces. Bildschirmaufnahme ist optional und dient nur den Vorschauen. Ab macOS 27.3 warnt macOS, dass eine solche App deinen Mac steuern und Tastatureingaben sehen kann. Sideby zeichnet nicht auf, was du tippst, und sendet es auch nicht."
+    ]
+  ],
+  "sources_title": "Quellen (geprüft am 29. Dezember 2026)",
+  "sources": [
+    [
+      "Apple, „Verwenden mehrerer Spaces auf dem Mac“.",
+      "https://support.apple.com/de-de/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, „Ändern der Einstellungen ‚Schreibtisch & Dock‘ auf dem Mac“: Mission Control, „Monitore verwenden verschiedene Spaces“.",
+      "https://support.apple.com/de-de/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, Mac-Benutzerhandbuch: Tastaturkurzbefehle in macOS verwenden und anpassen.",
+      "https://support.apple.com/de-de/guide/mac-help/mchlp2262/mac"
+    ],
+    [
+      "Ask Different, „Space switching keyboard shortcut behaviour on multiple displays“ (Englisch, Nutzerbeiträge, 2018).",
+      "https://apple.stackexchange.com/questions/343854"
+    ],
+    [
+      "Ask Different, „Keyboard shortcuts for switching desktops between multiple displays not working“ (Englisch, Nutzerbeiträge, 2017).",
+      "https://apple.stackexchange.com/questions/277726"
+    ]
+  ]
+}

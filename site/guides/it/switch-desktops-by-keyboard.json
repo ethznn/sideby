@@ -1,0 +1,130 @@
+{
+  "title": "Mac: cambiare scrivania da tastiera su ogni schermo — Sideby",
+  "heading": "Come cambiare scrivania da tastiera sul Mac, anche su un altro schermo",
+  "description": "Ctrl-Freccia cambia scrivania su un solo schermo. Come attivare le scorciatoie numerate, cosa aspettarsi con più schermi e quando serve un’app come Sideby.",
+  "link_label": "Guida: cambiare scrivania da tastiera",
+  "eyebrow": "GUIDA",
+  "published": "2026-12-29",
+  "modified": "2026-12-29",
+  "updated": "Aggiornato il 29 dicembre 2026",
+  "disclosure": "Questa pagina è pubblicata da Sideby, che sviluppa l’app descritta più avanti. Prima trovi le soluzioni integrate in macOS.",
+  "intro": [
+    "Su un Mac con più schermi, Ctrl-Freccia cambia la scrivania di uno solo, che non è sempre quello che stai guardando. Ecco cosa puoi fare da tastiera con il solo macOS, a cosa fare attenzione con un altro schermo e quando è utile un’app."
+  ],
+  "sections": [
+    {
+      "id": "arrows",
+      "title": "Scrivania precedente o successiva: Ctrl e un tasto freccia",
+      "blocks": [
+        "Premi **Ctrl-Freccia sinistra o Ctrl-Freccia destra** per passare allo spazio (scrivania) precedente o successivo.[^1] Finché **“Gli schermi hanno spazi separati”** è attivo, ogni schermo ha i propri spazi,[^2] quindi ne cambia uno solo. Chi usa più schermi riferisce che è quello su cui si trova il puntatore, anche se la finestra attiva è su un altro.[^4]",
+        "La soluzione più rapida quindi non richiede impostazioni: sposta il puntatore sull’altro schermo e premi i tasti."
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Dritto a una scrivania: attivare le scorciatoie numerate",
+      "blocks": [
+        "macOS ha anche una scorciatoia per ogni scrivania, chiamata “Passa alla scrivania 1” e così via. Per attivarle:",
+        {
+          "steps": [
+            "Apri Impostazioni di Sistema > Tastiera, fai clic su **“Scorciatoie da tastiera”**, poi seleziona **“Mission Control”** nella barra laterale.[^3]",
+            "Seleziona il riquadro accanto a **“Passa alla scrivania 1”** e alle altre che ti servono. Per cambiare i tasti, fai doppio clic sulla combinazione attuale e premi quella nuova.[^3]",
+            "Apri Mission Control e sposta il puntatore sul bordo superiore dello schermo per vedere il numero di ogni scrivania.[^5]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-display",
+      "title": "Quando la scrivania è su un altro schermo",
+      "blocks": [
+        {
+          "list": [
+            "**La numerazione continua da uno schermo all’altro.** Un utente ha aggiunto una scrivania sul primo schermo e la Scrivania 2 del secondo è diventata la Scrivania 3.[^5] Ricontrolla i numeri dopo aver aggiunto o rimosso una scrivania.",
+            "**Prova prima con i tuoi schermi.** Secondo una risposta la scorciatoia agisce sullo schermo su cui si trova il puntatore,[^5] e la guida di Apple non lo specifica. Premila una volta con il puntatore su ogni schermo prima di farci affidamento.",
+            "**L’ordine può cambiare da solo.** Se “Riorganizza automaticamente gli spazi sulla base dell’utilizzo più recente” è attivo, le scrivanie si spostano in base all’uso.[^2] Disattiva l’opzione in Impostazioni di Sistema > Scrivania e Dock per mantenere gli stessi numeri."
+          ]
+        },
+        "Se spostare il puntatore non ti pesa, o se lavori soprattutto su uno schermo, queste impostazioni possono bastare."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "Come si fa con Sideby",
+      "blocks": [
+        "Sideby è un’app per la barra dei menu, per i Mac con chip Apple e macOS 14 o versione successiva. Le sue scorciatoie portano a una configurazione salvata, non al numero di una scrivania. Una configurazione ricorda quale spazio mostra ogni schermo e dove si trovano le finestre aperte, quindi non importa dove si trova il puntatore.",
+        {
+          "steps": [
+            "Vai alla scrivania desiderata su ogni schermo. Tieni premuto **⌥⇧Space** e scegli **“Salva configurazione attuale”**.",
+            "Per tornarci, premi la scorciatoia della configurazione: da ⌥⇧1 a ⌥⇧9, poi ⌥⇧0 per la decima. Il cambio avviene quando rilasci Opzione e Maiuscole."
+          ]
+        },
+        "Altre scorciatoie passano da una configurazione all’altra:",
+        {
+          "list": [
+            "**⌥⇧Tab** torna all’ultima configurazione. Premi di nuovo per tornare indietro.",
+            "**⌥⇧<** e **⌥⇧>** passano alla configurazione precedente e a quella successiva."
+          ]
+        },
+        "Una configurazione può anche includere un solo schermo. Gli altri restano come sono.",
+        "Cosa non fa Sideby:",
+        {
+          "list": [
+            "Assegnare una scorciatoia a ogni scrivania. I numeri appartengono alle configurazioni e solo le prime dieci ne hanno uno.",
+            "Riaprire app, documenti o schede del browser, né spostare finestre da un altro spazio.",
+            "Ripristinare i layout con Stage Manager attivo. I layout funzionano sulle scrivanie normali; per le app a tutto schermo cambia solo lo spazio."
+          ]
+        },
+        "Sideby usa un’API privata di macOS (SkyLight) solo per leggere in quale spazio si trovano ogni schermo e ogni finestra; per cambiare spazio invia lo stesso tipo di evento di uno scorrimento sul trackpad. Non modifica la protezione dell’integrità del sistema (SIP). Questa versione è stata testata su macOS 27.3 (M1 Pro); non è stata eseguita su macOS 14 Sonoma. L’app è disponibile in 10 lingue, tra cui l’italiano."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Prova Sideby",
+    "text": "US$12.99 una sola volta, senza abbonamento. Prova tutte le funzioni per sette giorni dal primo avvio, senza carta e senza addebiti automatici.",
+    "download": "Scarica la prova gratuita",
+    "pricing": "Vedi il prezzo"
+  },
+  "faq_title": "Domande frequenti",
+  "faqs": [
+    [
+      "Qual è la scorciatoia da tastiera per cambiare scrivania sul Mac?",
+      "Ctrl-Freccia sinistra e Ctrl-Freccia destra.[^1] Puoi anche attivare una scorciatoia per ogni numero di scrivania nelle impostazioni Tastiera.[^3]"
+    ],
+    [
+      "Perché cambia lo schermo sbagliato?",
+      "Con gli spazi separati, la scorciatoia con la freccia cambia un solo schermo. Gli utenti riferiscono che è quello su cui si trova il puntatore, non quello con la finestra attiva.[^4] Sposta prima il puntatore."
+    ],
+    [
+      "Sideby può cambiare un solo schermo?",
+      "Sì. Salva una configurazione che include solo quello schermo e gli altri restano come sono."
+    ],
+    [
+      "Quali permessi chiede Sideby?",
+      "Accessibilità (“Controllo del dispositivo e accesso ai dati” su macOS 27.0–27.2, “Ignora protezioni di sistema e app” su macOS 27.3 o versione successiva) per le scorciatoie e per rimettere a posto le finestre, e “Cambio schermata” per cambiare spazio. Registrazione schermo è facoltativa e serve solo per le anteprime. Su macOS 27.3 o versione successiva, macOS avvisa che un’app di questo tipo può controllare il Mac e vedere i tasti premuti. Sideby non registra né invia ciò che digiti."
+    ]
+  ],
+  "sources_title": "Fonti (verificate il 29 dicembre 2026)",
+  "sources": [
+    [
+      "Apple, “Lavorare con spazi multipli sul Mac”.",
+      "https://support.apple.com/it-it/guide/mac-help/mh14112/mac"
+    ],
+    [
+      "Apple, impostazioni “Scrivania e Dock” sul Mac: Mission Control, “Gli schermi hanno spazi separati”.",
+      "https://support.apple.com/it-it/guide/mac-help/mchlp1119/mac"
+    ],
+    [
+      "Apple, Manuale utente del Mac: usare e personalizzare le scorciatoie da tastiera di macOS.",
+      "https://support.apple.com/it-it/guide/mac-help/mchlp2262/mac"
+    ],
+    [
+      "Ask Different, “Space switching keyboard shortcut behaviour on multiple displays” (in inglese, esperienze di utenti, 2018).",
+      "https://apple.stackexchange.com/questions/343854"
+    ],
+    [
+      "Ask Different, “Keyboard shortcuts for switching desktops between multiple displays not working” (in inglese, esperienze di utenti, 2017).",
+      "https://apple.stackexchange.com/questions/277726"
+    ]
+  ]
+}

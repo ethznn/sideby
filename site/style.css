@@ -282,7 +282,7 @@ html:lang(de) .policy h1{font-size:clamp(32px,5.4vw,58px);-webkit-hyphens:auto;h
 .guide strong{font-weight:650}
 .ref{font-size:.72em;line-height:0}
 .ref a{padding:0 1px;color:var(--blue)}
-.ref+.ref::before{content:",";color:var(--soft)}
+.ref.next::before{content:",";color:var(--soft)}
 .guide-cta{margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:18px;background:var(--cream)}
 .guide-cta h2{font-size:24px}
 .guide-cta p{margin:8px 0 0;color:var(--soft);font-size:16px}

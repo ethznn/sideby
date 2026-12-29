@@ -1,0 +1,130 @@
+{
+  "title": "Switch Mac Desktops by Keyboard, on Any Display — Sideby",
+  "heading": "How to switch desktops by keyboard on a Mac, on any display",
+  "description": "Control–arrow changes one display at a time. How to turn on numbered desktop shortcuts, what to expect with several displays, and when Sideby helps.",
+  "link_label": "Guide: switch desktops by keyboard",
+  "eyebrow": "GUIDE",
+  "published": "2026-12-29",
+  "modified": "2026-12-29",
+  "updated": "Updated 29 December 2026",
+  "disclosure": "This page is published by Sideby, which makes the app described below. The built-in options come first.",
+  "intro": [
+    "On a Mac with more than one display, Control–arrow changes the desktop on one of them, and it may not be the one you are looking at. Here is what the keyboard can do with macOS alone, what to watch for on a second display, and where an app comes in."
+  ],
+  "sections": [
+    {
+      "id": "arrows",
+      "title": "Next or previous desktop: Control and an arrow key",
+      "blocks": [
+        "Press **Control–Left Arrow or Control–Right Arrow** to move to the previous or next Space (desktop).[^1] While **Displays have separate Spaces** is on, each display has its own Spaces,[^2] so only one display changes. People with several displays report that it is the one the pointer is on, even when the active window is on another.[^4]",
+        "So the quickest fix needs no setup: move the pointer to the other display, then press the keys."
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Straight to one desktop: turn on the numbered shortcuts",
+      "blocks": [
+        "macOS also has a shortcut for each desktop, called “Switch to Desktop 1” and so on. To turn them on:",
+        {
+          "steps": [
+            "Open System Settings > Keyboard, click **Keyboard Shortcuts**, then select **Mission Control** in the sidebar.[^3]",
+            "Select the checkbox next to **Switch to Desktop 1** and any others you want. To change the keys, double-click the current combination and press a new one.[^3]",
+            "Open Mission Control and move the pointer to the top edge of the screen to see which number each desktop has.[^5]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-display",
+      "title": "When the desktop is on another display",
+      "blocks": [
+        {
+          "list": [
+            "**Numbers continue across displays.** One user added a desktop on the first display, and the one on the second display changed from Desktop 2 to Desktop 3.[^5] Check the numbers again after you add or remove a desktop.",
+            "**Try it on your own displays first.** One answer says the shortcut acts on the display the pointer is on,[^5] and Apple’s guide doesn’t say. Press it once with the pointer on each display before you rely on it.",
+            "**The order can change by itself.** If “Automatically rearrange Spaces based on most recent use” is on, desktops move as you use them.[^2] Turn it off in System Settings > Desktop & Dock to keep the numbers steady."
+          ]
+        },
+        "If you don’t mind moving the pointer, or work mostly on one display, these settings may be all you need."
+      ]
+    },
+    {
+      "id": "sideby",
+      "title": "How Sideby does it",
+      "blocks": [
+        "Sideby is a menu bar app for Apple silicon Macs with macOS 14 or later. Its shortcuts go to a saved setup, not to a desktop number. A setup remembers which Space each display is on and where your open windows are, so it doesn’t matter where the pointer is.",
+        {
+          "steps": [
+            "Go to the desktop you want on each display. Hold **⌥⇧Space** and choose **Save current setup**.",
+            "Press that setup’s shortcut to come back: ⌥⇧1 to ⌥⇧9, then ⌥⇧0 for the tenth. Sideby switches when you release Option and Shift."
+          ]
+        },
+        "Other shortcuts move between setups:",
+        {
+          "list": [
+            "**⌥⇧Tab** returns to the last setup. Press it again to switch back.",
+            "**⌥⇧<** and **⌥⇧>** go to the previous and next setup."
+          ]
+        },
+        "A setup can also include just one display. The others then stay as they are.",
+        "What it does not do:",
+        {
+          "list": [
+            "Give every desktop its own shortcut. Numbers belong to setups, and the first ten have one.",
+            "Reopen apps, documents or browser tabs, or pull windows out of another Space.",
+            "Restore layouts with Stage Manager on. Layouts restore on ordinary desktops; full-screen app Spaces switch without window restore."
+          ]
+        },
+        "Sideby uses a private macOS API (SkyLight) only to read which Space each display and window is on, and switches Spaces with the same kind of event as a trackpad swipe. It makes no changes to System Integrity Protection. This release was tested on macOS 27.3 (M1 Pro); it has not been run on macOS 14 Sonoma. The app is available in 10 languages."
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Try Sideby",
+    "text": "US$12.99 once, no subscription. Try every feature for seven days from first launch, with no card or automatic charge.",
+    "download": "Download free trial",
+    "pricing": "See pricing"
+  },
+  "faq_title": "Questions",
+  "faqs": [
+    [
+      "What is the keyboard shortcut to switch desktops on a Mac?",
+      "Control–Left Arrow and Control–Right Arrow.[^1] You can also turn on a shortcut for each desktop number in Keyboard settings.[^3]"
+    ],
+    [
+      "Why does the wrong display change?",
+      "With separate Spaces, the arrow shortcut changes one display. Users report that it is the one the pointer is on, not the one with the active window.[^4] Move the pointer there first."
+    ],
+    [
+      "Can Sideby change just one display?",
+      "Yes. Save a setup that includes only that display, and the others stay as they are."
+    ],
+    [
+      "Which permissions does Sideby ask for?",
+      "Accessibility (Device Control and Data Access on macOS 27.0–27.2, System & App Protection Override on macOS 27.3 and later) for its shortcuts and for putting windows back, and Screen Switching access to change Spaces. Screen Recording is optional and only used for previews. On macOS 27.3 and later, macOS warns that such an app can control your Mac and see keystrokes; Sideby doesn't record or send what you type."
+    ]
+  ],
+  "sources_title": "Sources (checked 29 December 2026)",
+  "sources": [
+    [
+      "Apple, “Work in multiple spaces on Mac”.",
+      "https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/mac"
+    ],
+    [
+      "Apple, “Change Desktop & Dock settings on Mac”: Mission Control, “Displays have separate Spaces”.",
+      "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac"
+    ],
+    [
+      "Apple, Mac User Guide: using and customizing macOS keyboard shortcuts.",
+      "https://support.apple.com/guide/mac-help/mchlp2262/mac"
+    ],
+    [
+      "Ask Different, “Space switching keyboard shortcut behaviour on multiple displays” (user reports, 2018).",
+      "https://apple.stackexchange.com/questions/343854"
+    ],
+    [
+      "Ask Different, “Keyboard shortcuts for switching desktops between multiple displays not working” (user reports, 2017).",
+      "https://apple.stackexchange.com/questions/277726"
+    ]
+  ]
+}

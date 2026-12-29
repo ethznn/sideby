@@ -330,6 +330,8 @@ def inline(text):
     # Guide text is escaped, then may use **bold** and [^n] for numbered source n.
     text = esc(text, quote=False)
     text = re.sub(r'\[\^(\d+)\]', r'<sup class="ref"><a href="#source-\1" aria-label="Source \1">\1</a></sup>', text)
+    # Only sources cited side by side get a comma; CSS alone can't tell them from two with text between.
+    text = text.replace('</sup><sup class="ref">', '</sup><sup class="ref next">')
     text = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
     return text
 def plain(text):
